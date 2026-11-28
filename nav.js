@@ -1,14 +1,14 @@
 /* Shared Bet Lab sidebar: one component for every page. State in localStorage("bl-sidebar"). */
 (function(){
   var H=function(x){return 'https://'+x+'.sportslabshq.com/'};
-  var G=[['Bet Lab',[['🔎 Ask SportsLabs','./index.html#ask','ask'],['🧭 Game Script Home','./game-script.html','game-script'],['🏈 NFL Game Day','./nfl.html','nfl'],['🥇 NFL First TD','./first-td.html','first-td'],['🏀 NBA Hub','./nba-hub.html','nba-hub'],['📋 NBA Game Script','./nba-game-script.html','nba-game-script'],['🏀 CBB Hub','./cbb-hub.html','cbb-hub'],['💰 Value Vault','./value.html','value'],['💎 Highlighted','./sharp.html','sharp'],['Props','./index.html','props'],['⚡ Today\'s Edge','./index.html#view=edge','edge-z'],['⚡ NHL PP Points','./index.html#sport=nhl&ppp','ppp-z'],['⚽ Soccer SGPs & Blowouts','./index.html#view=sgp','sgp-z'],['📊 Market Board','./markets.html','markets'],['🎯 Results','./edge.html','edge'],['🌙 Overnight','./overnight.html','overnight'],['🔥 Perfect Streaks','./streaks.html','streaks'],['Sports Analyst','./index.html#view=analyst','analyst'],['📈 Betting Trends',H('nfllab')+'trends.html']]],
+  var G=[['Bet Lab',[['🔎 Ask SportsLabs','./index.html#ask','ask'],['🧭 Game Script Home','./game-script.html','game-script'],['🏈 NFL Game Day','./nfl.html','nfl'],['🥇 NFL First TD','./first-td.html','first-td'],['🏀 NBA Hub','./nba-hub.html','nba-hub'],['📋 NBA Game Script','./nba-game-script.html','nba-game-script'],['🏀 CBB Hub','./cbb-hub.html','cbb-hub'],['💰 Value Vault','./value.html','value'],['💎 Highlighted','./sharp.html','sharp'],['Props','./index.html','props'],['⚡ Today\'s Edge','./index.html#view=edge','edge-z'],['⚡ NHL PP Points','./index.html#view=ppp','ppp-z'],['⚽ Soccer SGPs & Blowouts','./index.html#view=sgp','sgp-z'],['📊 Market Board','./markets.html','markets'],['🎯 Results','./edge.html','edge'],['🌙 Overnight','./overnight.html','overnight'],['🔥 Perfect Streaks','./streaks.html','streaks'],['Sports Analyst','./index.html#view=analyst','analyst'],['📈 Betting Trends',H('nfllab')+'trends.html']]],
          ['Sport Hubs',[['🏈 NFL Hub',H('nfllab')],['🛡️ NFL Defense vs Position',H('nfllab')+'defense.html'],['🧱 NFL Defensive props',H('nfllab')+'defense-props.html'],['⚾ MLB Lab',H('mlblab')],['🏒 NHL Lab',H('nhllab')],['⚽ Soccer Hub',H('soccerlab')]]],
          ['Tools',[['⚡ Arb Lab',H('arblab')]]],
          ['',[['Sports Labs home','https://sportslabshq.com/'],['Request a demo','https://sportslabshq.com/investors.html','demo-lead']]]];
   /* nav-connect: one shared sport list (sl-sports.js) replaces the hand-kept hub/tool lists */
   if(window.SLS)G=[G[0],['NFL Hub pages',[['🛡️ NFL Defense vs Position',H('nfllab')+'defense.html'],['🧱 NFL Defensive props',H('nfllab')+'defense-props.html']]],['',[['Request a demo','https://sportslabshq.com/investors.html','demo-lead']]]];
   var f=(location.pathname.split('/').pop()||'index.html').replace('.html','')||'index';
-  var cur=f==='index'?(/view=analyst/.test(location.hash)?'analyst':/view=edge/.test(location.hash)?'edge-z':/view=sgp/.test(location.hash)?'sgp-z':/[#&]ppp\b/.test(location.hash)?'ppp-z':'props'):f;
+  var cur=f==='index'?(/view=analyst/.test(location.hash)?'analyst':/view=edge/.test(location.hash)?'edge-z':/view=sgp/.test(location.hash)?'sgp-z':(/view=ppp/.test(location.hash)||/[#&]ppp\b/.test(location.hash))?'ppp-z':'props'):f;
   var mob=function(){return innerWidth<768};
   var saved=localStorage.getItem('bl-sidebar');
   var open=saved?saved==='open':!mob();
@@ -22,7 +22,7 @@
   tog.onclick=function(){set(!open)};side.querySelector('.sl-x').onclick=function(){set(false)};scrim.onclick=function(){set(false)};
   side.addEventListener('click',function(e){if(e.target.tagName==='A'&&mob())set(false)});
   set(mob()?false:open,true);
-  if(f==='index')addEventListener('hashchange',function(){var h=location.hash,k=/view=analyst/.test(h)?'analyst':/view=edge/.test(h)?'edge-z':/view=sgp/.test(h)?'sgp-z':'props';side.querySelectorAll('a[data-k]').forEach(function(a){var on=a.dataset.k===k;a.classList.toggle('cur',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})});
+  if(f==='index')addEventListener('hashchange',function(){var h=location.hash,k=/view=analyst/.test(h)?'analyst':/view=edge/.test(h)?'edge-z':/view=sgp/.test(h)?'sgp-z':(/view=ppp/.test(h)||/[#&]ppp\b/.test(h))?'ppp-z':'props';side.querySelectorAll('a[data-k]').forEach(function(a){var on=a.dataset.k===k;a.classList.toggle('cur',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})});
   if(cur==='analyst')addEventListener('load',function(){var b=document.querySelector('[data-v="analyst"]');if(b)b.click()});
 })();
 /* Account: sl.js avatar moved to the header top-right + account block pinned at the sidebar bottom (Bet Lab only; same sl.js menu). */
