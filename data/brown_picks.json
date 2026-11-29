@@ -53,6 +53,13 @@
    "desc": "Thanksgiving Ladder Bet 2 (2 legs)",
    "reason": "one leg is an either-player touchdown (Allen or Cook) that can't be graded from a single player's box-score line",
    "source_url": "https://x.com/CodyBrownBets/status/2126077656659566850"
+  },
+  {
+   "date": "2026-11-29",
+   "ticket": "EOTDW12",
+   "desc": "Either-or First TD Scorer Lotto (3 legs)",
+   "reason": "legs are either-player first touchdown scorers that can't be graded from a single player's box-score line",
+   "source_url": "https://x.com/CodyBrownBets/status/2126783602209738972"
   }
  ],
  "picks": [
@@ -3830,6 +3837,488 @@
     "Jonah Coleman Anytime TD (DEN @ PIT)",
     "Jaylen Warren Anytime TD (DEN @ PIT)"
    ]
+  },
+  {
+   "id": "cb-w12-olpg-1127",
+   "date": "2026-11-27",
+   "week": 12,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nba",
+   "desc": "NBA One Leg Per Game (11 legs)",
+   "odds": 960,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2126385942751768638",
+   "source_label": "X post",
+   "posted_at": "2026-11-27T19:12:41Z",
+   "ticket": "OLPG1127",
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to +1440 not used for units",
+   "boosted_odds": 1440,
+   "legs": [
+    {
+     "desc": "Karl-Anthony Towns 10+ Rebounds (MIA @ NY)",
+     "sport": "nba",
+     "espn_event_id": "401909326",
+     "team": "NY",
+     "type": "prop",
+     "player": "Karl-Anthony Towns",
+     "stat_cat": "",
+     "stat_key": "REB",
+     "side": "over",
+     "line": 9.5,
+     "odds": -461,
+     "odds_source": "stated",
+     "actual": 10.0,
+     "result": "win",
+     "final": {
+      "NY": 105.0,
+      "MIA": 108.0
+     }
+    },
+    {
+     "desc": "Tyrese Maxey 20+ Points (PHI @ IND)",
+     "sport": "nba",
+     "espn_event_id": "401909328",
+     "team": "PHI",
+     "type": "prop",
+     "player": "Tyrese Maxey",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 19.5,
+     "odds": -412,
+     "odds_source": "stated",
+     "actual": 14.0,
+     "result": "loss",
+     "final": {
+      "IND": 87.0,
+      "PHI": 111.0
+     }
+    },
+    {
+     "desc": "Ausar Thompson 4+ Assists (MIL @ DET)",
+     "sport": "nba",
+     "espn_event_id": "401909327",
+     "team": "DET",
+     "type": "prop",
+     "player": "Ausar Thompson",
+     "stat_cat": "",
+     "stat_key": "AST",
+     "side": "over",
+     "line": 3.5,
+     "odds": -654,
+     "odds_source": "stated",
+     "actual": 4.0,
+     "result": "win",
+     "final": {
+      "DET": 113.0,
+      "MIL": 98.0
+     }
+    },
+    {
+     "desc": "Scottie Barnes 6+ Rebounds (BKN @ TOR)",
+     "sport": "nba",
+     "espn_event_id": "401909329",
+     "team": "TOR",
+     "type": "prop",
+     "player": "Scottie Barnes",
+     "stat_cat": "",
+     "stat_key": "REB",
+     "side": "over",
+     "line": 5.5,
+     "odds": -311,
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "loss",
+     "final": {
+      "TOR": 124.0,
+      "BKN": 100.0
+     }
+    },
+    {
+     "desc": "Jayson Tatum 35+ Pts+Reb+Ast (ATL @ BOS)",
+     "sport": "nba",
+     "espn_event_id": "401909330",
+     "team": "BOS",
+     "type": "prop",
+     "player": "Jayson Tatum",
+     "stat_cat": "",
+     "stat_key": "PTS+REB+AST",
+     "side": "over",
+     "line": 34.5,
+     "odds": -463,
+     "odds_source": "stated",
+     "actual": 34.0,
+     "result": "loss",
+     "final": {
+      "BOS": 86.0,
+      "ATL": 87.0
+     }
+    },
+    {
+     "desc": "Rudy Gobert 8+ Rebounds (MEM @ MIN)",
+     "sport": "nba",
+     "espn_event_id": "401909331",
+     "team": "MIN",
+     "type": "prop",
+     "player": "Rudy Gobert",
+     "stat_cat": "",
+     "stat_key": "REB",
+     "side": "over",
+     "line": 7.5,
+     "odds": -402,
+     "odds_source": "stated",
+     "actual": 5.0,
+     "result": "loss",
+     "final": {
+      "MIN": 109.0,
+      "MEM": 114.0
+     }
+    },
+    {
+     "desc": "Devin Booker 25+ Pts+Ast (DAL @ PHX)",
+     "sport": "nba",
+     "espn_event_id": "401909332",
+     "team": "PHX",
+     "type": "prop",
+     "player": "Devin Booker",
+     "stat_cat": "",
+     "stat_key": "PTS+AST",
+     "side": "over",
+     "line": 24.5,
+     "odds": -454,
+     "odds_source": "stated",
+     "actual": 36.0,
+     "result": "win",
+     "final": {
+      "PHX": 109.0,
+      "DAL": 113.0
+     }
+    },
+    {
+     "desc": "Donovan Clingan 8+ Rebounds (GS @ POR)",
+     "sport": "nba",
+     "espn_event_id": "401909336",
+     "team": "POR",
+     "type": "prop",
+     "player": "Donovan Clingan",
+     "stat_cat": "",
+     "stat_key": "REB",
+     "side": "over",
+     "line": 7.5,
+     "odds": -592,
+     "odds_source": "stated",
+     "actual": 12.0,
+     "result": "win",
+     "final": {
+      "POR": 116.0,
+      "GS": 94.0
+     }
+    },
+    {
+     "desc": "Jamal Murray 20+ Points (DEN @ UTAH)",
+     "sport": "nba",
+     "espn_event_id": "401909334",
+     "team": "DEN",
+     "type": "prop",
+     "player": "Jamal Murray",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 19.5,
+     "odds": -432,
+     "odds_source": "stated",
+     "actual": 36.0,
+     "result": "win",
+     "final": {
+      "UTAH": 107.0,
+      "DEN": 120.0
+     }
+    },
+    {
+     "desc": "Luka Doncic 30+ Points (LAL @ SA)",
+     "sport": "nba",
+     "espn_event_id": "401909333",
+     "team": "LAL",
+     "type": "prop",
+     "player": "Luka Doncic",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -246,
+     "odds_source": "stated",
+     "actual": 31.0,
+     "result": "win",
+     "final": {
+      "SA": 99.0,
+      "LAL": 96.0
+     }
+    },
+    {
+     "desc": "Zion Williamson 20+ Pts+Ast (NO @ LAC)",
+     "sport": "nba",
+     "espn_event_id": "401909335",
+     "team": "NO",
+     "type": "prop",
+     "player": "Zion Williamson",
+     "stat_cat": "",
+     "stat_key": "PTS+AST",
+     "side": "over",
+     "line": 19.5,
+     "odds": -453,
+     "odds_source": "stated",
+     "actual": 30.0,
+     "result": "win",
+     "final": {
+      "LAC": 104.0,
+      "NO": 105.0
+     }
+    }
+   ],
+   "result": "loss",
+   "legs_total": 11,
+   "legs_graded": 11,
+   "legs_hit": 7,
+   "legs_push": 0,
+   "sunk_by": [
+    "Tyrese Maxey 20+ Points (PHI @ IND)",
+    "Scottie Barnes 6+ Rebounds (BKN @ TOR)",
+    "Jayson Tatum 35+ Pts+Reb+Ast (ATL @ BOS)",
+    "Rudy Gobert 8+ Rebounds (MEM @ MIN)"
+   ]
+  },
+  {
+   "id": "cb-w12-dbl-1128",
+   "date": "2026-11-28",
+   "week": 12,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nba",
+   "desc": "NBA Double Up (2 legs)",
+   "odds": 102,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2126700602176446782",
+   "source_label": "X post",
+   "posted_at": "2026-11-28T15:31:50Z",
+   "ticket": "DBL1128",
+   "odds_note": "Price shown on his posted ticket at release",
+   "legs": [
+    {
+     "desc": "Jaime Jaquez Jr. 15+ Pts+Ast (OKC @ MIL)",
+     "sport": "nba",
+     "espn_event_id": "401910049",
+     "team": "MIL",
+     "type": "prop",
+     "player": "Jaime Jaquez Jr.",
+     "stat_cat": "",
+     "stat_key": "PTS+AST",
+     "side": "over",
+     "line": 14.5,
+     "odds": -203,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Amen Thompson 20+ Pts+Reb (PHI @ HOU)",
+     "sport": "nba",
+     "espn_event_id": "401910050",
+     "team": "HOU",
+     "type": "prop",
+     "player": "Amen Thompson",
+     "stat_cat": "",
+     "stat_key": "PTS+REB",
+     "side": "over",
+     "line": 19.5,
+     "odds": -282,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 2,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
+  },
+  {
+   "id": "cb-w12-mismatch-1129",
+   "date": "2026-11-29",
+   "week": 12,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "Week 12 Mismatch Algorithm Parlay (5 legs)",
+   "odds": 301,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2126738903776289235",
+   "source_label": "X post",
+   "posted_at": "2026-11-28T18:04:02Z",
+   "ticket": "MismatchWk12",
+   "odds_note": "Price shown on his posted ticket at release",
+   "legs": [
+    {
+     "desc": "Trey McBride 6+ Receptions (WSH @ ARI)",
+     "sport": "nfl",
+     "espn_event_id": "401873092",
+     "team": "ARI",
+     "type": "prop",
+     "player": "Trey McBride",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 5.5,
+     "odds": -294,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Zay Flowers 50+ Receiving Yards (BAL @ HOU)",
+     "sport": "nfl",
+     "espn_event_id": "401873085",
+     "team": "BAL",
+     "type": "prop",
+     "player": "Zay Flowers",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 49.5,
+     "odds": -391,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Trevor Lawrence 225+ Passing Yards (TEN @ JAX)",
+     "sport": "nfl",
+     "espn_event_id": "401873090",
+     "team": "JAX",
+     "type": "prop",
+     "player": "Trevor Lawrence",
+     "stat_cat": "passing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 224.5,
+     "odds": -244,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Ollie Gordon II 50+ Rushing Yards (NYJ @ MIA)",
+     "sport": "nfl",
+     "espn_event_id": "401873089",
+     "team": "MIA",
+     "type": "prop",
+     "player": "Ollie Gordon II",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 49.5,
+     "odds": -323,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Jaxon Smith-Njigba 6+ Receptions (SEA @ SF)",
+     "sport": "nfl",
+     "espn_event_id": "401873091",
+     "team": "SEA",
+     "type": "prop",
+     "player": "Jaxon Smith-Njigba",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 5.5,
+     "odds": -352,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 5,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
+  },
+  {
+   "id": "cb-w12-coach-1129",
+   "date": "2026-11-29",
+   "week": 12,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "Coach Presser Flyer (4 legs)",
+   "odds": 591,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2126761595183509624",
+   "source_label": "X post",
+   "posted_at": "2026-11-28T19:34:12Z",
+   "ticket": "CoachFlyer",
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to +650 not used for units",
+   "boosted_odds": 650,
+   "legs": [
+    {
+     "desc": "Chimere Dike 30+ Receiving Yards (TEN @ JAX)",
+     "sport": "nfl",
+     "espn_event_id": "401873090",
+     "team": "TEN",
+     "type": "prop",
+     "player": "Chimere Dike",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -122,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Josh Cameron 40+ Receiving Yards (TEN @ JAX)",
+     "sport": "nfl",
+     "espn_event_id": "401873090",
+     "team": "JAX",
+     "type": "prop",
+     "player": "Josh Cameron",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 39.5,
+     "odds": -142,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Caleb Douglas 40+ Receiving Yards (NYJ @ MIA)",
+     "sport": "nfl",
+     "espn_event_id": "401873089",
+     "team": "MIA",
+     "type": "prop",
+     "player": "Caleb Douglas",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 39.5,
+     "odds": -155,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Omarion Hampton 50+ Rushing Yards (NE @ LAC)",
+     "sport": "nfl",
+     "espn_event_id": "401873093",
+     "team": "LAC",
+     "type": "prop",
+     "player": "Omarion Hampton",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 49.5,
+     "odds": -228,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 4,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
   }
  ],
  "record": {
@@ -3873,10 +4362,10 @@
   "parlay": {
    "overall": {
     "w": 1,
-    "l": 27,
+    "l": 28,
     "p": 0,
-    "units": -26.1,
-    "units_n": 28
+    "units": -27.1,
+    "units_n": 29
    },
    "nfl": {
     "w": 0,
@@ -3894,10 +4383,10 @@
    },
    "nba": {
     "w": 1,
-    "l": 8,
+    "l": 9,
     "p": 0,
-    "units": -7.1,
-    "units_n": 9
+    "units": -8.1,
+    "units_n": 10
    },
    "ncaaf": {
     "w": 0,
@@ -3944,10 +4433,10 @@
   },
   "full_season": {
    "w": 6,
-   "l": 28,
+   "l": 29,
    "p": 1,
-   "units": -23.14,
-   "units_n": 35
+   "units": -24.14,
+   "units_n": 36
   },
   "categories": {
    "best": {
@@ -3959,20 +4448,20 @@
    },
    "parlays": {
     "w": 1,
-    "l": 27,
+    "l": 28,
     "p": 0,
-    "units": -26.1,
-    "units_n": 28
+    "units": -27.1,
+    "units_n": 29
    }
   },
   "parlay_legs": {
-   "w": 81,
-   "l": 46,
+   "w": 88,
+   "l": 50,
    "p": 0,
-   "units": -7.13,
-   "units_n": 127
+   "units": -9.51,
+   "units_n": 138
   },
-  "pending": 1,
+  "pending": 4,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
