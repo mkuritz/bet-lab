@@ -73,6 +73,12 @@ html,body{overflow-x:hidden;max-width:100%}
 .mm{border-left:4px solid var(--acc)}.mm.fill{border-left-color:var(--mid)}.mm .hd{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .pill{font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:var(--mut)}
 .pill.g{color:#06210f;background:var(--acc);border-color:var(--acc)}.pill.y{color:#2a1e00;background:var(--mid);border-color:var(--mid)}.pill.r{color:#fff;background:var(--bad);border-color:var(--bad)}
+.status-tag{display:inline-flex;align-items:center;font-size:10px;font-weight:800;letter-spacing:.02em;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle;white-space:nowrap;line-height:1.3}
+.status-tag.st-bench{background:rgba(148,163,184,.16);color:#cbd5e1;border:1px solid rgba(148,163,184,.4)}
+.status-tag.st-ques{background:rgba(250,204,21,.14);color:#facc15;border:1px solid rgba(250,204,21,.4)}
+.status-tag.st-doubt{background:rgba(251,146,60,.14);color:#fb923c;border:1px solid rgba(251,146,60,.4)}
+.status-tag.st-out{background:rgba(248,113,113,.14);color:#f87171;border:1px solid rgba(248,113,113,.4)}
+@media(max-width:700px){.status-tag{font-size:9px;padding:2px 7px;margin-left:4px}}
 .mm p{font-size:13px;line-height:1.55;margin:8px 0}.olf{background:#3a1520;border:1px solid var(--bad);border-radius:8px;padding:8px 10px;font-size:12px;margin:6px 0}
 .olf b{color:#ff9aa5}.tdl{width:100%;min-width:0}.tdl td,.tdl th{padding:6px;font-size:12px}.an table{min-width:0}.an .wrap{max-height:520px}
 .bar2{display:inline-block;height:6px;border-radius:3px;background:var(--acc);vertical-align:middle;margin-right:6px}
@@ -169,7 +175,7 @@ function pagedList(key,list,fmt,def=25,side){const o=pgSlice(sport+":"+key,list,
 document.addEventListener("click",e=>{const b=e.target.closest(".pg[data-pgk] button");if(!b||b.disabled)return;const k=b.closest(".pg").dataset.pgk,st=PG[k];if(!st)return;e.stopPropagation();
  if(b.dataset.pgs){st.s=b.dataset.pgs=="all"?"all":+b.dataset.pgs;st.p=1}else{const v=b.dataset.pg;st.p=v=="prev"?st.p-1:v=="next"?st.p+1:+v}
  pgSave();const top=b.closest(".card,main");render();if(top&&top.getBoundingClientRect().top<0)top.scrollIntoView({block:"start"})},true);
-function cardList(list,fmt,side){return list.length?list.map(r=>`<div class="it" data-k="${r.aid}|${r.market}"><div class="n"><b>${r.player}</b> <span class="pos">${r.pos} · ${MU(r)}</span><div>${r.market} · line ${r.line}</div>${window.LR?LR.tag(sport,r.aid,r.market,r.line,r.player,side||r.side||"over",r.time||r.start||"",r.game||""):""}</div><div class="v">${fmt(r)}</div>${addBtn(r)}</div>`).join(""):'<div class="mut" style="padding:8px">Nothing qualifies right now.</div>'}
+function cardList(list,fmt,side){return list.length?list.map(r=>`<div class="it" data-k="${r.aid}|${r.market}"><div class="n"><b>${r.player}</b>${statusTag(r)} <span class="pos">${r.pos} · ${MU(r)}</span><div>${r.market} · line ${r.line}</div>${window.LR?LR.tag(sport,r.aid,r.market,r.line,r.player,side||r.side||"over",r.time||r.start||"",r.game||""):""}</div><div class="v">${fmt(r)}</div>${addBtn(r)}</div>`).join(""):'<div class="mut" style="padding:8px">Nothing qualifies right now.</div>'}
 
 // ---- NBA Preseason mode (real ESPN data only). Flips to the normal betting view once regular-season lines exist. ----
 let NBAP=null,NBAP_T=0,CBBP=null,CBBP_T=0;
@@ -421,7 +427,7 @@ function render(){try{{const tt=$("tetop");if(tt&&view!="dash")tt.hidden=true}do
  $("count").textContent=rows.length+" props";
  renderCtl();const size=pageSize==="all"?Math.max(rows.length,1):pageSize,pages=Math.max(1,Math.ceil(rows.length/size));if(page>pages)page=pages;const a0=(page-1)*size,viewRows=rows.slice(a0,a0+size);
  $("tb").innerHTML=viewRows.map((r,i)=>{const d=r.open!=null&&r.open!=r.line?`<span class="mv ${r.line>r.open?"up":"dn"}">${r.line>r.open?"▲":"▼"} from ${r.open}</span>`:"";
-  return `<tr data-i="${a0+i}"><td><span class="pl">${r.player}</span><span class="pos">${r.pos}</span>${flagBadges(r)}</td><td>${r.team} <span class="mut">${r.opp}</span></td><td>${r.market}</td><td><span class="line">${r.line}</span>${d}</td><td class="${r.ov!=null?"":"mut"}" title="${r.ov!=null?"Book A over price":"Price not posted"}">${r.ov!=null?`<b>${r.ov>0?"+":""}${r.ov}</b> / —`:"— / —"}</td><td>${hrCell(r.l5)}</td><td>${hrCell(r.l10)}</td><td>${hrCell(r.l20)}</td><td>${r.os?`<span class="fire">${r.os}🔥</span>`:'<span class="mut">0</span>'}</td><td>${hrCell(r.h2h)}</td><td>${hrCell(r.ven)} <small class="mut">${r.home?"H":"A"}</small></td><td>${dvpCell(r)}</td><td>${useCell(r)}</td><td>${mvCell(r)}</td><td>${r.avg!=null?r.avg.toFixed(1):r.avgL!=null?`${r.avgL.toFixed(1)} <small class="mut" title="Last season (${r.lszLab}); no games yet this season">LS</small>`:'<span class="mut">—</span>'}</td><td class="mut">${et(r.time,r)}</td><td>${addBtn(r)}</td></tr>`}).join("");
+  return `<tr data-i="${a0+i}"><td><span class="pl">${r.player}</span><span class="pos">${r.pos}</span>${statusTag(r)}${flagBadges(r)}</td><td>${r.team} <span class="mut">${r.opp}</span></td><td>${r.market}</td><td><span class="line">${r.line}</span>${d}</td><td class="${r.ov!=null?"":"mut"}" title="${r.ov!=null?"Book A over price":"Price not posted"}">${r.ov!=null?`<b>${r.ov>0?"+":""}${r.ov}</b> / —`:"— / —"}</td><td>${hrCell(r.l5)}</td><td>${hrCell(r.l10)}</td><td>${hrCell(r.l20)}</td><td>${r.os?`<span class="fire">${r.os}🔥</span>`:'<span class="mut">0</span>'}</td><td>${hrCell(r.h2h)}</td><td>${hrCell(r.ven)} <small class="mut">${r.home?"H":"A"}</small></td><td>${dvpCell(r)}</td><td>${useCell(r)}</td><td>${mvCell(r)}</td><td>${r.avg!=null?r.avg.toFixed(1):r.avgL!=null?`${r.avgL.toFixed(1)} <small class="mut" title="Last season (${r.lszLab}); no games yet this season">LS</small>`:'<span class="mut">—</span>'}</td><td class="mut">${et(r.time,r)}</td><td>${addBtn(r)}</td></tr>`}).join("");
  const end0=Math.min(rows.length,a0+viewRows.length);const nums=[];for(let i=1;i<=pages;i++)if(i==1||i==pages||Math.abs(i-page)<=1)nums.push(i);else if(nums[nums.length-1]!="…")nums.push("…");$("tblpg").innerHTML=`<span class="mut">Showing <b style="color:var(--txt)">${rows.length?a0+1:0}–${end0}</b> of <b style="color:var(--txt)">${rows.length}</b></span>${pages>1?`<span class="pgn"><button data-pg="prev" ${page<=1?"disabled":""}>‹ Prev</button>${nums.map(n=>n=="…"?'<span class="mut" style="align-self:center">…</span>':`<button data-pg="${n}" class="${n==page?"on":""}">${n}</button>`).join("")}<button data-pg="next" ${page>=pages?"disabled":""}>Next ›</button></span>`:""}<span class="ps"><span class="mut">Show</span>${[25,50,"all"].map(z=>`<button data-pgs="${z}" class="${pageSize==z?"on":""}">${z==="all"?"All":z}</button>`).join("")}</span>`;
  const e=$("empty");e.hidden=rows.length>0;e.textContent=SRC().length?"No props match your filters.":"No lines yet for "+SPORTS.find(s=>s[0]==sport)[1]+". Book A hasn't posted player props for upcoming games, or the season hasn't started.";}
 const PK=()=>sport=="nfl"&&view=="table"&&grp=="def"?"nfl_def":sport;const NFLPOS=["QB","RB","WR","TE","K"];const posOK=r=>!(posX[PK()]||[]).includes(r.pos||"?");
@@ -464,7 +470,7 @@ function bindSpanChart(box,r,sp){
 }
 window.bindSpanChart=bindSpanChart;
 function drawer(r){const sp=r._s||sport,all=SRC(sp).filter(x=>x.aid==r.aid);
- $("drawer").innerHTML=`<button class="x" id="cls">×</button><h2 style="margin:0">${r.player} <span class="pos">${r.pos} · ${r.team}</span> ${addBtn(r)}</h2>
+ $("drawer").innerHTML=`<button class="x" id="cls">×</button><h2 style="margin:0">${r.player} <span class="pos">${r.pos} · ${r.team}</span>${statusTag(r)} ${addBtn(r)}</h2>
  <div class="mut">${r.opp} · ${et(r.time)}</div><div class="mk">${all.map(x=>`<button data-m="${x.market}" class="${x.market==r.market?"on":""}">${x.market} ${x.line}</button>`).join("")}</div>
  <h3 style="margin:18px 0 0">${r.market}: line ${r.line}${r.open!=null?` <span class="mut" style="font-size:12px">(opened ${r.open})</span>`:""}</h3>
  <div id="dr-chart-box">${renderSpanChart(r,sp,window._drSpan||"this")}</div>
@@ -836,6 +842,9 @@ function liveSlips(){const T=myBets().filter(b=>b.legs.some(l=>l.sport=="nfl"&&L
 const fCls=f=>/^helps/.test(f.dir)?"p":/risk/.test(f.dir)&&f.sev<2?"q":"h";
 const fLab=f=>({OL:"OL",QB:"QB",WR1:"WR1",RB1:"RB1",TE1:"TE1","DEF-DB":"DB out","DEF-FRONT":"DL/LB out",SELF:"INJ"}[f.kind]||f.kind);
 const escA=s=>String(s??"").replace(/[<>&"]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;"}[c]));
+function statusTagLabel(r){if(!r)return"";var t=r.status_tag||"";if(t)return t;var lu=r.lineup_status||"";if(lu==="bench")return"Not in starting lineup";if(lu==="not_in_squad"||lu==="out")return"Out";var u=r.unav,st="";if(u&&typeof u==="object")st=u.st||u.status||"";else if(typeof u==="string")st=u;st=String(st).toLowerCase();if(/^(out|ir)\b|injured reserve/.test(st))return"Out";if(/^doubtful/.test(st))return"Doubtful";if(/^(questionable|gtd|day-to-day)/.test(st))return"Questionable";return""}
+function statusTag(r){var lab=statusTagLabel(r);if(!lab)return"";var cls=lab==="Out"?"st-out":lab==="Doubtful"?"st-doubt":lab==="Questionable"?"st-ques":"st-bench";return `<span class="status-tag ${cls}">${lab}</span>`}
+window.statusTag=statusTag;window.statusTagLabel=statusTagLabel;
 function flagBadges(r){if(sport!="nfl"||!r.fl)return"";return r.fl.map(id=>window.IMPM&&IMPM[id]).filter(Boolean).slice(0,3).map(f=>`<span class="fb ${fCls(f)}" title="${escA(f.text+" — "+f.dir)}">${fCls(f)=="p"?"▲":"▼"} ${fLab(f)}</span>`).join("")}
 
 let EIA=null,EIA_T=0,EIA_TAB="props",EIA_ALL=false;
