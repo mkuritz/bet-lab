@@ -4193,7 +4193,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -391,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 110.0,
+     "result": "win",
+     "final": {
+      "HOU": 26.0,
+      "BAL": 23.0
+     }
     },
     {
      "desc": "Trevor Lawrence 225+ Passing Yards (TEN @ JAX)",
@@ -4207,7 +4213,13 @@
      "side": "over",
      "line": 224.5,
      "odds": -244,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 258.0,
+     "result": "win",
+     "final": {
+      "JAX": 37.0,
+      "TEN": 20.0
+     }
     },
     {
      "desc": "Ollie Gordon II 50+ Rushing Yards (NYJ @ MIA)",
@@ -4221,7 +4233,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -323,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 65.0,
+     "result": "win",
+     "final": {
+      "MIA": 12.0,
+      "NYJ": 23.0
+     }
     },
     {
      "desc": "Jaxon Smith-Njigba 6+ Receptions (SEA @ SF)",
@@ -4239,8 +4257,8 @@
     }
    ],
    "legs_total": 5,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 3,
    "legs_push": 0,
    "sunk_by": []
   },
@@ -4275,7 +4293,13 @@
      "side": "over",
      "line": 29.5,
      "odds": -122,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 27.0,
+     "result": "loss",
+     "final": {
+      "JAX": 37.0,
+      "TEN": 20.0
+     }
     },
     {
      "desc": "Josh Cameron 40+ Receiving Yards (TEN @ JAX)",
@@ -4289,7 +4313,13 @@
      "side": "over",
      "line": 39.5,
      "odds": -142,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 58.0,
+     "result": "win",
+     "final": {
+      "JAX": 37.0,
+      "TEN": 20.0
+     }
     },
     {
      "desc": "Caleb Douglas 40+ Receiving Yards (NYJ @ MIA)",
@@ -4303,7 +4333,13 @@
      "side": "over",
      "line": 39.5,
      "odds": -155,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 49.0,
+     "result": "win",
+     "final": {
+      "MIA": 12.0,
+      "NYJ": 23.0
+     }
     },
     {
      "desc": "Omarion Hampton 50+ Rushing Yards (NE @ LAC)",
@@ -4321,10 +4357,13 @@
     }
    ],
    "legs_total": 4,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 2,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Chimere Dike 30+ Receiving Yards (TEN @ JAX)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w12-bb-1129",
@@ -4381,7 +4420,13 @@
      "side": "over",
      "line": 4.5,
      "odds": -474,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 8.0,
+     "result": "win",
+     "final": {
+      "MIN": 28.0,
+      "ATL": 14.0
+     }
     },
     {
      "desc": "Nico Collins 40+ Receiving Yards (BAL @ HOU)",
@@ -4395,7 +4440,13 @@
      "side": "over",
      "line": 39.5,
      "odds": -316,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 102.0,
+     "result": "win",
+     "final": {
+      "HOU": 26.0,
+      "BAL": 23.0
+     }
     },
     {
      "desc": "Ollie Gordon II 50+ Rushing Yards (NYJ @ MIA)",
@@ -4409,7 +4460,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -290,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 65.0,
+     "result": "win",
+     "final": {
+      "MIA": 12.0,
+      "NYJ": 23.0
+     }
     },
     {
      "desc": "Travis Etienne Jr. 30+ Rushing Yards (NO @ CIN)",
@@ -4423,7 +4480,13 @@
      "side": "over",
      "line": 29.5,
      "odds": -316,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 47.0,
+     "result": "win",
+     "final": {
+      "CIN": 19.0,
+      "NO": 9.0
+     }
     },
     {
      "desc": "Malik Nabers 5+ Receptions (NYG @ IND)",
@@ -4437,7 +4500,13 @@
      "side": "over",
      "line": 4.5,
      "odds": -222,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 4.0,
+     "result": "loss",
+     "final": {
+      "IND": 30.0,
+      "NYG": 34.0
+     }
     },
     {
      "desc": "Jakobi Meyers 40+ Receiving Yards (TEN @ JAX)",
@@ -4451,7 +4520,13 @@
      "side": "over",
      "line": 39.5,
      "odds": -373,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 60.0,
+     "result": "win",
+     "final": {
+      "JAX": 37.0,
+      "TEN": 20.0
+     }
     },
     {
      "desc": "Rhamondre Stevenson 30+ Rushing Yards (NE @ LAC)",
@@ -4511,10 +4586,13 @@
     }
    ],
    "legs_total": 10,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 6,
+   "legs_hit": 5,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Malik Nabers 5+ Receptions (NYG @ IND)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w12-5050-1129",
@@ -4546,7 +4624,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -390,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 110.0,
+     "result": "win",
+     "final": {
+      "HOU": 26.0,
+      "BAL": 23.0
+     }
     },
     {
      "desc": "Jakobi Meyers 50+ Receiving Yards (TEN @ JAX)",
@@ -4560,7 +4644,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -270,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 60.0,
+     "result": "win",
+     "final": {
+      "JAX": 37.0,
+      "TEN": 20.0
+     }
     },
     {
      "desc": "Omarion Hampton 50+ Rushing Yards (NE @ LAC)",
@@ -4578,8 +4668,8 @@
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 2,
+   "legs_hit": 2,
    "legs_push": 0,
    "sunk_by": []
   },
@@ -4614,7 +4704,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -104,
-     "odds_source": "opening"
+     "odds_source": "opening",
+     "actual": 1.0,
+     "result": "win",
+     "final": {
+      "CIN": 19.0,
+      "NO": 9.0
+     }
     },
     {
      "desc": "Chase Brown 30+ Rushing Yards (NO @ CIN)",
@@ -4628,7 +4724,13 @@
      "side": "over",
      "line": 29.5,
      "odds": -107,
-     "odds_source": "opening"
+     "odds_source": "opening",
+     "actual": 27.0,
+     "result": "loss",
+     "final": {
+      "CIN": 19.0,
+      "NO": 9.0
+     }
     },
     {
      "desc": "Christian McCaffrey 3+ Receptions (SEA @ SF)",
@@ -4688,10 +4790,13 @@
     }
    ],
    "legs_total": 6,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 2,
+   "legs_hit": 1,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Chase Brown 30+ Rushing Yards (NO @ CIN)"
+   ],
+   "result": "loss"
   }
  ],
  "record": {
@@ -4735,17 +4840,17 @@
   "parlay": {
    "overall": {
     "w": 1,
-    "l": 28,
+    "l": 31,
     "p": 0,
-    "units": -27.1,
-    "units_n": 29
+    "units": -30.1,
+    "units_n": 32
    },
    "nfl": {
     "w": 0,
-    "l": 18,
+    "l": 21,
     "p": 0,
-    "units": -18,
-    "units_n": 18
+    "units": -21,
+    "units_n": 21
    },
    "mlb": {
     "w": 0,
@@ -4806,10 +4911,10 @@
   },
   "full_season": {
    "w": 6,
-   "l": 29,
+   "l": 32,
    "p": 1,
-   "units": -24.14,
-   "units_n": 36
+   "units": -27.14,
+   "units_n": 39
   },
   "categories": {
    "best": {
@@ -4821,20 +4926,20 @@
    },
    "parlays": {
     "w": 1,
-    "l": 28,
+    "l": 31,
     "p": 0,
-    "units": -27.1,
-    "units_n": 29
+    "units": -30.1,
+    "units_n": 32
    }
   },
   "parlay_legs": {
-   "w": 89,
-   "l": 50,
+   "w": 102,
+   "l": 53,
    "p": 0,
-   "units": -9.16,
-   "units_n": 139
+   "units": -6.79,
+   "units_n": 155
   },
-  "pending": 8,
+  "pending": 5,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }

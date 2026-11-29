@@ -3444,7 +3444,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-12-cant-quit-atlanta-the-thanksgiving-slate/",
    "episode_date": "2026-11-24",
-   "id": "aic-w12-130"
+   "id": "aic-w12-130",
+   "result": "push",
+   "final": {
+    "CIN": 19.0,
+    "NO": 9.0
+   }
   },
   {
    "sport": "nfl",
@@ -3462,7 +3467,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-12-cant-quit-atlanta-the-thanksgiving-slate/",
    "episode_date": "2026-11-24",
-   "id": "aic-w12-131"
+   "id": "aic-w12-131",
+   "result": "win",
+   "final": {
+    "IND": 30.0,
+    "NYG": 34.0
+   }
   },
   {
    "sport": "nfl",
@@ -3480,7 +3490,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-12-cant-quit-atlanta-the-thanksgiving-slate/",
    "episode_date": "2026-11-24",
-   "id": "aic-w12-132"
+   "id": "aic-w12-132",
+   "result": "loss",
+   "final": {
+    "MIA": 12.0,
+    "NYJ": 23.0
+   }
   },
   {
    "sport": "nfl",
@@ -3498,7 +3513,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-12-cant-quit-atlanta-the-thanksgiving-slate/",
    "episode_date": "2026-11-24",
-   "id": "aic-w12-133"
+   "id": "aic-w12-133",
+   "result": "loss",
+   "final": {
+    "MIN": 28.0,
+    "ATL": 14.0
+   }
   },
   {
    "sport": "nfl",
@@ -3516,7 +3536,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-12-cant-quit-atlanta-the-thanksgiving-slate/",
    "episode_date": "2026-11-24",
-   "id": "aic-w12-134"
+   "id": "aic-w12-134",
+   "result": "win",
+   "final": {
+    "MIN": 28.0,
+    "ATL": 14.0
+   }
   },
   {
    "sport": "nfl",
@@ -3535,7 +3560,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-12-cant-quit-atlanta-the-thanksgiving-slate/",
    "episode_date": "2026-11-24",
-   "id": "aic-w12-135"
+   "id": "aic-w12-135",
+   "result": "win",
+   "final": {
+    "JAX": 37.0,
+    "TEN": 20.0
+   }
   },
   {
    "sport": "nfl",
@@ -3611,18 +3641,18 @@
  "record": {
   "straight": {
    "overall": {
-    "w": 63,
-    "l": 62,
-    "p": 4,
-    "units": -1.27,
-    "units_n": 129
+    "w": 66,
+    "l": 64,
+    "p": 5,
+    "units": -0.38,
+    "units_n": 135
    },
    "nfl": {
-    "w": 57,
-    "l": 57,
-    "p": 4,
-    "units": -1.44,
-    "units_n": 118
+    "w": 60,
+    "l": 59,
+    "p": 5,
+    "units": -0.56,
+    "units_n": 124
    },
    "mlb": {
     "w": 2,
@@ -3684,18 +3714,18 @@
    }
   },
   "overall": {
-   "w": 63,
-   "l": 62,
-   "p": 4,
-   "units": -1.27,
-   "units_n": 129
+   "w": 66,
+   "l": 64,
+   "p": 5,
+   "units": -0.38,
+   "units_n": 135
   },
   "nfl": {
-   "w": 57,
-   "l": 57,
-   "p": 4,
-   "units": -1.44,
-   "units_n": 118
+   "w": 60,
+   "l": 59,
+   "p": 5,
+   "units": -0.56,
+   "units_n": 124
   },
   "mlb": {
    "w": 2,
@@ -3725,7 +3755,7 @@
    "units": 5.2,
    "units_n": 25
   },
-  "pending": 10,
+  "pending": 4,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
