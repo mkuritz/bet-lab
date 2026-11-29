@@ -161,6 +161,24 @@
    "desc": "Instagram story: in-game score screenshot (TCU @ TTU)",
    "reason": "posted after result",
    "source_url": "https://www.instagram.com/sportsbettingeducation/"
+  },
+  {
+   "date": "2026-11-28",
+   "desc": "Instagram story: 3-leg soccer/CFB moneyline combo (Leeds, Navy, Liberty) shown with relative time only; first leg already underway by posting",
+   "reason": "posting time not shown",
+   "source_url": "https://www.instagram.com/sportsbettingeducation/"
+  },
+  {
+   "date": "2026-11-28",
+   "desc": "Instagram reel: promo reel with account balance screenshot, no legs",
+   "reason": "no new pick",
+   "source_url": "https://www.instagram.com/sportsbettingeducation/reel/DgTB4ldy4YM/"
+  },
+  {
+   "date": "2026-11-28",
+   "desc": "Instagram story: commentary, DM screenshots and balance screenshot",
+   "reason": "no new pick",
+   "source_url": "https://www.instagram.com/sportsbettingeducation/"
   }
  ],
  "picks": [
@@ -799,6 +817,6 @@
    "units_n": 1
   },
   "futures_open": 1,
-  "skipped": 26
+  "skipped": 29
  }
 }
