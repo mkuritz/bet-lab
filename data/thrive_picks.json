@@ -179,6 +179,30 @@
    "desc": "Instagram story: commentary, DM screenshots and balance screenshot",
    "reason": "no new pick",
    "source_url": "https://www.instagram.com/sportsbettingeducation/"
+  },
+  {
+   "date": "2026-11-29",
+   "desc": "Instagram carousel: settled combo slips and portfolio screenshots",
+   "reason": "posted after result",
+   "source_url": "https://www.instagram.com/sportsbettingeducation/p/DgUB2S4gBHO/"
+  },
+  {
+   "date": "2026-11-28",
+   "desc": "Instagram reel: single large Big Ten championship ticket mentioned, no price or ticket shown",
+   "reason": "legs not shown",
+   "source_url": "https://www.instagram.com/sportsbettingeducation/reel/DgT_yQBg9YU/"
+  },
+  {
+   "date": "2026-11-29",
+   "desc": "Instagram post: commentary only",
+   "reason": "no new pick",
+   "source_url": "https://www.instagram.com/sportsbettingeducation/p/DgU4KZaEU7r/"
+  },
+  {
+   "date": "2026-11-29",
+   "desc": "Instagram stories: settled combo and first-half prop slips, hold-message, testimonials and promo",
+   "reason": "posted after result",
+   "source_url": "https://www.instagram.com/sportsbettingeducation/"
   }
  ],
  "picks": [
@@ -817,6 +841,6 @@
    "units_n": 1
   },
   "futures_open": 1,
-  "skipped": 29
+  "skipped": 33
  }
 }
