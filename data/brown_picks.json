@@ -4134,12 +4134,18 @@
      "side": "over",
      "line": 19.5,
      "odds": -282,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 25.0,
+     "result": "win",
+     "final": {
+      "HOU": 131.0,
+      "PHI": 93.0
+     }
     }
    ],
    "legs_total": 2,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 1,
+   "legs_hit": 1,
    "legs_push": 0,
    "sunk_by": []
   },
@@ -4455,11 +4461,11 @@
    }
   },
   "parlay_legs": {
-   "w": 88,
+   "w": 89,
    "l": 50,
    "p": 0,
-   "units": -9.51,
-   "units_n": 138
+   "units": -9.16,
+   "units_n": 139
   },
   "pending": 4,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
