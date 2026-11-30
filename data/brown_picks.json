@@ -4853,7 +4853,13 @@
      "side": "under",
      "line": 206.5,
      "odds": -113,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 270.0,
+     "result": "loss",
+     "final": {
+      "CLE": 13.0,
+      "LV": 16.0
+     }
     },
     {
      "desc": "Fernando Mendoza Under 185.5 Passing Yards (LV @ CLE)",
@@ -4867,7 +4873,13 @@
      "side": "under",
      "line": 185.5,
      "odds": -113,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 174.0,
+     "result": "win",
+     "final": {
+      "CLE": 13.0,
+      "LV": 16.0
+     }
     },
     {
      "desc": "Kevin Concepcion Under 46.5 Receiving Yards (LV @ CLE)",
@@ -4895,14 +4907,23 @@
      "side": "under",
      "line": 30.5,
      "odds": -113,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 24.0,
+     "result": "win",
+     "final": {
+      "CLE": 13.0,
+      "LV": 16.0
+     }
     }
    ],
    "legs_total": 4,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 2,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Deshaun Watson Under 206.5 Passing Yards (LV @ CLE)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w12-snfsgp-1129",
@@ -4935,7 +4956,13 @@
      "side": "over",
      "line": 9.5,
      "odds": -228,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 10.0,
+     "result": "win",
+     "final": {
+      "CLE": 13.0,
+      "LV": 16.0
+     }
     },
     {
      "desc": "Quinshon Judkins 40+ Rushing Yards (LV @ CLE)",
@@ -4949,7 +4976,13 @@
      "side": "over",
      "line": 39.5,
      "odds": -324,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 42.0,
+     "result": "win",
+     "final": {
+      "CLE": 13.0,
+      "LV": 16.0
+     }
     },
     {
      "desc": "Ashton Jeanty 3+ Receptions (LV @ CLE)",
@@ -4963,14 +4996,21 @@
      "side": "over",
      "line": 2.5,
      "odds": -162,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 3.0,
+     "result": "win",
+     "final": {
+      "CLE": 13.0,
+      "LV": 16.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 3,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [],
+   "result": "win"
   }
  ],
  "record": {
@@ -5013,18 +5053,18 @@
   },
   "parlay": {
    "overall": {
-    "w": 3,
-    "l": 31,
+    "w": 4,
+    "l": 32,
     "p": 0,
-    "units": -25.62,
-    "units_n": 34
+    "units": -25.59,
+    "units_n": 36
    },
    "nfl": {
-    "w": 2,
-    "l": 21,
+    "w": 3,
+    "l": 22,
     "p": 0,
-    "units": -16.52,
-    "units_n": 23
+    "units": -16.49,
+    "units_n": 25
    },
    "mlb": {
     "w": 0,
@@ -5084,11 +5124,11 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 8,
-   "l": 33,
+   "w": 9,
+   "l": 34,
    "p": 1,
-   "units": -23.66,
-   "units_n": 42
+   "units": -23.63,
+   "units_n": 44
   },
   "categories": {
    "best": {
@@ -5099,21 +5139,21 @@
     "units_n": 8
    },
    "parlays": {
-    "w": 3,
-    "l": 31,
+    "w": 4,
+    "l": 32,
     "p": 0,
-    "units": -25.62,
-    "units_n": 34
+    "units": -25.59,
+    "units_n": 36
    }
   },
   "parlay_legs": {
-   "w": 105,
-   "l": 53,
+   "w": 110,
+   "l": 54,
    "p": 0,
-   "units": -5.73,
-   "units_n": 158
+   "units": -3.59,
+   "units_n": 164
   },
-  "pending": 4,
+  "pending": 2,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
