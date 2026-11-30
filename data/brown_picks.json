@@ -4259,14 +4259,21 @@
      "side": "over",
      "line": 5.5,
      "odds": -352,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 7.0,
+     "result": "win",
+     "final": {
+      "SF": 20.0,
+      "SEA": 17.0
+     }
     }
    ],
    "legs_total": 5,
-   "legs_graded": 4,
-   "legs_hit": 4,
+   "legs_graded": 5,
+   "legs_hit": 5,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [],
+   "result": "win"
   },
   {
    "id": "cb-w12-coach-1129",
@@ -4816,6 +4823,154 @@
     "Chase Brown 30+ Rushing Yards (NO @ CIN)"
    ],
    "result": "loss"
+  },
+  {
+   "id": "cb-w12-snfunder-1129",
+   "date": "2026-11-29",
+   "week": 12,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "SNF Unders Parlay (4 legs)",
+   "odds": 563,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2127150779853144387",
+   "source_label": "X post",
+   "posted_at": "2026-11-29T21:20:41Z",
+   "ticket": "SNFUnder",
+   "legs": [
+    {
+     "desc": "Deshaun Watson Under 206.5 Passing Yards (LV @ CLE)",
+     "sport": "nfl",
+     "espn_event_id": "401873086",
+     "team": "CLE",
+     "type": "prop",
+     "player": "Deshaun Watson",
+     "stat_cat": "passing",
+     "stat_key": "YDS",
+     "side": "under",
+     "line": 206.5,
+     "odds": -113,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Fernando Mendoza Under 185.5 Passing Yards (LV @ CLE)",
+     "sport": "nfl",
+     "espn_event_id": "401873086",
+     "team": "LV",
+     "type": "prop",
+     "player": "Fernando Mendoza",
+     "stat_cat": "passing",
+     "stat_key": "YDS",
+     "side": "under",
+     "line": 185.5,
+     "odds": -113,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Kevin Concepcion Under 46.5 Receiving Yards (LV @ CLE)",
+     "sport": "nfl",
+     "espn_event_id": "401873086",
+     "team": "CLE",
+     "type": "prop",
+     "player": "Kevin Concepcion",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "under",
+     "line": 46.5,
+     "odds": -113,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Tre Tucker Under 30.5 Receiving Yards (LV @ CLE)",
+     "sport": "nfl",
+     "espn_event_id": "401873086",
+     "team": "LV",
+     "type": "prop",
+     "player": "Tre Tucker",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "under",
+     "line": 30.5,
+     "odds": -113,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 4,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
+  },
+  {
+   "id": "cb-w12-snfsgp-1129",
+   "date": "2026-11-29",
+   "week": 12,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "SNF Same Game Parlay (3 legs)",
+   "odds": 103,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2127170237061841384",
+   "source_label": "X post",
+   "posted_at": "2026-11-29T22:38:00Z",
+   "ticket": "Wk12SNF",
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to +134 not used for units",
+   "boosted_odds": 134,
+   "legs": [
+    {
+     "desc": "Fernando Mendoza 10+ Rushing Yards (LV @ CLE)",
+     "sport": "nfl",
+     "espn_event_id": "401873086",
+     "team": "LV",
+     "type": "prop",
+     "player": "Fernando Mendoza",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 9.5,
+     "odds": -228,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Quinshon Judkins 40+ Rushing Yards (LV @ CLE)",
+     "sport": "nfl",
+     "espn_event_id": "401873086",
+     "team": "CLE",
+     "type": "prop",
+     "player": "Quinshon Judkins",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 39.5,
+     "odds": -324,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Ashton Jeanty 3+ Receptions (LV @ CLE)",
+     "sport": "nfl",
+     "espn_event_id": "401873086",
+     "team": "LV",
+     "type": "prop",
+     "player": "Ashton Jeanty",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 2.5,
+     "odds": -162,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 3,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
   }
  ],
  "record": {
@@ -4858,18 +5013,18 @@
   },
   "parlay": {
    "overall": {
-    "w": 2,
+    "w": 3,
     "l": 31,
     "p": 0,
-    "units": -28.63,
-    "units_n": 33
+    "units": -25.62,
+    "units_n": 34
    },
    "nfl": {
-    "w": 1,
+    "w": 2,
     "l": 21,
     "p": 0,
-    "units": -19.53,
-    "units_n": 22
+    "units": -16.52,
+    "units_n": 23
    },
    "mlb": {
     "w": 0,
@@ -4929,11 +5084,11 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 7,
+   "w": 8,
    "l": 33,
    "p": 1,
-   "units": -26.67,
-   "units_n": 41
+   "units": -23.66,
+   "units_n": 42
   },
   "categories": {
    "best": {
@@ -4944,21 +5099,21 @@
     "units_n": 8
    },
    "parlays": {
-    "w": 2,
+    "w": 3,
     "l": 31,
     "p": 0,
-    "units": -28.63,
-    "units_n": 33
+    "units": -25.62,
+    "units_n": 34
    }
   },
   "parlay_legs": {
-   "w": 104,
+   "w": 105,
    "l": 53,
    "p": 0,
-   "units": -6.01,
-   "units_n": 157
+   "units": -5.73,
+   "units_n": 158
   },
-  "pending": 3,
+  "pending": 4,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
