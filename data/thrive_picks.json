@@ -203,6 +203,36 @@
    "desc": "Instagram stories: settled combo and first-half prop slips, hold-message, testimonials and promo",
    "reason": "posted after result",
    "source_url": "https://www.instagram.com/sportsbettingeducation/"
+  },
+  {
+   "date": "2026-11-29",
+   "desc": "Instagram carousel: 6-leg and 5-leg conference-championship futures parlay tickets (placed earlier, shown with cash-out values and a voided leg)",
+   "reason": "no new pick",
+   "source_url": "https://www.instagram.com/sportsbettingeducation/p/DgU4KZaEU7r/"
+  },
+  {
+   "date": "2026-11-29",
+   "desc": "Instagram carousel: settled winning combo tickets and first-half prop slips, all marked won",
+   "reason": "posted after result",
+   "source_url": "https://www.instagram.com/sportsbettingeducation/p/DgUB2S4gBHO/"
+  },
+  {
+   "date": "2026-11-29",
+   "desc": "Instagram reel: Big Ten title commentary, no legs shown",
+   "reason": "legs not shown",
+   "source_url": "https://www.instagram.com/sportsbettingeducation/reel/DgT_yQBg9YU/"
+  },
+  {
+   "date": "2026-11-29",
+   "desc": "Instagram reel: account balance proof with live positions, no pick legs",
+   "reason": "no new pick",
+   "source_url": "https://www.instagram.com/sportsbettingeducation/reel/DgVsxQ7S_OJ/"
+  },
+  {
+   "date": "2026-11-29",
+   "desc": "Instagram story: settled combo tickets, settled first-half prop slip, DM screenshots and balance screenshot",
+   "reason": "posted after result",
+   "source_url": "https://www.instagram.com/sportsbettingeducation/"
   }
  ],
  "picks": [
@@ -841,6 +871,6 @@
    "units_n": 1
   },
   "futures_open": 1,
-  "skipped": 33
+  "skipped": 38
  }
 }

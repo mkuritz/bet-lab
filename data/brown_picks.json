@@ -4179,7 +4179,13 @@
      "side": "over",
      "line": 5.5,
      "odds": -294,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 6.0,
+     "result": "win",
+     "final": {
+      "ARI": 17.0,
+      "WSH": 27.0
+     }
     },
     {
      "desc": "Zay Flowers 50+ Receiving Yards (BAL @ HOU)",
@@ -4257,8 +4263,8 @@
     }
    ],
    "legs_total": 5,
-   "legs_graded": 3,
-   "legs_hit": 3,
+   "legs_graded": 4,
+   "legs_hit": 4,
    "legs_push": 0,
    "sunk_by": []
   },
@@ -4388,7 +4394,13 @@
    "book": "Book B",
    "source_url": "https://x.com/CodyBrownBets/status/2127039918186656065",
    "source_label": "X post",
-   "posted_at": "2026-11-29T14:00:09Z"
+   "posted_at": "2026-11-29T14:00:09Z",
+   "actual": 32.0,
+   "result": "loss",
+   "final": {
+    "ARI": 17.0,
+    "WSH": 27.0
+   }
   },
   {
    "id": "cb-w12-olpg-1129",
@@ -4664,14 +4676,21 @@
      "side": "over",
      "line": 49.5,
      "odds": -230,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 100.0,
+     "result": "win",
+     "final": {
+      "LAC": 10.0,
+      "NE": 35.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 2,
-   "legs_hit": 2,
+   "legs_graded": 3,
+   "legs_hit": 3,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [],
+   "result": "win"
   },
   {
    "id": "cb-w12-weather-1129",
@@ -4803,17 +4822,17 @@
   "straight": {
    "overall": {
     "w": 5,
-    "l": 1,
+    "l": 2,
     "p": 1,
-    "units": 2.96,
-    "units_n": 7
+    "units": 1.96,
+    "units_n": 8
    },
    "nfl": {
     "w": 2,
-    "l": 0,
+    "l": 1,
     "p": 0,
-    "units": 1.45,
-    "units_n": 2
+    "units": 0.45,
+    "units_n": 3
    },
    "mlb": {
     "w": 0,
@@ -4839,18 +4858,18 @@
   },
   "parlay": {
    "overall": {
-    "w": 1,
+    "w": 2,
     "l": 31,
     "p": 0,
-    "units": -30.1,
-    "units_n": 32
+    "units": -28.63,
+    "units_n": 33
    },
    "nfl": {
-    "w": 0,
+    "w": 1,
     "l": 21,
     "p": 0,
-    "units": -21,
-    "units_n": 21
+    "units": -19.53,
+    "units_n": 22
    },
    "mlb": {
     "w": 0,
@@ -4876,17 +4895,17 @@
   },
   "overall": {
    "w": 5,
-   "l": 1,
+   "l": 2,
    "p": 1,
-   "units": 2.96,
-   "units_n": 7
+   "units": 1.96,
+   "units_n": 8
   },
   "nfl": {
    "w": 2,
-   "l": 0,
+   "l": 1,
    "p": 0,
-   "units": 1.45,
-   "units_n": 2
+   "units": 0.45,
+   "units_n": 3
   },
   "mlb": {
    "w": 0,
@@ -4910,36 +4929,36 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 6,
-   "l": 32,
+   "w": 7,
+   "l": 33,
    "p": 1,
-   "units": -27.14,
-   "units_n": 39
+   "units": -26.67,
+   "units_n": 41
   },
   "categories": {
    "best": {
     "w": 5,
-    "l": 1,
+    "l": 2,
     "p": 1,
-    "units": 2.96,
-    "units_n": 7
+    "units": 1.96,
+    "units_n": 8
    },
    "parlays": {
-    "w": 1,
+    "w": 2,
     "l": 31,
     "p": 0,
-    "units": -30.1,
-    "units_n": 32
+    "units": -28.63,
+    "units_n": 33
    }
   },
   "parlay_legs": {
-   "w": 102,
+   "w": 104,
    "l": 53,
    "p": 0,
-   "units": -6.79,
-   "units_n": 155
+   "units": -6.01,
+   "units_n": 157
   },
-  "pending": 5,
+  "pending": 3,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
