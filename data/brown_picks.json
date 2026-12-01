@@ -5043,7 +5043,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -140,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 2.0,
+     "result": "win",
+     "final": {
+      "TB": 20.0,
+      "CAR": 38.0
+     }
     },
     {
      "desc": "Chuba Hubbard Anytime TD (CAR @ TB)",
@@ -5057,7 +5063,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -105,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 3.0,
+     "result": "win",
+     "final": {
+      "TB": 20.0,
+      "CAR": 38.0
+     }
     },
     {
      "desc": "Ted Hurst Over 1.5 Receptions (CAR @ TB)",
@@ -5071,7 +5083,13 @@
      "side": "over",
      "line": 1.5,
      "odds": -200,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 3.0,
+     "result": "win",
+     "final": {
+      "TB": 20.0,
+      "CAR": 38.0
+     }
     },
     {
      "desc": "Darren Waller 20+ Receiving Yards (CAR @ TB)",
@@ -5085,14 +5103,23 @@
      "side": "over",
      "line": 19.5,
      "odds": -228,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 14.0,
+     "result": "loss",
+     "final": {
+      "TB": 20.0,
+      "CAR": 38.0
+     }
     }
    ],
    "legs_total": 4,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 4,
+   "legs_hit": 3,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Darren Waller 20+ Receiving Yards (CAR @ TB)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w12-mnfsgp-1130",
@@ -5124,7 +5151,13 @@
      "side": "over",
      "line": 69.5,
      "odds": -209,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 144.0,
+     "result": "win",
+     "final": {
+      "TB": 20.0,
+      "CAR": 38.0
+     }
     },
     {
      "desc": "Chuba Hubbard 2+ Receptions (CAR @ TB)",
@@ -5138,7 +5171,13 @@
      "side": "over",
      "line": 1.5,
      "odds": -421,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 4.0,
+     "result": "win",
+     "final": {
+      "TB": 20.0,
+      "CAR": 38.0
+     }
     },
     {
      "desc": "Emeka Egbuka 3+ Receptions (CAR @ TB)",
@@ -5152,14 +5191,21 @@
      "side": "over",
      "line": 2.5,
      "odds": -314,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 7.0,
+     "result": "win",
+     "final": {
+      "TB": 20.0,
+      "CAR": 38.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 3,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [],
+   "result": "win"
   },
   {
    "id": "cb-w12-nbapar-1130",
@@ -5191,7 +5237,13 @@
      "side": "over",
      "line": 9.5,
      "odds": -211,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 7.0,
+     "result": "loss",
+     "final": {
+      "CHA": 115.0,
+      "WSH": 103.0
+     }
     },
     {
      "desc": "Amen Thompson 20+ Pts+Reb (LAL @ HOU)",
@@ -5205,7 +5257,13 @@
      "side": "over",
      "line": 19.5,
      "odds": -227,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 28.0,
+     "result": "win",
+     "final": {
+      "HOU": 110.0,
+      "LAL": 105.0
+     }
     },
     {
      "desc": "Zion Williamson 25+ Pts+Reb (NO @ SAC)",
@@ -5223,10 +5281,13 @@
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 2,
+   "legs_hit": 1,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Moussa Diabate 10+ Rebounds (WSH @ CHA)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w12-nbadbl-1130",
@@ -5258,7 +5319,13 @@
      "side": "over",
      "line": 24.5,
      "odds": -138,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 22.0,
+     "result": "loss",
+     "final": {
+      "DAL": 101.0,
+      "BOS": 125.0
+     }
     },
     {
      "desc": "Domantas Sabonis 12+ Rebounds (NO @ SAC)",
@@ -5276,10 +5343,13 @@
     }
    ],
    "legs_total": 2,
-   "legs_graded": 0,
+   "legs_graded": 1,
    "legs_hit": 0,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Jayson Tatum 25+ Points (BOS @ DAL)"
+   ],
+   "result": "loss"
   }
  ],
  "record": {
@@ -5322,18 +5392,18 @@
   },
   "parlay": {
    "overall": {
-    "w": 4,
-    "l": 32,
+    "w": 5,
+    "l": 35,
     "p": 0,
-    "units": -25.59,
-    "units_n": 36
+    "units": -26.96,
+    "units_n": 40
    },
    "nfl": {
-    "w": 3,
-    "l": 22,
+    "w": 4,
+    "l": 23,
     "p": 0,
-    "units": -16.49,
-    "units_n": 25
+    "units": -15.86,
+    "units_n": 27
    },
    "mlb": {
     "w": 0,
@@ -5344,10 +5414,10 @@
    },
    "nba": {
     "w": 1,
-    "l": 9,
+    "l": 11,
     "p": 0,
-    "units": -8.1,
-    "units_n": 10
+    "units": -10.1,
+    "units_n": 12
    },
    "ncaaf": {
     "w": 0,
@@ -5393,11 +5463,11 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 9,
-   "l": 34,
+   "w": 10,
+   "l": 37,
    "p": 1,
-   "units": -23.63,
-   "units_n": 44
+   "units": -25.0,
+   "units_n": 48
   },
   "categories": {
    "best": {
@@ -5408,21 +5478,21 @@
     "units_n": 8
    },
    "parlays": {
-    "w": 4,
-    "l": 32,
+    "w": 5,
+    "l": 35,
     "p": 0,
-    "units": -25.59,
-    "units_n": 36
+    "units": -26.96,
+    "units_n": 40
    }
   },
   "parlay_legs": {
-   "w": 110,
-   "l": 54,
+   "w": 117,
+   "l": 57,
    "p": 0,
-   "units": -3.59,
-   "units_n": 164
+   "units": -2.95,
+   "units_n": 174
   },
-  "pending": 6,
+  "pending": 2,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
