@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T19:49:03+00:00",
+"updated": "2026-12-01T20:48:21+00:00",
 "slate": "2026-12-01",
 "players": [
 {
@@ -444,7 +444,7 @@
 "team_stats": "2026-12-01T15:01:32+00:00"
 },
 "why": "Kirill Kaprizov has two or more points in 52% of 29 games this season and 60% of his last 10 (31% last season). He reached 1+ point (one short of the line or better) in 75% of his last 40, on 21.8 minutes a night over the last 10 and 2.9 shots a game, with a spot on power-play unit 1. ANA allows 3.11 goals a game to forwards (#3 of 32, 1 = most). Projected goalie Lukas Dostal is at a 0.855 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8480803-p2",
@@ -4740,7 +4740,7 @@
 "team_stats": "2026-12-01T15:01:32+00:00"
 },
 "why": "Jesper Bratt has two or more points in 19% of 27 games this season and 10% of his last 10 (22% last season). He reached 1+ point (one short of the line or better) in 60% of his last 40, on 17.0 minutes a night over the last 10 and 2.1 shots a game, with a spot on power-play unit 1. SJ allows 2.93 goals a game to forwards (#8 of 32, 1 = most). Projected goalie Yaroslav Askarov is at a 0.888 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8485366-p2",
@@ -5332,7 +5332,7 @@
 "team_stats": "2026-12-01T15:01:32+00:00"
 },
 "why": "Rasmus Dahlin has two or more points in 22% of 23 games this season and 30% of his last 10 (25% last season). He reached 1+ point (one short of the line or better) in 63% of his last 40, on 24.8 minutes a night over the last 10 and 2.5 shots a game, with a spot on power-play unit 1. EDM allows 0.55 goals a game to defensemen (#9 of 32, 1 = most). Projected goalie Tristan Jarry is at a 0.905 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8482078-p2",
@@ -5480,7 +5480,7 @@
 "team_stats": "2026-12-01T15:01:32+00:00"
 },
 "why": "Lucas Raymond has two or more points in 31% of 26 games this season and 30% of his last 10 (25% last season). He reached 1+ point (one short of the line or better) in 60% of his last 40, on 18.6 minutes a night over the last 10 and 2.5 shots a game, with a spot on power-play unit 1. CGY allows 2.86 goals a game to forwards (#10 of 32, 1 = most). Projected goalie Dustin Wolf is at a 0.904 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8485366-s5",
@@ -5628,7 +5628,7 @@
 "team_stats": "2026-12-01T15:01:32+00:00"
 },
 "why": "Matthew Schaefer has five or more shots on goal in 27% of 26 games this season and 30% of his last 10 (13% last season). He reached 4+ shots on goal (one short of the line or better) in 43% of his last 40, on 26.8 minutes a night over the last 10 and 3.5 shots a game, with a spot on power-play unit 1. FLA allows 7.2 shots a game to defensemen (#20 of 32, 1 = most).",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8479420-s5",
@@ -5776,7 +5776,7 @@
 "team_stats": "2026-12-01T15:01:32+00:00"
 },
 "why": "Tage Thompson has five or more shots on goal in 35% of 26 games this season and 20% of his last 10 (30% last season). He reached 4+ shots on goal (one short of the line or better) in 45% of his last 40, on 20.3 minutes a night over the last 10 and 3.4 shots a game, with a spot on power-play unit 1. EDM allows 18.9 shots a game to forwards (#21 of 32, 1 = most).",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8478403-s5",
@@ -5924,7 +5924,7 @@
 "team_stats": "2026-12-01T15:01:32+00:00"
 },
 "why": "Jack Eichel has five or more shots on goal in 18% of 28 games this season and 30% of his last 10 (24% last season). He reached 4+ shots on goal (one short of the line or better) in 43% of his last 40, on 21.7 minutes a night over the last 10 and 2.9 shots a game, with a spot on power-play unit 1. LA allows 20.0 shots a game to forwards (#12 of 32, 1 = most).",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8478493-s5",
@@ -6220,7 +6220,7 @@
 "team_stats": "2026-12-01T15:01:32+00:00"
 },
 "why": "Jack Quinn has five or more shots on goal in 12% of 26 games this season and 20% of his last 10 (9% last season). He reached 4+ shots on goal (one short of the line or better) in 40% of his last 40, on 18.0 minutes a night over the last 10 and 3.1 shots a game, with a spot on power-play unit 1. EDM allows 18.9 shots a game to forwards (#21 of 32, 1 = most).",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8477934-g2",
@@ -6368,7 +6368,7 @@
 "team_stats": "2026-12-01T15:01:32+00:00"
 },
 "why": "Leon Draisaitl has two or more goals in 24% of 29 games this season and 10% of his last 10 (9% last season). He reached 1+ goal (one short of the line or better) in 60% of his last 40, on 23.1 minutes a night over the last 10 and 3.4 shots a game, with a spot on power-play unit 1. BUF allows 3.08 goals a game to forwards (#5 of 32, 1 = most). Projected goalie Ukko-Pekka Luukkonen is at a 0.892 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8482155-s5",
@@ -6516,7 +6516,7 @@
 "team_stats": "2026-12-01T15:01:32+00:00"
 },
 "why": "Alex Laferriere has five or more shots on goal in 25% of 24 games this season and 40% of his last 10 (15% last season). He reached 4+ shots on goal (one short of the line or better) in 33% of his last 40, on 19.8 minutes a night over the last 10 and 3.1 shots a game, with a spot on power-play unit 1. VGK allows 18.5 shots a game to forwards (#22 of 32, 1 = most).",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8477933-s5",
@@ -6664,7 +6664,7 @@
 "team_stats": "2026-12-01T15:01:32+00:00"
 },
 "why": "Sam Reinhart has five or more shots on goal in 19% of 27 games this season and 10% of his last 10 (14% last season). He reached 4+ shots on goal (one short of the line or better) in 28% of his last 40, on 19.8 minutes a night over the last 10 and 2.9 shots a game, with a spot on power-play unit 1. NYI allows 20.7 shots a game to forwards (#8 of 32, 1 = most).",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8478402-g2",
@@ -6812,7 +6812,7 @@
 "team_stats": "2026-12-01T15:01:32+00:00"
 },
 "why": "Connor McDavid has two or more goals in 7% of 29 games this season and 0% of his last 10 (13% last season). He reached 1+ goal (one short of the line or better) in 53% of his last 40, on 24.0 minutes a night over the last 10 and 3.1 shots a game, with a spot on power-play unit 1. BUF allows 3.08 goals a game to forwards (#5 of 32, 1 = most). Projected goalie Ukko-Pekka Luukkonen is at a 0.892 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8483445-g2",
