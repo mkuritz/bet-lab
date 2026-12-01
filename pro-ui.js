@@ -751,7 +751,9 @@ function initQuickSearch(){
  };
  window.BLOpenIntel=openSearch;
 
- const renderResults=q=>{
+ let _qsN=0;
+ const renderResults=async q=>{
+  const n=++_qsN;
   q=q.trim().toLowerCase();
   const curSp=typeof sport!=="undefined"?sport:"nfl";
   const wantScript=/script|matchup|flow|pace|how.*play/i.test(q);
@@ -760,6 +762,14 @@ function initQuickSearch(){
   const wantCbb=/cbb|college basketball|upset|torvik/i.test(q);
   const spMatch=(q.match(/\b(nfl|nba|nhl|mlb|cfb|soccer|cbb|ncaamb)\b/)||[])[1];
   const targetSp=spMatch==="cbb"?"ncaamb":(spMatch||null);
+  const need=targetSp||curSp;
+  const _fullReady=typeof FULL!=="undefined"&&FULL[need];
+  const _loadFull=typeof ensureFull==="function"?ensureFull:(typeof ensureDetail==="function"?ensureDetail:null);
+  if(_loadFull&&need&&!_fullReady){
+    res.innerHTML=`<div class="mut" style="padding:14px 16px">Loading player details…</div>`;
+    await _loadFull(need);
+    if(n!==_qsN)return;
+  }
   {const GSU={nfl:"https://nfllab.sportslabshq.com/game-script.html",cfb:"https://cfblab.sportslabshq.com/game-script.html",nba:"nba-game-script.html",ncaamb:"https://cbblab.sportslabshq.com/game-script.html",nhl:"https://nhllab.sportslabshq.com/game-script.html",mlb:"https://mlblab.sportslabshq.com/game-script.html",soccer:"https://soccerlab.sportslabshq.com/game-script.html"},GSN={nfl:"NFL",cfb:"CFB",nba:"NBA",ncaamb:"CBB",nhl:"NHL",mlb:"MLB",soccer:"Soccer"};
    const fsSp=targetSp||curSp,fsEl=document.getElementById("qsearch-fs");
    if(fsEl)fsEl.innerHTML=`<a href="${GSU[fsSp]||"game-script.html"}" style="color:#53e3a6;font-weight:800;font-size:12px;text-decoration:none">⛶ Full screen: open ${GSN[fsSp]||""} Game Script →</a> <a href="game-script.html" style="color:#94a3b8;font-size:12px;margin-left:10px;text-decoration:none">All sports →</a>`;}
@@ -862,6 +872,7 @@ function initQuickSearch(){
    const t10=window.SLTop10Html(GOLDEN_CACHE,targetSp||"",freeT?2:null);
    if(t10)html=`<div style="margin-bottom:10px;background:rgba(15,23,42,.85);border:1px solid rgba(251,191,36,.35);border-radius:10px;padding:9px 11px">${t10}</div>`+html;
   }
+  if(n!==_qsN)return;
   res.innerHTML=html;
   res.querySelectorAll(".qs-row").forEach(el=>el.onclick=async()=>{
    const h=topHits[+el.dataset.qsi];if(!h)return;

@@ -27,7 +27,7 @@ function inject(r){if(typeof sport=="undefined"||sport!="nba"||!r||!r.aid)return
  load().then(function(d){if(!d)return;DOCN=d.note||"";var x=find(d,r);var old=dr.querySelector("#nbp");if(old)old.remove();if(!x)return;
   var box=document.createElement("div");box.id="nbp";box.setAttribute("data-sl-public","");box.setAttribute("data-plk-no","");box.innerHTML=card(x,r);
   var nbs=dr.querySelector("#nbs"),sp=dr.querySelector(".split");if(nbs)nbs.before(box);else if(sp&&sp.nextSibling)sp.after(box);else dr.appendChild(box)})}
-function hook(){if(typeof window.drawer!="function")return setTimeout(hook,100);if(window.drawer.__nbp)return;var o=window.drawer,w=function(r){var y=o.apply(this,arguments);try{inject(r)}catch(e){console.warn("proj",e)}return y};w.__nbp=1;for(var k in o)w[k]=o[k];window.drawer=w}
+function hook(){if(typeof window.drawer!="function")return setTimeout(hook,100);if(window.drawer.__nbp)return;var o=window.drawer,w=function(r){var y=o.apply(this,arguments);var go=function(){try{inject(r)}catch(e){console.warn("proj",e)}};if(y&&typeof y.then==="function")return y.then(function(v){go();return v});go();return y};w.__nbp=1;for(var k in o)w[k]=o[k];window.drawer=w}
 hook();
 // ---- props table: Proj column after Line ----
 var busy=0;

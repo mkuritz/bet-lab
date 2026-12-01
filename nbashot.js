@@ -67,5 +67,5 @@ function paint(box,aid,r){Promise.all([lg(),pl(aid)]).then(function(x){var L=x[0
 function inject(r){if(typeof sport=="undefined"||sport!="nba"||!r||!r.aid)return;var dr=document.getElementById("drawer");if(!dr)return;
  var old=dr.querySelector("#nbs");if(old)old.remove();var box=document.createElement("div");box.id="nbs";box.setAttribute("data-sl-public","");box.setAttribute("data-plk-no","");box.innerHTML='<h3>🏀 Shot chart</h3><div class="wrap mut">Loading shot chart…</div>';
  var anchor=dr.querySelector(".split");anchor=anchor&&anchor.nextSibling?anchor:null;if(anchor)anchor.after(box);else dr.appendChild(box);paint(box,String(r.aid),r)}
-function hook(){if(typeof window.drawer!="function")return setTimeout(hook,100);if(window.drawer.__nbs)return;var o=window.drawer,w=function(r){var x=o.apply(this,arguments);try{inject(r)}catch(e){console.warn("shot chart",e)}return x};w.__nbs=1;window.drawer=w}
+function hook(){if(typeof window.drawer!="function")return setTimeout(hook,100);if(window.drawer.__nbs)return;var o=window.drawer,w=function(r){var x=o.apply(this,arguments);var go=function(){try{inject(r)}catch(e){console.warn("shot chart",e)}};if(x&&typeof x.then==="function")return x.then(function(v){go();return v});go();return x};w.__nbs=1;for(var k in o)if(w[k]==null)w[k]=o[k];window.drawer=w}
 hook();})();
