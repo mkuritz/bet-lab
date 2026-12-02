@@ -60,6 +60,13 @@
    "desc": "Either-or First TD Scorer Lotto (3 legs)",
    "reason": "legs are either-player first touchdown scorers that can't be graded from a single player's box-score line",
    "source_url": "https://x.com/CodyBrownBets/status/2126783602209738972"
+  },
+  {
+   "date": "2026-12-03",
+   "ticket": "TNFFlyWk13",
+   "desc": "TNF Flyer Week 13 (4 legs)",
+   "reason": "one leg is a two-player either/combined anytime-TD (Walker or Johnson) that can't be graded from a single player's box-score line",
+   "source_url": "https://x.com/CodyBrownBets/status/2127894147377791463"
   }
  ],
  "picks": [
@@ -2705,7 +2712,13 @@
      "side": "over",
      "line": 24.5,
      "odds": -217,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 15.0,
+     "result": "loss",
+     "final": {
+      "DAL": 38.0,
+      "PHI": 39.0
+     }
     },
     {
      "desc": "James Cook 60+ Rushing Yards (KC @ BUF)",
@@ -2749,10 +2762,13 @@
     }
    ],
    "legs_total": 6,
-   "legs_graded": 5,
+   "legs_graded": 6,
    "legs_hit": 5,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Joe Milton III 25+ Rushing Yards (PHI @ DAL)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w12-gbfly-1125",
@@ -5350,6 +5366,84 @@
     "Jayson Tatum 25+ Points (BOS @ DAL)"
    ],
    "result": "loss"
+  },
+  {
+   "id": "cb-w13-bb-1201",
+   "date": "2026-12-01",
+   "week": 13,
+   "category": "best",
+   "kind": "straight",
+   "sport": "nba",
+   "book": "Book B",
+   "desc": "NBA Top Play \u00b7 Jalen Brunson Over 19.5 Points (NY @ CHI)",
+   "espn_event_id": "401910071",
+   "team": "NY",
+   "type": "prop",
+   "player": "Jalen Brunson",
+   "stat_cat": "",
+   "stat_key": "PTS",
+   "side": "over",
+   "line": 19.5,
+   "odds": -563,
+   "odds_source": "stated",
+   "source_url": "https://x.com/CodyBrownBets/status/2127825425321832763",
+   "source_label": "X post",
+   "posted_at": "2026-12-01T18:01:29Z",
+   "ticket": "Xmas1",
+   "odds_note": "Price shown on his posted ticket at release"
+  },
+  {
+   "id": "cb-w13-nbadbl-1201",
+   "date": "2026-12-01",
+   "week": 13,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nba",
+   "desc": "NBA Double Up (2 legs)",
+   "odds": 101,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2127849412185739511",
+   "source_label": "X post",
+   "posted_at": "2026-12-01T19:36:48Z",
+   "ticket": "DBL1201",
+   "odds_note": "Price shown on his posted ticket at release (pre-boost)",
+   "legs": [
+    {
+     "desc": "Cedric Coward 25+ Pts+Reb+Ast (MEM @ PHI)",
+     "sport": "nba",
+     "espn_event_id": "401910069",
+     "team": "MEM",
+     "type": "prop",
+     "player": "Cedric Coward",
+     "stat_cat": "",
+     "stat_key": "PTS+REB+AST",
+     "side": "over",
+     "line": 24.5,
+     "odds": -269,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Davion Mitchell 8+ Assists (ATL @ MIA)",
+     "sport": "nba",
+     "espn_event_id": "401910070",
+     "team": "MIA",
+     "type": "prop",
+     "player": "Davion Mitchell",
+     "stat_cat": "",
+     "stat_key": "AST",
+     "side": "over",
+     "line": 7.5,
+     "odds": -216,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 2,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
   }
  ],
  "record": {
@@ -5393,17 +5487,17 @@
   "parlay": {
    "overall": {
     "w": 5,
-    "l": 35,
+    "l": 36,
     "p": 0,
-    "units": -26.96,
-    "units_n": 40
+    "units": -27.96,
+    "units_n": 41
    },
    "nfl": {
     "w": 4,
-    "l": 23,
+    "l": 24,
     "p": 0,
-    "units": -15.86,
-    "units_n": 27
+    "units": -16.86,
+    "units_n": 28
    },
    "mlb": {
     "w": 0,
@@ -5464,10 +5558,10 @@
   },
   "full_season": {
    "w": 10,
-   "l": 37,
+   "l": 38,
    "p": 1,
-   "units": -25.0,
-   "units_n": 48
+   "units": -26.0,
+   "units_n": 49
   },
   "categories": {
    "best": {
@@ -5479,20 +5573,20 @@
    },
    "parlays": {
     "w": 5,
-    "l": 35,
+    "l": 36,
     "p": 0,
-    "units": -26.96,
-    "units_n": 40
+    "units": -27.96,
+    "units_n": 41
    }
   },
   "parlay_legs": {
    "w": 117,
-   "l": 57,
+   "l": 58,
    "p": 0,
-   "units": -2.95,
-   "units_n": 174
+   "units": -3.95,
+   "units_n": 175
   },
-  "pending": 2,
+  "pending": 3,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
