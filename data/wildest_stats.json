@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01T08:01:43-05:00",
- "asof": "2026-12-01",
+ "generated_at": "2026-12-02T08:16:42-05:00",
+ "asof": "2026-12-02",
  "window": {
-  "from": "2026-11-24",
-  "to": "2026-11-30",
+  "from": "2026-11-25",
+  "to": "2026-12-01",
   "tz": "America/New_York"
  },
  "min_wildness": 95.0,
@@ -13,46 +13,46 @@
  },
  "coverage": {
   "nba": {
-   "games_in_window": 45,
-   "games_with_box_or_events": 45,
-   "season_games_loaded": 303,
+   "games_in_window": 50,
+   "games_with_box_or_events": 50,
+   "season_games_loaded": 311,
    "cards": 4,
-   "candidates_over_threshold": 12
+   "candidates_over_threshold": 11
   },
   "nfl": {
    "games_in_window": 16,
    "games_with_box_or_events": 16,
    "season_games_loaded": 179,
-   "cards": 3,
+   "cards": 2,
    "candidates_over_threshold": 21
   },
   "nhl": {
-   "games_in_window": 51,
-   "games_with_box_or_events": 51,
-   "season_games_loaded": 435,
+   "games_in_window": 59,
+   "games_with_box_or_events": 59,
+   "season_games_loaded": 444,
    "cards": 3,
-   "candidates_over_threshold": 10
+   "candidates_over_threshold": 11
   },
   "cfb": {
-   "games_in_window": 69,
-   "games_with_box_or_events": 69,
+   "games_in_window": 67,
+   "games_with_box_or_events": 67,
    "season_games_loaded": 891,
    "cards": 3,
-   "candidates_over_threshold": 21
+   "candidates_over_threshold": 20
   },
   "cbb": {
-   "games_in_window": 373,
-   "games_with_box_or_events": 373,
-   "season_games_loaded": 1645,
+   "games_in_window": 353,
+   "games_with_box_or_events": 353,
+   "season_games_loaded": 1710,
    "cards": 2,
-   "candidates_over_threshold": 59
+   "candidates_over_threshold": 54
   },
   "soccer": {
-   "games_in_window": 208,
-   "games_with_box_or_events": 208,
-   "season_games_loaded": 225,
-   "cards": 1,
-   "candidates_over_threshold": 1
+   "games_in_window": 200,
+   "games_with_box_or_events": 200,
+   "season_games_loaded": 230,
+   "cards": 2,
+   "candidates_over_threshold": 2
   }
  },
  "cards": [
@@ -100,11 +100,11 @@
      "24"
     ]
    },
-   "rare": "Top 0.0% of 85,940 player-games since Oct 2023 in our data (game with 40+ points and 15+ rebounds)",
+   "rare": "Top 0.0% of 86,099 player-games since Oct 2023 in our data (game with 40+ points and 15+ rebounds)",
    "scope": "history",
    "wildness": 99.96,
    "k": 31,
-   "n": 85940,
+   "n": 86099,
    "id": "ws-nba-rare_line-401909325-1"
   },
   {
@@ -151,11 +151,11 @@
      "22"
     ]
    },
-   "rare": "Top 0.05% of the 9,619 tracked player-games since Dec 2016 in our data (200+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.05% of the 9,636 tracked player-games since Dec 2016 in our data (200+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.95,
    "k": 5,
-   "n": 9619,
+   "n": 9636,
    "id": "ws-nfl-rare_line-401873080-2"
   },
   {
@@ -206,11 +206,11 @@
      "17"
     ]
    },
-   "rare": "Top 0.1% of 85,940 player-games since Oct 2023 in our data (7+ block game)",
+   "rare": "Top 0.0% of 86,099 player-games since Oct 2023 in our data (7+ block game)",
    "scope": "history",
    "wildness": 99.95,
    "k": 43,
-   "n": 85940,
+   "n": 86099,
    "id": "ws-nba-defense-401910052-3"
   },
   {
@@ -255,11 +255,11 @@
      "1"
     ]
    },
-   "rare": "Top 0.06% of the 84,864 tracked player-games since Mar 2021 in our data (5-point game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.06% of the 85,301 tracked player-games since Mar 2021 in our data (5-point game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.94,
    "k": 51,
-   "n": 84864,
+   "n": 85301,
    "id": "ws-nhl-rare_line-401892819-4"
   },
   {
@@ -306,11 +306,11 @@
      "7"
     ]
    },
-   "rare": "Top 0.07% of the 17,922 tracked player-games since Sep 2022 in our data (208+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.07% of the 17,894 tracked player-games since Sep 2022 in our data (208+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.93,
    "k": 13,
-   "n": 17922,
+   "n": 17894,
    "id": "ws-cfb-rare_line-401871063-5"
   },
   {
@@ -357,11 +357,11 @@
      "7"
     ]
    },
-   "rare": "Top 0.09% of the 17,922 tracked player-games since Sep 2022 in our data (199+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.10% of the 17,894 tracked player-games since Sep 2022 in our data (199+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.91,
    "k": 17,
-   "n": 17922,
+   "n": 17894,
    "id": "ws-cfb-rare_line-401862842-6"
   },
   {
@@ -412,11 +412,11 @@
      "22"
     ]
    },
-   "rare": "Top 0.1% of 85,940 player-games since Oct 2023 in our data (6+ steal game)",
+   "rare": "Top 0.1% of 86,099 player-games since Oct 2023 in our data (6+ steal game)",
    "scope": "history",
    "wildness": 99.9,
    "k": 89,
-   "n": 85940,
+   "n": 86099,
    "id": "ws-nba-defense-401909327-7"
   },
   {
@@ -463,11 +463,11 @@
      "15"
     ]
    },
-   "rare": "Top 0.16% of the 5,520 tracked player-games since Oct 2017 in our data (205+ yard rushing game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.16% of the 5,536 tracked player-games since Oct 2017 in our data (205+ yard rushing game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.85,
    "k": 9,
-   "n": 5520,
+   "n": 5536,
    "id": "ws-nfl-rare_line-401873081-8"
   },
   {
@@ -512,11 +512,11 @@
      "0"
     ]
    },
-   "rare": "Top 0.20% of the 84,864 tracked player-games since Mar 2021 in our data (3-goal game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.20% of the 85,301 tracked player-games since Mar 2021 in our data (3-goal game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.8,
-   "k": 166,
-   "n": 84864,
+   "k": 167,
+   "n": 85301,
    "id": "ws-nhl-rare_line-401892810-9"
   },
   {
@@ -563,11 +563,11 @@
      "23"
     ]
    },
-   "rare": "Top 0.2% of 85,940 player-games since Oct 2023 in our data (game with 25+ points and 10+ rebounds and 10+ assists)",
+   "rare": "Top 0.2% of 86,099 player-games since Oct 2023 in our data (game with 25+ points and 10+ rebounds and 10+ assists)",
    "scope": "history",
    "wildness": 99.76,
    "k": 206,
-   "n": 85940,
+   "n": 86099,
    "id": "ws-nba-rare_line-401909317-10"
   },
   {
@@ -610,11 +610,11 @@
      "0"
     ]
    },
-   "rare": "Top 2.99% of the 5,780 tracked player-games since Oct 2023 in our data (38+ save game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 2.96% of the 5,809 tracked player-games since Oct 2023 in our data (38+ save game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
-   "wildness": 97.02,
-   "k": 173,
-   "n": 5780,
+   "wildness": 97.05,
+   "k": 172,
+   "n": 5809,
    "id": "ws-nhl-goalie-401892815-11"
   },
   {
@@ -661,11 +661,11 @@
      "40"
     ]
    },
-   "rare": "First 42+ point game of the 2026-27 season so far (8,056 player-games compared since Nov 24, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First 42+ point game of the 2026-27 season so far (7,615 player-games compared since Nov 25, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 8056,
+   "n": 7615,
    "id": "ws-cbb-rare_line-401911381-12"
   },
   {
@@ -714,11 +714,11 @@
      "14"
     ]
    },
-   "rare": "First game that went 3+ overtimes of the 2026-27 season so far (1,645 games compared since Nov 1, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First game that went 3+ overtimes of the 2026-27 season so far (1,710 games compared since Nov 1, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 1645,
+   "n": 1710,
    "id": "ws-cbb-thriller-401921098-13"
   },
   {
@@ -756,11 +756,11 @@
     "away_lines": [],
     "league": "Ligue 1"
    },
-   "rare": "First 5-goal match of the 2026-27 season so far (586 player-matches with a goal compared since Nov 23, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First 5-goal match of the 2026-27 season so far (599 player-matches with a goal compared since Nov 24, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 586,
+   "n": 599,
    "id": "ws-soccer-hat_trick-401876394-14"
   },
   {
@@ -815,55 +815,47 @@
    "id": "ws-cfb-win_streak-401856880-15"
   },
   {
-   "sport": "nfl",
-   "type": "win_streak",
-   "tag": "TEAM RUN",
-   "hook": "Buffalo Bills have won 7 straight",
+   "sport": "soccer",
+   "type": "comeback",
+   "tag": "COMEBACK",
+   "hook": "FC Cartagena come from 3 goals down to beat Elche",
    "lines": [
     {
-     "k": "7",
-     "t": "straight wins, still active"
+     "k": "3",
+     "t": "goals is the biggest deficit FC Cartagena overturned (down 3-0 at 40')"
     },
     {
-     "k": "3-26",
-     "t": "range of winning margins in the run"
+     "k": "4-3",
+     "t": "final (CAR-ELC)"
     },
     {
      "k": "7",
-     "t": "games, Oct 12 to Nov 26 (ET)"
+     "t": "goals in the match"
     }
    ],
    "game": {
-    "eid": "401873082",
-    "sport": "nfl",
-    "date_et": "2026-11-26",
-    "date_label": "Thu Nov 26, 2026",
-    "score": "BUF 13, KC 10",
-    "home": "BUF",
-    "away": "KC",
-    "home_score": 13,
-    "away_score": 10,
+    "eid": "401936408",
+    "sport": "soccer",
+    "date_et": "2026-12-01",
+    "date_label": "Tue Dec 1, 2026",
+    "score": "CAR 4, ELC 3",
+    "home": "CAR",
+    "away": "ELC",
+    "home_score": 4,
+    "away_score": 3,
     "ot": 0,
     "so": false,
-    "home_lines": [
-     "0",
-     "7",
-     "0",
-     "6"
-    ],
-    "away_lines": [
-     "0",
-     "3",
-     "7",
-     "0"
-    ]
+    "home_lines": [],
+    "away_lines": [],
+    "league": "Copa del Rey"
    },
-   "rare": "First win streak of 7+ of the 2026-27 season so far (88 win streaks compared since Sep 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First win after trailing by 3+ goals of the 2026-27 season so far (230 matches compared since Nov 24, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 88,
-   "id": "ws-nfl-win_streak-401873082-16"
+   "n": 230,
+   "league": "esp.copa_del_rey",
+   "id": "ws-soccer-comeback-401936408-16"
   }
  ]
 }
