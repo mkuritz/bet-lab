@@ -5390,7 +5390,13 @@
    "source_label": "X post",
    "posted_at": "2026-12-01T18:01:29Z",
    "ticket": "Xmas1",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 27.0,
+   "result": "win",
+   "final": {
+    "CHI": 123.0,
+    "NY": 117.0
+   }
   },
   {
    "id": "cb-w13-nbadbl-1201",
@@ -5422,7 +5428,13 @@
      "side": "over",
      "line": 24.5,
      "odds": -269,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 31.0,
+     "result": "win",
+     "final": {
+      "PHI": 103.0,
+      "MEM": 97.0
+     }
     },
     {
      "desc": "Davion Mitchell 8+ Assists (ATL @ MIA)",
@@ -5436,24 +5448,31 @@
      "side": "over",
      "line": 7.5,
      "odds": -216,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 9.0,
+     "result": "win",
+     "final": {
+      "MIA": 105.0,
+      "ATL": 100.0
+     }
     }
    ],
    "legs_total": 2,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 2,
+   "legs_hit": 2,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [],
+   "result": "win"
   }
  ],
  "record": {
   "straight": {
    "overall": {
-    "w": 5,
+    "w": 6,
     "l": 2,
     "p": 1,
-    "units": 1.96,
-    "units_n": 8
+    "units": 2.14,
+    "units_n": 9
    },
    "nfl": {
     "w": 2,
@@ -5470,11 +5489,11 @@
     "units_n": 0
    },
    "nba": {
-    "w": 3,
+    "w": 4,
     "l": 1,
     "p": 1,
-    "units": 1.51,
-    "units_n": 5
+    "units": 1.69,
+    "units_n": 6
    },
    "ncaaf": {
     "w": 0,
@@ -5486,11 +5505,11 @@
   },
   "parlay": {
    "overall": {
-    "w": 5,
+    "w": 6,
     "l": 36,
     "p": 0,
-    "units": -27.96,
-    "units_n": 41
+    "units": -26.95,
+    "units_n": 42
    },
    "nfl": {
     "w": 4,
@@ -5507,11 +5526,11 @@
     "units_n": 0
    },
    "nba": {
-    "w": 1,
+    "w": 2,
     "l": 11,
     "p": 0,
-    "units": -10.1,
-    "units_n": 12
+    "units": -9.09,
+    "units_n": 13
    },
    "ncaaf": {
     "w": 0,
@@ -5522,11 +5541,11 @@
    }
   },
   "overall": {
-   "w": 5,
+   "w": 6,
    "l": 2,
    "p": 1,
-   "units": 1.96,
-   "units_n": 8
+   "units": 2.14,
+   "units_n": 9
   },
   "nfl": {
    "w": 2,
@@ -5543,11 +5562,11 @@
    "units_n": 0
   },
   "nba": {
-   "w": 3,
+   "w": 4,
    "l": 1,
    "p": 1,
-   "units": 1.51,
-   "units_n": 5
+   "units": 1.69,
+   "units_n": 6
   },
   "ncaaf": {
    "w": 0,
@@ -5557,36 +5576,36 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 10,
+   "w": 12,
    "l": 38,
    "p": 1,
-   "units": -26.0,
-   "units_n": 49
+   "units": -24.81,
+   "units_n": 51
   },
   "categories": {
    "best": {
-    "w": 5,
+    "w": 6,
     "l": 2,
     "p": 1,
-    "units": 1.96,
-    "units_n": 8
+    "units": 2.14,
+    "units_n": 9
    },
    "parlays": {
-    "w": 5,
+    "w": 6,
     "l": 36,
     "p": 0,
-    "units": -27.96,
-    "units_n": 41
+    "units": -26.95,
+    "units_n": 42
    }
   },
   "parlay_legs": {
-   "w": 117,
+   "w": 119,
    "l": 58,
    "p": 0,
-   "units": -3.95,
-   "units_n": 175
+   "units": -3.12,
+   "units_n": 177
   },
-  "pending": 3,
+  "pending": 1,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
