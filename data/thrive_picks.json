@@ -239,6 +239,12 @@
    "desc": "Instagram post: settled combo receipts, no pregame pick",
    "reason": "posted after result",
    "source_url": "https://www.instagram.com/sportsbettingeducation/p/DgYjUomESc-/"
+  },
+  {
+   "date": "2026-12-02",
+   "desc": "Instagram story: settled combo ticket (lost) with three pending Dec 5 legs shown as a tease, no ticket price or stake for those legs; other slides commentary and promo",
+   "reason": "posted after result",
+   "source_url": "https://www.instagram.com/sportsbettingeducation/"
   }
  ],
  "picks": [
@@ -877,6 +883,6 @@
    "units_n": 1
   },
   "futures_open": 1,
-  "skipped": 39
+  "skipped": 40
  }
 }
