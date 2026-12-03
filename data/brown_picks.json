@@ -5501,7 +5501,13 @@
    "source_url": "https://x.com/CodyBrownBets/status/2128218409305587809",
    "posted_at": "2026-12-02T20:03:03Z",
    "ticket": "Xmas2",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 11.0,
+   "result": "win",
+   "final": {
+    "NO": 123.0,
+    "LAL": 129.0
+   }
   },
   {
    "id": "cb-w13-nbahr-1202",
@@ -5534,7 +5540,13 @@
      "side": "over",
      "line": 9.5,
      "odds": -532,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 12.0,
+     "result": "win",
+     "final": {
+      "DET": 97.0,
+      "MEM": 89.0
+     }
     },
     {
      "desc": "Moussa Diabate 6+ Rebounds (CHA @ BOS)",
@@ -5548,7 +5560,13 @@
      "side": "over",
      "line": 5.5,
      "odds": -901,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 9.0,
+     "result": "win",
+     "final": {
+      "BOS": 105.0,
+      "CHA": 99.0
+     }
     },
     {
      "desc": "Naz Reid 10+ Points (CHA @ BOS)",
@@ -5562,7 +5580,13 @@
      "side": "over",
      "line": 9.5,
      "odds": -651,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 9.0,
+     "result": "loss",
+     "final": {
+      "BOS": 105.0,
+      "CHA": 99.0
+     }
     },
     {
      "desc": "Karl-Anthony Towns 15+ Points (NY @ MIL)",
@@ -5604,7 +5628,13 @@
      "side": "over",
      "line": 1.5,
      "odds": -431,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 3.0,
+     "result": "win",
+     "final": {
+      "MIL": 114.0,
+      "NY": 103.0
+     }
     },
     {
      "desc": "Austin Reaves 15+ Points (LAL @ NO)",
@@ -5618,7 +5648,13 @@
      "side": "over",
      "line": 14.5,
      "odds": -853,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 19.0,
+     "result": "win",
+     "final": {
+      "NO": 123.0,
+      "LAL": 129.0
+     }
     },
     {
      "desc": "Luka Doncic 25+ Points (LAL @ NO)",
@@ -5632,7 +5668,13 @@
      "side": "over",
      "line": 24.5,
      "odds": -721,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 45.0,
+     "result": "win",
+     "final": {
+      "NO": 123.0,
+      "LAL": 129.0
+     }
     },
     {
      "desc": "Wendell Carter Jr. 6+ Rebounds (ORL @ DAL)",
@@ -5646,7 +5688,13 @@
      "side": "over",
      "line": 5.5,
      "odds": -504,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 9.0,
+     "result": "win",
+     "final": {
+      "DAL": 96.0,
+      "ORL": 104.0
+     }
     },
     {
      "desc": "Tristan da Silva 2+ 3PT Made (ORL @ DAL)",
@@ -5660,7 +5708,13 @@
      "side": "over",
      "line": 1.5,
      "odds": -412,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 7.0,
+     "result": "win",
+     "final": {
+      "DAL": 96.0,
+      "ORL": 104.0
+     }
     },
     {
      "desc": "Shai Gilgeous-Alexander 25+ Points (BKN @ OKC)",
@@ -5674,7 +5728,13 @@
      "side": "over",
      "line": 24.5,
      "odds": -461,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 33.0,
+     "result": "win",
+     "final": {
+      "OKC": 111.0,
+      "BKN": 119.0
+     }
     },
     {
      "desc": "Julius Randle 15+ Points (BKN @ OKC)",
@@ -5688,7 +5748,13 @@
      "side": "over",
      "line": 14.5,
      "odds": -443,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 18.0,
+     "result": "win",
+     "final": {
+      "OKC": 111.0,
+      "BKN": 119.0
+     }
     },
     {
      "desc": "Victor Wembanyama 2+ Assists (TOR @ SA)",
@@ -5702,7 +5768,13 @@
      "side": "over",
      "line": 1.5,
      "odds": -433,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 5.0,
+     "result": "win",
+     "final": {
+      "SA": 120.0,
+      "TOR": 109.0
+     }
     },
     {
      "desc": "Nickeil Alexander-Walker 2+ 3PT Made (IND @ ATL)",
@@ -5716,7 +5788,13 @@
      "side": "over",
      "line": 1.5,
      "odds": -902,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "ATL": 119.0,
+      "IND": 127.0
+     }
     },
     {
      "desc": "Darius Acuff Jr. 2+ 3PT Made (SAC @ PHX)",
@@ -5730,14 +5808,24 @@
      "side": "over",
      "line": 1.5,
      "odds": -441,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 4.0,
+     "result": "win",
+     "final": {
+      "PHX": 116.0,
+      "SAC": 101.0
+     }
     }
    ],
    "legs_total": 15,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 13,
+   "legs_hit": 11,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Naz Reid 10+ Points (CHA @ BOS)",
+    "Nickeil Alexander-Walker 2+ 3PT Made (IND @ ATL)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w13-nbadbl-1202",
@@ -5769,7 +5857,13 @@
      "side": "over",
      "line": 9.5,
      "odds": -292,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 18.0,
+     "result": "win",
+     "final": {
+      "BOS": 105.0,
+      "CHA": 99.0
+     }
     },
     {
      "desc": "Austin Reaves 20+ Points (LAL @ NO)",
@@ -5783,24 +5877,33 @@
      "side": "over",
      "line": 19.5,
      "odds": -203,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 19.0,
+     "result": "loss",
+     "final": {
+      "NO": 123.0,
+      "LAL": 129.0
+     }
     }
    ],
    "legs_total": 2,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 2,
+   "legs_hit": 1,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Austin Reaves 20+ Points (LAL @ NO)"
+   ],
+   "result": "loss"
   }
  ],
  "record": {
   "straight": {
    "overall": {
-    "w": 6,
+    "w": 7,
     "l": 2,
     "p": 1,
-    "units": 2.14,
-    "units_n": 9
+    "units": 2.29,
+    "units_n": 10
    },
    "nfl": {
     "w": 2,
@@ -5817,11 +5920,11 @@
     "units_n": 0
    },
    "nba": {
-    "w": 4,
+    "w": 5,
     "l": 1,
     "p": 1,
-    "units": 1.69,
-    "units_n": 6
+    "units": 1.84,
+    "units_n": 7
    },
    "ncaaf": {
     "w": 0,
@@ -5834,10 +5937,10 @@
   "parlay": {
    "overall": {
     "w": 6,
-    "l": 36,
+    "l": 38,
     "p": 0,
-    "units": -26.95,
-    "units_n": 42
+    "units": -28.95,
+    "units_n": 44
    },
    "nfl": {
     "w": 4,
@@ -5855,10 +5958,10 @@
    },
    "nba": {
     "w": 2,
-    "l": 11,
+    "l": 13,
     "p": 0,
-    "units": -9.09,
-    "units_n": 13
+    "units": -11.09,
+    "units_n": 15
    },
    "ncaaf": {
     "w": 0,
@@ -5869,11 +5972,11 @@
    }
   },
   "overall": {
-   "w": 6,
+   "w": 7,
    "l": 2,
    "p": 1,
-   "units": 2.14,
-   "units_n": 9
+   "units": 2.29,
+   "units_n": 10
   },
   "nfl": {
    "w": 2,
@@ -5890,11 +5993,11 @@
    "units_n": 0
   },
   "nba": {
-   "w": 4,
+   "w": 5,
    "l": 1,
    "p": 1,
-   "units": 1.69,
-   "units_n": 6
+   "units": 1.84,
+   "units_n": 7
   },
   "ncaaf": {
    "w": 0,
@@ -5904,36 +6007,36 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 12,
-   "l": 38,
+   "w": 13,
+   "l": 40,
    "p": 1,
-   "units": -24.81,
-   "units_n": 51
+   "units": -26.66,
+   "units_n": 54
   },
   "categories": {
    "best": {
-    "w": 6,
+    "w": 7,
     "l": 2,
     "p": 1,
-    "units": 2.14,
-    "units_n": 9
+    "units": 2.29,
+    "units_n": 10
    },
    "parlays": {
     "w": 6,
-    "l": 36,
+    "l": 38,
     "p": 0,
-    "units": -26.95,
-    "units_n": 42
+    "units": -28.95,
+    "units_n": 44
    }
   },
   "parlay_legs": {
-   "w": 119,
-   "l": 58,
+   "w": 131,
+   "l": 61,
    "p": 0,
-   "units": -3.12,
-   "units_n": 177
+   "units": -3.65,
+   "units_n": 192
   },
-  "pending": 4,
+  "pending": 1,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
