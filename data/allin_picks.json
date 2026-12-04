@@ -3712,7 +3712,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-142"
+   "id": "aic-w13-142",
+   "result": "loss",
+   "final": {
+    "LAR": 10.0,
+    "KC": 17.0
+   }
   },
   {
    "sport": "nfl",
@@ -4035,17 +4040,17 @@
   "straight": {
    "overall": {
     "w": 68,
-    "l": 66,
+    "l": 67,
     "p": 5,
-    "units": -0.96,
-    "units_n": 139
+    "units": -1.96,
+    "units_n": 140
    },
    "nfl": {
     "w": 62,
-    "l": 61,
+    "l": 62,
     "p": 5,
-    "units": -1.14,
-    "units_n": 128
+    "units": -2.14,
+    "units_n": 129
    },
    "mlb": {
     "w": 2,
@@ -4108,17 +4113,17 @@
   },
   "overall": {
    "w": 68,
-   "l": 66,
+   "l": 67,
    "p": 5,
-   "units": -0.96,
-   "units_n": 139
+   "units": -1.96,
+   "units_n": 140
   },
   "nfl": {
    "w": 62,
-   "l": 61,
+   "l": 62,
    "p": 5,
-   "units": -1.14,
-   "units_n": 128
+   "units": -2.14,
+   "units_n": 129
   },
   "mlb": {
    "w": 2,
@@ -4148,7 +4153,7 @@
    "units": 5.2,
    "units_n": 25
   },
-  "pending": 18,
+  "pending": 17,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
