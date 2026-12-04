@@ -81,6 +81,13 @@
    "desc": "Wednesday Soccer Parlay (soccer)",
    "reason": "soccer is outside the tracked NFL & NBA scope",
    "source_url": "https://x.com/CodyBrownBets/status/2128178940065800678"
+  },
+  {
+   "date": "2026-12-03",
+   "ticket": "1TDEACH",
+   "desc": "Both teams to score a rushing TD (KC @ LAR, 1 leg)",
+   "reason": "settles on a game-level team prop, not a single player's box-score line",
+   "source_url": "https://x.com/CodyBrownBets/status/2128583978496196633"
   }
  ],
  "picks": [
@@ -5894,6 +5901,152 @@
     "Austin Reaves 20+ Points (LAL @ NO)"
    ],
    "result": "loss"
+  },
+  {
+   "id": "cb-w13-bb-1203",
+   "week": 13,
+   "date": "2026-12-03",
+   "book": "Book B",
+   "source_label": "X post",
+   "odds_source": "stated",
+   "sport": "nfl",
+   "category": "best",
+   "kind": "straight",
+   "desc": "NFL Top Play \u00b7 Emmett Johnson Over 9.5 Rushing Yards (KC @ LAR)",
+   "espn_event_id": "401873096",
+   "team": "KC",
+   "type": "prop",
+   "player": "Emmett Johnson",
+   "stat_cat": "rushing",
+   "stat_key": "YDS",
+   "side": "over",
+   "line": 9.5,
+   "odds": -216,
+   "source_url": "https://x.com/CodyBrownBets/status/2128527831311217140",
+   "posted_at": "2026-12-03T16:32:35Z",
+   "ticket": "Xmas3",
+   "odds_note": "Price shown on his posted ticket at release"
+  },
+  {
+   "id": "cb-w13-nbadbl-1203",
+   "week": 13,
+   "date": "2026-12-03",
+   "book": "Book B",
+   "source_label": "X post",
+   "odds_source": "stated",
+   "sport": "nba",
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "desc": "NBA Double Up (2 legs)",
+   "odds": 147,
+   "source_url": "https://x.com/CodyBrownBets/status/2128626157167722548",
+   "posted_at": "2026-12-03T23:03:18Z",
+   "ticket": "DBL1203",
+   "odds_note": "Price shown on his posted ticket at release (pre-boost)",
+   "legs": [
+    {
+     "desc": "Donovan Mitchell 35+ Points+Rebounds+Assists (CLE @ CHI)",
+     "sport": "nba",
+     "espn_event_id": "401910087",
+     "team": "CLE",
+     "type": "prop",
+     "player": "Donovan Mitchell",
+     "stat_cat": "",
+     "stat_key": "PTS+REB+AST",
+     "side": "over",
+     "line": 34.5,
+     "odds": -155,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Davion Mitchell 20+ Points+Assists (WSH @ MIA)",
+     "sport": "nba",
+     "espn_event_id": "401910086",
+     "team": "MIA",
+     "type": "prop",
+     "player": "Davion Mitchell",
+     "stat_cat": "",
+     "stat_key": "PTS+AST",
+     "side": "over",
+     "line": 19.5,
+     "odds": 142,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 2,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
+  },
+  {
+   "id": "cb-w13-nflsgp-1203",
+   "week": 13,
+   "date": "2026-12-03",
+   "book": "Book B",
+   "source_label": "X post",
+   "odds_source": "stated",
+   "sport": "nfl",
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "desc": "TNF Same Game Parlay (3 legs)",
+   "odds": -323,
+   "boosted_odds": -248,
+   "source_url": "https://x.com/CodyBrownBets/status/2128557488505073718",
+   "posted_at": "2026-12-03T18:30:26Z",
+   "ticket": "KCLAR2",
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to -248 not used for units",
+   "legs": [
+    {
+     "desc": "Blake Corum 50+ Rushing Yards (KC @ LAR)",
+     "sport": "nfl",
+     "espn_event_id": "401873096",
+     "team": "LAR",
+     "type": "prop",
+     "player": "Blake Corum",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 49.5,
+     "odds": -153,
+     "odds_source": "opening"
+    },
+    {
+     "desc": "Kenneth Walker III 50+ Rushing Yards (KC @ LAR)",
+     "sport": "nfl",
+     "espn_event_id": "401873096",
+     "team": "KC",
+     "type": "prop",
+     "player": "Kenneth Walker III",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 49.5,
+     "odds": -117,
+     "odds_source": "opening"
+    },
+    {
+     "desc": "Travis Kelce 40+ Receiving Yards (KC @ LAR)",
+     "sport": "nfl",
+     "espn_event_id": "401873096",
+     "team": "KC",
+     "type": "prop",
+     "player": "Travis Kelce",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 39.5,
+     "odds": 100,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 3,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
   }
  ],
  "record": {
@@ -6036,7 +6189,7 @@
    "units": -3.65,
    "units_n": 192
   },
-  "pending": 1,
+  "pending": 4,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
