@@ -47,6 +47,15 @@ tr:hover td{background:var(--panel2)}
 .dn{color:var(--bad)}
 .mut{color:var(--mut)}
 
+.live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--bad);box-shadow:0 0 0 0 rgba(255,93,108,.7);animation:lp 1.6s infinite}
+@keyframes lp{0%{box-shadow:0 0 0 0 rgba(255,93,108,.6)}70%{box-shadow:0 0 0 7px rgba(255,93,108,0)}100%{box-shadow:0 0 0 0 rgba(255,93,108,0)}}
+.lv-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.lv-cell{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 9px}
+.lv-cell .l{font-size:10px;color:var(--mut);text-transform:uppercase;font-weight:800;letter-spacing:.05em}
+.lv-cell .v{font-size:14px;font-weight:900;margin-top:2px}
+.lv-cell .s{font-size:11px;color:var(--mut)}
+.grid.lv-grid{grid-template-columns:repeat(auto-fill,minmax(560px,1fr))}
+@media(max-width:640px){.grid.lv-grid{grid-template-columns:1fr}.lv-row{grid-template-columns:repeat(2,minmax(0,1fr))}.hub-hd h1{font-size:20px}}
 @media(min-width:1200px){.w{max-width:1480px;padding:20px 28px}.grid{grid-template-columns:repeat(auto-fill,minmax(370px,1fr));gap:14px}}
 </style>
 <link rel="stylesheet" href="nav.css">
@@ -70,6 +79,7 @@ tr:hover td{background:var(--panel2)}
 
   <div class="nav-tabs" id="cbb-tabs" role="tablist">
     <button type="button" class="on" data-tab="upsets">🚨 Calculated Upset Alert Bin</button>
+    <button type="button" data-tab="live" id="cbb-live-tab">🔴 Live <span class="badge bad" id="cbb-live-n" style="display:none;padding:0 6px">0</span></button>
     <button type="button" data-tab="segments">📆 Rolling 10-Game Season Segments</button>
     <button type="button" data-tab="hurdles">🔥 Team Usage Rate &amp; Prop Hurdles</button>
     <button type="button" data-tab="class">🎓 Top Freshmen vs. 🏆 Upperclassmen &amp; Transfers</button>
@@ -108,9 +118,66 @@ fetch("data/cbb_hub.json?v="+Math.floor(Date.now()/18e4)).then(r=>r.json()).then
   else if(location.hash==="#class")TAB="class";
   else if(location.hash==="#sim")TAB="sim";
   else if(location.hash==="#teams")TAB="teams";
+  else if(location.hash==="#live")TAB="live";
   renderKPIs();
+  loadLive();
   render();
 });
+
+// ---- 🔴 Live tab: Cold-Shooting Home Favorite Trailing (PREVIEW). Data: data/cbb_live_alerts.json (box-side runner, every ~3 min).
+let LV=null,LR=null,LVt=null;
+function loadLive(){
+  const v=Math.floor(Date.now()/6e4);
+  Promise.all([fetch("data/cbb_live_alerts.json?v="+v).then(r=>r.ok?r.json():null).catch(()=>null),
+               fetch("data/cbb_live_record.json?v="+v).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([a,r])=>{
+    const today=new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"});
+    LV=(a&&(a.date===today||a.replay))?a:{date:today,alerts:[],stale:!!a};LR=r;
+    const n=(LV.alerts||[]).filter(x=>!x.result).length,b=document.getElementById("cbb-live-n");
+    if(b){b.textContent=n;b.style.display=n?"inline-flex":"none"}
+    if(TAB==="live")render();
+  });
+  clearTimeout(LVt);LVt=setTimeout(loadLive,TAB==="live"?6e4:18e4);
+}
+const pc=v=>v==null?"—":Math.round(v)+"%";
+const sgn=v=>v==null?"":(v>0?"+":"")+Math.round(v);
+const spr=v=>v==null?"—":(v===0?"PK":(v>0?"+":"")+(+v).toFixed(1).replace(/\.0$/,""));
+function liveCard(a){
+  const now=a.now||{},fin=!!a.result,r=a.result||{};
+  const rk=x=>x?`<span class="badge snipe">#${x}</span> `:"";
+  const tagH=(a.tags||[]).map(t=>`<span class="badge bad">${E(t)}</span>`).join(" ");
+  const res=fin?`<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12px">
+      <span class="badge ${r.home_win?"ok":"bad"}">${E(a.home)} ${r.home_win?"won":"lost"} ${E(r.final)}</span>
+      <span class="badge ${r.won_rest?"ok":"bad"}">Rest of game ${r.rest_margin>0?"+":""}${r.rest_margin}</span>
+      <span class="badge ${r.ats==="W"?"ok":r.ats==="P"?"":"bad"}">Pregame spread ${E(r.ats)}</span></div>`
+    :`<div class="mut" style="font-size:11.5px">Now: <b style="color:var(--txt)">${E(a.away)} ${now.as??a.as} – ${E(a.home)} ${now.hs??a.hs}</b> · ${E(now.detail||a.at)}</div>`;
+  return `<div class="gm-card" style="border-color:${fin?"var(--line)":"rgba(255,93,108,.55)"}">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap">
+      <span class="badge ${fin?"":"bad"}" style="gap:6px">${fin?"FINAL":'<span class="live-dot"></span>LIVE ALERT'}</span>
+      <span class="mut" style="font-size:11.5px">Fired ${E(a.fired_et)}${a.replay?" · replay":""}</span>
+    </div>
+    <div style="font-size:15px;font-weight:900">${rk(a.away_rank)}${E(a.away_name||a.away)} <span class="mut">@</span> ${rk(a.home_rank)}${E(a.home_name||a.home)}</div>
+    <div class="lv-row">
+      <div class="lv-cell"><div class="l">Score at alert</div><div class="v">${a.as}–<span class="dn">${a.hs}</span></div><div class="s">${E(a.at)} · ${E(a.home)} down ${a.deficit}</div></div>
+      <div class="lv-cell"><div class="l">Pregame line</div><div class="v">${E(a.home)} ${spr(a.spread_home)}</div><div class="s">${a.lab_home!=null?"Lab "+spr(a.lab_home):"Closed as home fav"}</div></div>
+      <div class="lv-cell"><div class="l">${E(a.home)} eFG vs norm</div><div class="v dn">${pc(a.efg)} <span style="font-size:12px">(${sgn(a.efg_vs_norm)})</span></div><div class="s">Season ${pc(a.norm_efg)}</div></div>
+      <div class="lv-cell"><div class="l">${E(a.home)} FG · 3P</div><div class="v">${E(a.home_fg)} · ${E(a.home_3p)}</div><div class="s">${pc(a.fg)} FG · ${pc(a.three)} 3P${a.three_vs_norm!=null?" ("+sgn(a.three_vs_norm)+" vs "+pc(a.norm_three)+")":""}</div></div>
+    </div>
+    <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:11.5px" class="mut"><span>${E(a.away)} shooting: FG ${E(a.away_fg)} · 3P ${E(a.away_3p)}${a.away_efg!=null?" · eFG "+pc(a.away_efg):""}</span><span>${tagH}</span></div>
+    ${res}
+  </div>`;
+}
+function renderLive(out){
+  const A=(LV&&LV.alerts)||[],act=A.filter(a=>!a.result),done=A.filter(a=>a.result);
+  const rec=LR&&LR.n?`${LR.home_win}-${LR.n-LR.home_win} home wins · ${LR.ats_w}-${LR.ats_l}${LR.ats_p?"-"+LR.ats_p:""} vs pregame spread · ${LR.won_rest}/${LR.n} won the rest of the game`:"No graded alerts yet";
+  out.innerHTML=`<div class="ctl-bar" style="justify-content:space-between">
+      <span style="font-weight:800"><span class="live-dot"></span>&nbsp; Cold-Shooting Home Favorite Trailing <span class="badge warn">Preview</span></span>
+      <span class="mut" style="font-size:12px">${LV&&LV.updated_et?"Updated "+E(LV.updated_et):"Waiting for the first poll"}${LV&&LV.live_games!=null?" · "+LV.live_games+" games live":""} · refreshes every minute</span>
+    </div>
+    <div class="card" style="font-size:12.5px;padding:10px 12px"><b>Rule:</b> <span class="mut">${E((LV&&LV.rule)||"Home team closed as the pregame favorite, is trailing, and is shooting well below its season norm with enough game left.")}</span><br><b>Forward record:</b> <span class="mut">${E(rec)}. Season shooting norms: barttorvik.com. No live prices are shown; check the live number before acting.</span></div>
+    ${act.length?`<h3 style="margin:6px 0 10px;font-size:14px">Active alerts (${act.length})</h3><div class="grid lv-grid">${act.map(liveCard).join("")}</div>`
+      :`<div class="card mut" style="text-align:center;padding:22px">No active alerts right now.${LV&&LV.live_games?" Watching "+LV.live_games+" live games.":" Alerts appear here while games are live."}</div>`}
+    ${done.length?`<h3 style="margin:16px 0 10px;font-size:14px">Earlier today (${done.length})</h3><div class="grid lv-grid">${done.map(liveCard).join("")}</div>`:""}`;
+}
 
 function renderKPIs(){
   if(!D)return;
@@ -142,6 +209,7 @@ function render(){
   const out=document.getElementById("cbb-hub-out");
   const q=F.q.toLowerCase().trim();
 
+  if(TAB==="live"){renderLive(out);return}
   if(TAB==="upsets"){
     const U=(D.upset_radar||[]).filter(u=>(!F.conf||u.dog_conf===F.conf||u.fav_conf===F.conf)&&(!q||(u.dog+" "+u.fav+" "+u.dog_conf+" "+u.fav_conf).toLowerCase().includes(q)));
     out.innerHTML=ctlBar(`<span class="mut" style="font-size:12px">${U.length} Calculated Upset Spotlights · Ratings: barttorvik.com</span>`)
@@ -287,7 +355,7 @@ function render(){
 
 document.addEventListener("click",e=>{
   const tb=e.target.closest("#cbb-tabs button[data-tab]");
-  if(tb){TAB=tb.dataset.tab;render();return}
+  if(tb){TAB=tb.dataset.tab;if(TAB==="live")loadLive();render();return}
   const sb=e.target.closest("[data-seg]");
   if(sb){F.seg=sb.dataset.seg;render();return}
   const hb=e.target.closest("[data-hcat]");
