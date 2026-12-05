@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T23:07:11+00:00",
+"updated": "2026-12-05T23:24:49+00:00",
 "slate": "2026-12-05",
 "players": [
 {
@@ -6972,7 +6972,7 @@
 "team_stats": "2026-12-05T22:01:14+00:00"
 },
 "why": "Cole Caufield has five or more shots on goal in 21% of 29 games this season and 10% of his last 10 (21% last season). He reached 4+ shots on goal (one short of the line or better) in 40% of his last 40, on 18.9 minutes a night over the last 10 and 3.3 shots a game, with a spot on power-play unit 1. FLA allows 17.6 shots a game to forwards (#29 of 32, 1 = most).",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8478427-s5",
@@ -7860,7 +7860,7 @@
 "team_stats": "2026-12-05T22:01:14+00:00"
 },
 "why": "Steven Stamkos has two or more goals in 11% of 28 games this season and 10% of his last 10 (7% last season). He reached 1+ goal (one short of the line or better) in 50% of his last 40, on 17.7 minutes a night over the last 10 and 2.6 shots a game, with a spot on power-play unit 1. CBJ allows 2.5 goals a game to forwards (#18 of 32, 1 = most). Projected goalie Jet Greaves is at a 0.896 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8482740-g2",
@@ -8008,7 +8008,7 @@
 "team_stats": "2026-12-05T22:01:14+00:00"
 },
 "why": "Wyatt Johnston has two or more goals in 4% of 26 games this season and 10% of his last 10 (9% last season). He reached 1+ goal (one short of the line or better) in 38% of his last 40, on 19.6 minutes a night over the last 10 and 2.6 shots a game, with a spot on power-play unit 1. VAN allows 3.87 goals a game to forwards (#1 of 32, 1 = most). Projected goalie Leevi Meril\u00e4inen is at a 0.874 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8478427-g2",
@@ -8156,7 +8156,7 @@
 "team_stats": "2026-12-05T22:01:14+00:00"
 },
 "why": "Sebastian Aho has two or more goals in 7% of 28 games this season and 10% of his last 10 (4% last season). He reached 1+ goal (one short of the line or better) in 40% of his last 40, on 19.4 minutes a night over the last 10 and 2.9 shots a game, with a spot on power-play unit 1. TOR allows 2.67 goals a game to forwards (#14 of 32, 1 = most). Projected goalie Sergei Bobrovsky is at a 0.879 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 }
 ],
 "record": {
