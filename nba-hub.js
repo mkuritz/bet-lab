@@ -127,7 +127,7 @@ function renderProps(){
     return true;
   });
 
-  return `<div class="ctl-bar">
+  return `<div class="slcard" data-sl-mode="hub"></div><div class="ctl-bar">
     <input type="search" id="f-q" placeholder="Search player, team or prop…" value="${E(F.q)}">
     <select id="f-game"><option value="">All Slate Games</option>${games.map(g=>`<option value="${E(g.id)}" ${F.game===g.id?"selected":""}>${E(g.away)} @ ${E(g.home)}</option>`).join("")}</select>
     <select id="f-team"><option value="">All Teams</option>${teams.map(t=>`<option value="${E(t)}" ${F.team===t?"selected":""}>${E(t)}</option>`).join("")}</select>
@@ -150,6 +150,7 @@ function renderProps(){
             <th>MIN (L5 vs Szn)</th>
             <th>Opp DvP (Szn/L5)</th>
             <th>Book A Price</th>
+            <th>SL Score</th>
             <th>Conviction</th>
             <th class="l-al">Spot vs. Fake-Out Diagnosis</th>
           </tr>
@@ -168,6 +169,7 @@ function renderProps(){
               <td><b>${p.min_l5||"—"}m</b> <span class="${p.min_delta>=1.5?'up':p.min_delta<=-2?'dn':'mut'}">(${dMin}m)</span></td>
               <td><span class="rk-box" style="background:${rkCol(p.dvp_szn)}">#${p.dvp_szn}</span> <span class="mut">/ #${p.dvp_l5}</span></td>
               <td><b>${am(p.ov_odds)}</b> <span class="mut">${E(p.book)}</span></td>
+              <td data-slk-cell="${p.game}|${p.aid}|${p.market}|${Number.isInteger(+p.line)?(+p.line).toFixed(1):String(+p.line)}"></td>
               <td><b>${p.conviction}/100</b></td>
               <td class="l-al"><span class="badge ${p.spot_cls}">${E(p.spot_tag)}</span> <span class="mut" style="font-size:11.5px">${E((p.execution_thesis&&p.execution_thesis.why_edge)?(p.execution_thesis.why_edge+" · "+p.execution_thesis.catalyst):(why.join(" · ")||"Standard projection"))}</span></td>
             </tr>`;
