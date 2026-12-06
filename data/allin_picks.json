@@ -3698,7 +3698,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-141"
+   "id": "aic-w13-141",
+   "result": "loss",
+   "final": {
+    "UGA": 34.0,
+    "TEX": 17.0
+   }
   },
   {
    "sport": "nfl",
@@ -4045,10 +4050,10 @@
   "straight": {
    "overall": {
     "w": 69,
-    "l": 67,
+    "l": 68,
     "p": 5,
-    "units": -0.98,
-    "units_n": 141
+    "units": -1.98,
+    "units_n": 142
    },
    "nfl": {
     "w": 62,
@@ -4073,10 +4078,10 @@
    },
    "ncaaf": {
     "w": 4,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "units": -0.8,
-    "units_n": 8
+    "units": -1.8,
+    "units_n": 9
    }
   },
   "parlay": {
@@ -4118,10 +4123,10 @@
   },
   "overall": {
    "w": 69,
-   "l": 67,
+   "l": 68,
    "p": 5,
-   "units": -0.98,
-   "units_n": 141
+   "units": -1.98,
+   "units_n": 142
   },
   "nfl": {
    "w": 62,
@@ -4146,10 +4151,10 @@
   },
   "ncaaf": {
    "w": 4,
-   "l": 4,
+   "l": 5,
    "p": 0,
-   "units": -0.8,
-   "units_n": 8
+   "units": -1.8,
+   "units_n": 9
   },
   "parlay_legs": {
    "w": 15,
@@ -4158,7 +4163,7 @@
    "units": 5.2,
    "units_n": 25
   },
-  "pending": 16,
+  "pending": 15,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }

@@ -102,6 +102,13 @@
    "desc": "NBA Cup Parlay",
    "reason": "legs aren't shown on the public ticket",
    "source_url": "https://x.com/CodyBrownBets/status/2128905711417757932"
+  },
+  {
+   "date": "2026-12-06",
+   "ticket": "HRLOT2",
+   "desc": "NFL Week 13 Hit-Rate Lotto #2",
+   "reason": "legs aren't shown on the public ticket; the post is a hit-rate menu",
+   "source_url": "https://x.com/CodyBrownBets/status/2129349121026801763"
   }
  ],
  "picks": [
@@ -6103,6 +6110,182 @@
     "Travis Kelce 40+ Receiving Yards (KC @ LAR)"
    ],
    "result": "loss"
+  },
+  {
+   "id": "cb-w13-coachp-1206",
+   "week": 13,
+   "date": "2026-12-06",
+   "book": "Book B",
+   "source_label": "X post",
+   "odds_source": "stated",
+   "sport": "nfl",
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "desc": "Coaches Favorites Parlay (5 legs)",
+   "odds": 711,
+   "boosted_odds": 924,
+   "source_url": "https://x.com/CodyBrownBets/status/2129323831211049346",
+   "posted_at": "2026-12-05T21:15:36Z",
+   "ticket": "COACHP",
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to +924 not used for units",
+   "legs": [
+    {
+     "desc": "Tucker Kraft 3+ Receptions (GB @ NO)",
+     "sport": "nfl",
+     "espn_event_id": "401873099",
+     "team": "GB",
+     "type": "prop",
+     "player": "Tucker Kraft",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 2.5,
+     "odds": -304,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Samaje Perine 30+ Rushing Yards (CIN @ CLE)",
+     "sport": "nfl",
+     "espn_event_id": "401873097",
+     "team": "CIN",
+     "type": "prop",
+     "player": "Samaje Perine",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -183,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Sam Roush 15+ Receiving Yards (JAX @ CHI)",
+     "sport": "nfl",
+     "espn_event_id": "401873100",
+     "team": "CHI",
+     "type": "prop",
+     "player": "Sam Roush",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 14.5,
+     "odds": -213,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Quentin Johnston 15+ Receiving Yards (LAC @ TB)",
+     "sport": "nfl",
+     "espn_event_id": "401873101",
+     "team": "LAC",
+     "type": "prop",
+     "player": "Quentin Johnston",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 14.5,
+     "odds": -170,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "David Montgomery 40+ Rushing Yards (HOU @ PIT)",
+     "sport": "nfl",
+     "espn_event_id": "401873107",
+     "team": "HOU",
+     "type": "prop",
+     "player": "David Montgomery",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 39.5,
+     "odds": -142,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 5,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
+  },
+  {
+   "id": "cb-w13-mismatch-1206",
+   "week": 13,
+   "date": "2026-12-06",
+   "book": "Book B",
+   "source_label": "X post",
+   "odds_source": "stated",
+   "sport": "nfl",
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "desc": "NFL Mismatch Algorithm Parlay (4 legs)",
+   "odds": 272,
+   "source_url": "https://x.com/CodyBrownBets/status/2129270377163727207",
+   "posted_at": "2026-12-05T17:43:12Z",
+   "ticket": "W13MM",
+   "legs": [
+    {
+     "desc": "Amon-Ra St. Brown 60+ Receiving Yards (DET @ ATL)",
+     "sport": "nfl",
+     "espn_event_id": "401873098",
+     "team": "DET",
+     "type": "prop",
+     "player": "Amon-Ra St. Brown",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 59.5,
+     "odds": -247,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Jahmyr Gibbs 4+ Receptions (DET @ ATL)",
+     "sport": "nfl",
+     "espn_event_id": "401873098",
+     "team": "DET",
+     "type": "prop",
+     "player": "Jahmyr Gibbs",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 3.5,
+     "odds": -172,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "D'Andre Swift 2+ Receptions (JAX @ CHI)",
+     "sport": "nfl",
+     "espn_event_id": "401873100",
+     "team": "CHI",
+     "type": "prop",
+     "player": "D'Andre Swift",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 1.5,
+     "odds": -246,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Aaron Jones 25+ Rushing Yards (CAR @ MIN)",
+     "sport": "nfl",
+     "espn_event_id": "401873106",
+     "team": "MIN",
+     "type": "prop",
+     "player": "Aaron Jones",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 24.5,
+     "odds": -403,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 4,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
   }
  ],
  "record": {
@@ -6245,7 +6428,7 @@
    "units": -2.72,
    "units_n": 197
   },
-  "pending": 1,
+  "pending": 3,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
