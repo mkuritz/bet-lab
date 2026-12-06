@@ -6149,7 +6149,13 @@
      "side": "over",
      "line": 2.5,
      "odds": -304,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 2.0,
+     "result": "loss",
+     "final": {
+      "NO": 20.0,
+      "GB": 33.0
+     }
     },
     {
      "desc": "Samaje Perine 30+ Rushing Yards (CIN @ CLE)",
@@ -6163,7 +6169,13 @@
      "side": "over",
      "line": 29.5,
      "odds": -183,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 17.0,
+     "result": "loss",
+     "final": {
+      "CLE": 27.0,
+      "CIN": 10.0
+     }
     },
     {
      "desc": "Sam Roush 15+ Receiving Yards (JAX @ CHI)",
@@ -6177,7 +6189,13 @@
      "side": "over",
      "line": 14.5,
      "odds": -213,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "CHI": 27.0,
+      "JAX": 9.0
+     }
     },
     {
      "desc": "Quentin Johnston 15+ Receiving Yards (LAC @ TB)",
@@ -6191,7 +6209,13 @@
      "side": "over",
      "line": 14.5,
      "odds": -170,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 19.0,
+     "result": "win",
+     "final": {
+      "TB": 20.0,
+      "LAC": 12.0
+     }
     },
     {
      "desc": "David Montgomery 40+ Rushing Yards (HOU @ PIT)",
@@ -6209,10 +6233,15 @@
     }
    ],
    "legs_total": 5,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 4,
+   "legs_hit": 1,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Tucker Kraft 3+ Receptions (GB @ NO)",
+    "Samaje Perine 30+ Rushing Yards (CIN @ CLE)",
+    "Sam Roush 15+ Receiving Yards (JAX @ CHI)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w13-mismatch-1206",
@@ -6243,7 +6272,13 @@
      "side": "over",
      "line": 59.5,
      "odds": -247,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 61.0,
+     "result": "win",
+     "final": {
+      "ATL": 12.0,
+      "DET": 20.0
+     }
     },
     {
      "desc": "Jahmyr Gibbs 4+ Receptions (DET @ ATL)",
@@ -6257,7 +6292,13 @@
      "side": "over",
      "line": 3.5,
      "odds": -172,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 5.0,
+     "result": "win",
+     "final": {
+      "ATL": 12.0,
+      "DET": 20.0
+     }
     },
     {
      "desc": "D'Andre Swift 2+ Receptions (JAX @ CHI)",
@@ -6271,7 +6312,13 @@
      "side": "over",
      "line": 1.5,
      "odds": -246,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "CHI": 27.0,
+      "JAX": 9.0
+     }
     },
     {
      "desc": "Aaron Jones 25+ Rushing Yards (CAR @ MIN)",
@@ -6289,10 +6336,13 @@
     }
    ],
    "legs_total": 4,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 2,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "D'Andre Swift 2+ Receptions (JAX @ CHI)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w13-5050-1206",
@@ -6324,7 +6374,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -454,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 105.0,
+     "result": "win",
+     "final": {
+      "TEN": 27.0,
+      "WSH": 20.0
+     }
     },
     {
      "desc": "Tyler Allgeier 50+ Rushing Yards (PHI @ ARI)",
@@ -6356,8 +6412,8 @@
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 1,
+   "legs_hit": 1,
    "legs_push": 0,
    "sunk_by": []
   },
@@ -6409,7 +6465,13 @@
    "source_url": "https://x.com/CodyBrownBets/status/2129606509365456920",
    "posted_at": "2026-12-06T15:58:52Z",
    "ticket": "W13EG",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 5.0,
+   "result": "win",
+   "final": {
+    "TB": 20.0,
+    "LAC": 12.0
+   }
   },
   {
    "id": "cb-w13-pitts-1206",
@@ -6434,24 +6496,30 @@
    "source_url": "https://x.com/CodyBrownBets/status/2129606509365456920",
    "posted_at": "2026-12-06T15:58:52Z",
    "ticket": "KPRW13",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 3.0,
+   "result": "loss",
+   "final": {
+    "ATL": 12.0,
+    "DET": 20.0
+   }
   }
  ],
  "record": {
   "straight": {
    "overall": {
-    "w": 7,
-    "l": 3,
+    "w": 8,
+    "l": 4,
     "p": 1,
-    "units": 1.29,
-    "units_n": 11
+    "units": 0.96,
+    "units_n": 13
    },
    "nfl": {
-    "w": 2,
-    "l": 2,
+    "w": 3,
+    "l": 3,
     "p": 0,
-    "units": -0.55,
-    "units_n": 4
+    "units": -0.87,
+    "units_n": 6
    },
    "mlb": {
     "w": 0,
@@ -6478,17 +6546,17 @@
   "parlay": {
    "overall": {
     "w": 6,
-    "l": 40,
+    "l": 42,
     "p": 0,
-    "units": -30.95,
-    "units_n": 46
+    "units": -32.95,
+    "units_n": 48
    },
    "nfl": {
     "w": 4,
-    "l": 25,
+    "l": 27,
     "p": 0,
-    "units": -17.86,
-    "units_n": 29
+    "units": -19.86,
+    "units_n": 31
    },
    "mlb": {
     "w": 0,
@@ -6513,18 +6581,18 @@
    }
   },
   "overall": {
-   "w": 7,
-   "l": 3,
+   "w": 8,
+   "l": 4,
    "p": 1,
-   "units": 1.29,
-   "units_n": 11
+   "units": 0.96,
+   "units_n": 13
   },
   "nfl": {
-   "w": 2,
-   "l": 2,
+   "w": 3,
+   "l": 3,
    "p": 0,
-   "units": -0.55,
-   "units_n": 4
+   "units": -0.87,
+   "units_n": 6
   },
   "mlb": {
    "w": 0,
@@ -6548,36 +6616,36 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 13,
-   "l": 43,
+   "w": 14,
+   "l": 46,
    "p": 1,
-   "units": -29.66,
-   "units_n": 57
+   "units": -31.99,
+   "units_n": 61
   },
   "categories": {
    "best": {
-    "w": 7,
-    "l": 3,
+    "w": 8,
+    "l": 4,
     "p": 1,
-    "units": 1.29,
-    "units_n": 11
+    "units": 0.96,
+    "units_n": 13
    },
    "parlays": {
     "w": 6,
-    "l": 40,
+    "l": 42,
     "p": 0,
-    "units": -30.95,
-    "units_n": 46
+    "units": -32.95,
+    "units_n": 48
    }
   },
   "parlay_legs": {
-   "w": 134,
-   "l": 63,
+   "w": 138,
+   "l": 67,
    "p": 0,
-   "units": -2.72,
-   "units_n": 197
+   "units": -4.92,
+   "units_n": 205
   },
-  "pending": 7,
+  "pending": 3,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }

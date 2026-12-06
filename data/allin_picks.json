@@ -3744,7 +3744,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-143"
+   "id": "aic-w13-143",
+   "result": "win",
+   "final": {
+    "CHI": 27.0,
+    "JAX": 9.0
+   }
   },
   {
    "sport": "nfl",
@@ -3762,7 +3767,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-144"
+   "id": "aic-w13-144",
+   "result": "loss",
+   "final": {
+    "CHI": 27.0,
+    "JAX": 9.0
+   }
   },
   {
    "sport": "nfl",
@@ -3780,7 +3790,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-145"
+   "id": "aic-w13-145",
+   "result": "loss",
+   "final": {
+    "NO": 20.0,
+    "GB": 33.0
+   }
   },
   {
    "sport": "nfl",
@@ -3797,7 +3812,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-146"
+   "id": "aic-w13-146",
+   "result": "win",
+   "final": {
+    "NYG": 23.0,
+    "SF": 33.0
+   }
   },
   {
    "sport": "nfl",
@@ -3816,7 +3836,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-147"
+   "id": "aic-w13-147",
+   "result": "loss",
+   "final": {
+    "NYG": 23.0,
+    "SF": 33.0
+   }
   },
   {
    "sport": "nfl",
@@ -3835,7 +3860,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-148"
+   "id": "aic-w13-148",
+   "result": "win",
+   "final": {
+    "TB": 20.0,
+    "LAC": 12.0
+   }
   },
   {
    "sport": "nfl",
@@ -3870,7 +3900,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-150"
+   "id": "aic-w13-150",
+   "result": "loss",
+   "final": {
+    "TEN": 27.0,
+    "WSH": 20.0
+   }
   },
   {
    "sport": "nfl",
@@ -4002,7 +4037,12 @@
      "desc": "Bears ML vs Jaguars",
      "odds": -184,
      "odds_source": "live",
-     "odds_note": "Market price as of Dec 2, 7:27 AM ET, about 30 min after the episode aired (7:00 AM ET)"
+     "odds_note": "Market price as of Dec 2, 7:27 AM ET, about 30 min after the episode aired (7:00 AM ET)",
+     "result": "win",
+     "final": {
+      "CHI": 27.0,
+      "JAX": 9.0
+     }
     },
     {
      "sport": "nfl",
@@ -4013,7 +4053,12 @@
      "desc": "Commanders ML at Titans",
      "odds": -222,
      "odds_source": "live",
-     "odds_note": "Market price as of Dec 2, 7:27 AM ET, about 30 min after the episode aired (7:00 AM ET)"
+     "odds_note": "Market price as of Dec 2, 7:27 AM ET, about 30 min after the episode aired (7:00 AM ET)",
+     "result": "loss",
+     "final": {
+      "TEN": 27.0,
+      "WSH": 20.0
+     }
     },
     {
      "sport": "nfl",
@@ -4040,27 +4085,30 @@
     }
    ],
    "legs_total": 4,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 2,
+   "legs_hit": 1,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Commanders ML at Titans"
+   ],
+   "result": "loss"
   }
  ],
  "record": {
   "straight": {
    "overall": {
-    "w": 69,
-    "l": 68,
+    "w": 72,
+    "l": 72,
     "p": 5,
-    "units": -1.98,
-    "units_n": 142
+    "units": -4.11,
+    "units_n": 149
    },
    "nfl": {
-    "w": 62,
-    "l": 62,
+    "w": 65,
+    "l": 66,
     "p": 5,
-    "units": -2.14,
-    "units_n": 129
+    "units": -4.27,
+    "units_n": 136
    },
    "mlb": {
     "w": 2,
@@ -4087,17 +4135,17 @@
   "parlay": {
    "overall": {
     "w": 0,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "units": -5,
-    "units_n": 5
+    "units": -6,
+    "units_n": 6
    },
    "nfl": {
     "w": 0,
-    "l": 5,
+    "l": 6,
     "p": 0,
-    "units": -5,
-    "units_n": 5
+    "units": -6,
+    "units_n": 6
    },
    "mlb": {
     "w": 0,
@@ -4122,18 +4170,18 @@
    }
   },
   "overall": {
-   "w": 69,
-   "l": 68,
+   "w": 72,
+   "l": 72,
    "p": 5,
-   "units": -1.98,
-   "units_n": 142
+   "units": -4.11,
+   "units_n": 149
   },
   "nfl": {
-   "w": 62,
-   "l": 62,
+   "w": 65,
+   "l": 66,
    "p": 5,
-   "units": -2.14,
-   "units_n": 129
+   "units": -4.27,
+   "units_n": 136
   },
   "mlb": {
    "w": 2,
@@ -4157,13 +4205,13 @@
    "units_n": 9
   },
   "parlay_legs": {
-   "w": 15,
-   "l": 8,
+   "w": 16,
+   "l": 9,
    "p": 2,
-   "units": 5.2,
-   "units_n": 25
+   "units": 4.74,
+   "units_n": 27
   },
-  "pending": 15,
+  "pending": 7,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
