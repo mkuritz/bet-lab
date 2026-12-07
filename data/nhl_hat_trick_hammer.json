@@ -2,7 +2,7 @@
  "feature": "Hat-Trick Hammer",
  "sport": "NHL",
  "preview": false,
- "updated": "2026-12-07T15:26:20+00:00",
+ "updated": "2026-12-07T22:22:15+00:00",
  "slate": "2026-12-07",
  "hurdle": "3+ goals in the game (regulation and overtime; shootout goals do not count)",
  "probability_label": "Research estimate - not calibrated, no graded record",
@@ -11,7 +11,7 @@
  "market": "No 3+ goals price in our feed; likelihood only, not value",
  "candidate": null,
  "reason": "No qualified candidate (gate: 15+ games, 15+ min TOI L10, 2.5+ shots/gm, no injury listed, played in one of his team's last 3 games, estimate rate 0.45+)",
- "n_checked": 189,
+ "n_checked": 144,
  "record_stats": {
   "graded": 25,
   "hits": 0,
