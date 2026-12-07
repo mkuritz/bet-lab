@@ -6554,7 +6554,13 @@
      "side": "over",
      "line": 24.5,
      "odds": -293,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "PIT": 13.0,
+      "HOU": 10.0
+     }
     },
     {
      "desc": "Nico Collins 30+ Receiving Yards (HOU @ PIT)",
@@ -6568,7 +6574,13 @@
      "side": "over",
      "line": 29.5,
      "odds": -552,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 15.0,
+     "result": "loss",
+     "final": {
+      "PIT": 13.0,
+      "HOU": 10.0
+     }
     },
     {
      "desc": "David Montgomery Over 1.5 Receptions (HOU @ PIT)",
@@ -6582,14 +6594,24 @@
      "side": "over",
      "line": 1.5,
      "odds": -130,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 4.0,
+     "result": "win",
+     "final": {
+      "PIT": 13.0,
+      "HOU": 10.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 1,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Rico Dowdle 25+ Rushing Yards (HOU @ PIT)",
+    "Nico Collins 30+ Receiving Yards (HOU @ PIT)"
+   ],
+   "result": "loss"
   }
  ],
  "record": {
@@ -6633,17 +6655,17 @@
   "parlay": {
    "overall": {
     "w": 7,
-    "l": 42,
+    "l": 43,
     "p": 0,
-    "units": -31.61,
-    "units_n": 49
+    "units": -32.61,
+    "units_n": 50
    },
    "nfl": {
     "w": 5,
-    "l": 27,
+    "l": 28,
     "p": 0,
-    "units": -18.52,
-    "units_n": 32
+    "units": -19.52,
+    "units_n": 33
    },
    "mlb": {
     "w": 0,
@@ -6704,10 +6726,10 @@
   },
   "full_season": {
    "w": 15,
-   "l": 47,
+   "l": 48,
    "p": 1,
-   "units": -31.65,
-   "units_n": 63
+   "units": -32.65,
+   "units_n": 64
   },
   "categories": {
    "best": {
@@ -6719,20 +6741,20 @@
    },
    "parlays": {
     "w": 7,
-    "l": 42,
+    "l": 43,
     "p": 0,
-    "units": -31.61,
-    "units_n": 49
+    "units": -32.61,
+    "units_n": 50
    }
   },
   "parlay_legs": {
-   "w": 140,
-   "l": 67,
+   "w": 141,
+   "l": 69,
    "p": 0,
-   "units": -4.15,
-   "units_n": 207
+   "units": -5.38,
+   "units_n": 210
   },
-  "pending": 2,
+  "pending": 1,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
