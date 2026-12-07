@@ -3883,7 +3883,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-149"
+   "id": "aic-w13-149",
+   "result": "win",
+   "final": {
+    "ARI": 39.0,
+    "PHI": 38.0
+   }
   },
   {
    "sport": "nfl",
@@ -3922,7 +3927,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-151"
+   "id": "aic-w13-151",
+   "result": "win",
+   "final": {
+    "MIN": 30.0,
+    "CAR": 17.0
+   }
   },
   {
    "sport": "nfl",
@@ -3940,7 +3950,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-152"
+   "id": "aic-w13-152",
+   "result": "loss",
+   "final": {
+    "NE": 26.0,
+    "BUF": 24.0
+   }
   },
   {
    "sport": "nfl",
@@ -4097,18 +4112,18 @@
  "record": {
   "straight": {
    "overall": {
-    "w": 72,
-    "l": 72,
+    "w": 74,
+    "l": 73,
     "p": 5,
-    "units": -4.11,
-    "units_n": 149
+    "units": -3.83,
+    "units_n": 152
    },
    "nfl": {
-    "w": 65,
-    "l": 66,
+    "w": 67,
+    "l": 67,
     "p": 5,
-    "units": -4.27,
-    "units_n": 136
+    "units": -3.99,
+    "units_n": 139
    },
    "mlb": {
     "w": 2,
@@ -4170,18 +4185,18 @@
    }
   },
   "overall": {
-   "w": 72,
-   "l": 72,
+   "w": 74,
+   "l": 73,
    "p": 5,
-   "units": -4.11,
-   "units_n": 149
+   "units": -3.83,
+   "units_n": 152
   },
   "nfl": {
-   "w": 65,
-   "l": 66,
+   "w": 67,
+   "l": 67,
    "p": 5,
-   "units": -4.27,
-   "units_n": 136
+   "units": -3.99,
+   "units_n": 139
   },
   "mlb": {
    "w": 2,
@@ -4211,7 +4226,7 @@
    "units": 4.74,
    "units_n": 27
   },
-  "pending": 7,
+  "pending": 4,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }

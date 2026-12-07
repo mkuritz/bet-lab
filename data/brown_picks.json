@@ -6394,7 +6394,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -222,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 141.0,
+     "result": "win",
+     "final": {
+      "ARI": 39.0,
+      "PHI": 38.0
+     }
     },
     {
      "desc": "Chuba Hubbard 50+ Rushing Yards (CAR @ MIN)",
@@ -6408,14 +6414,21 @@
      "side": "over",
      "line": 49.5,
      "odds": -311,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 51.0,
+     "result": "win",
+     "final": {
+      "MIN": 30.0,
+      "CAR": 17.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 1,
-   "legs_hit": 1,
+   "legs_graded": 3,
+   "legs_hit": 3,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [],
+   "result": "win"
   },
   {
    "id": "cb-w13-bb-1206",
@@ -6440,7 +6453,13 @@
    "source_url": "https://x.com/CodyBrownBets/status/2129606509365456920",
    "posted_at": "2026-12-06T15:58:52Z",
    "ticket": "W13BB",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 51.0,
+   "result": "loss",
+   "final": {
+    "MIN": 30.0,
+    "CAR": 17.0
+   }
   },
   {
    "id": "cb-w13-egbuka-1206",
@@ -6503,23 +6522,91 @@
     "ATL": 12.0,
     "DET": 20.0
    }
+  },
+  {
+   "id": "cb-w13-snf-1206",
+   "week": 13,
+   "date": "2026-12-06",
+   "book": "Book B",
+   "source_label": "X post",
+   "odds_source": "stated",
+   "sport": "nfl",
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "desc": "SNF Parlay (3 legs)",
+   "odds": 164,
+   "boosted_odds": 213,
+   "source_url": "https://x.com/CodyBrownBets/status/2129710904426344703",
+   "posted_at": "2026-12-06T22:53:42Z",
+   "ticket": "SNFW13",
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to +213 not used for units",
+   "legs": [
+    {
+     "desc": "Rico Dowdle 25+ Rushing Yards (HOU @ PIT)",
+     "sport": "nfl",
+     "espn_event_id": "401873107",
+     "team": "PIT",
+     "type": "prop",
+     "player": "Rico Dowdle",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 24.5,
+     "odds": -293,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Nico Collins 30+ Receiving Yards (HOU @ PIT)",
+     "sport": "nfl",
+     "espn_event_id": "401873107",
+     "team": "HOU",
+     "type": "prop",
+     "player": "Nico Collins",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -552,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "David Montgomery Over 1.5 Receptions (HOU @ PIT)",
+     "sport": "nfl",
+     "espn_event_id": "401873107",
+     "team": "HOU",
+     "type": "prop",
+     "player": "David Montgomery",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 1.5,
+     "odds": -130,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 3,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
   }
  ],
  "record": {
   "straight": {
    "overall": {
     "w": 8,
-    "l": 4,
+    "l": 5,
     "p": 1,
-    "units": 0.96,
-    "units_n": 13
+    "units": -0.04,
+    "units_n": 14
    },
    "nfl": {
     "w": 3,
-    "l": 3,
+    "l": 4,
     "p": 0,
-    "units": -0.87,
-    "units_n": 6
+    "units": -1.87,
+    "units_n": 7
    },
    "mlb": {
     "w": 0,
@@ -6545,18 +6632,18 @@
   },
   "parlay": {
    "overall": {
-    "w": 6,
+    "w": 7,
     "l": 42,
     "p": 0,
-    "units": -32.95,
-    "units_n": 48
+    "units": -31.61,
+    "units_n": 49
    },
    "nfl": {
-    "w": 4,
+    "w": 5,
     "l": 27,
     "p": 0,
-    "units": -19.86,
-    "units_n": 31
+    "units": -18.52,
+    "units_n": 32
    },
    "mlb": {
     "w": 0,
@@ -6582,17 +6669,17 @@
   },
   "overall": {
    "w": 8,
-   "l": 4,
+   "l": 5,
    "p": 1,
-   "units": 0.96,
-   "units_n": 13
+   "units": -0.04,
+   "units_n": 14
   },
   "nfl": {
    "w": 3,
-   "l": 3,
+   "l": 4,
    "p": 0,
-   "units": -0.87,
-   "units_n": 6
+   "units": -1.87,
+   "units_n": 7
   },
   "mlb": {
    "w": 0,
@@ -6616,36 +6703,36 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 14,
-   "l": 46,
+   "w": 15,
+   "l": 47,
    "p": 1,
-   "units": -31.99,
-   "units_n": 61
+   "units": -31.65,
+   "units_n": 63
   },
   "categories": {
    "best": {
     "w": 8,
-    "l": 4,
+    "l": 5,
     "p": 1,
-    "units": 0.96,
-    "units_n": 13
+    "units": -0.04,
+    "units_n": 14
    },
    "parlays": {
-    "w": 6,
+    "w": 7,
     "l": 42,
     "p": 0,
-    "units": -32.95,
-    "units_n": 48
+    "units": -31.61,
+    "units_n": 49
    }
   },
   "parlay_legs": {
-   "w": 138,
+   "w": 140,
    "l": 67,
    "p": 0,
-   "units": -4.92,
-   "units_n": 205
+   "units": -4.15,
+   "units_n": 207
   },
-  "pending": 3,
+  "pending": 2,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
