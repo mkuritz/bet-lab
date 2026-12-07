@@ -2,7 +2,7 @@
    Data: data/nfl_command_center.json (built each NFL refresh) + data/nfl_status.json overlay. */
 (function(){
 "use strict";
-var V=Math.floor(Date.now()/3e5),D=null,ST={},cur=0,dir="",selPos={},showAll={},statIx={},thrIx={},openPl={},tip=null;
+var V=Math.floor(Date.now()/3e5),D=null,HIST=null,OLDW={},resOpen=false,wkOpen={},TOPW=null,ST={},cur=0,dir="",selPos={},showAll={},statIx={},thrIx={},openPl={},tip=null;
 var filt={team:"",pos:"",m:"",sort:"kick"};
 var BAD=/^(out|doubtful|injured reserve|ir|suspension|suspended|physically unable to perform|pup|non-football injury|nfi)$/i;
 var POSN={QB:"QB pass + rush yards",RB:"RB rush + rec yards",WR:"WR yards",TE:"TE yards"};
@@ -100,17 +100,39 @@ function game(gi){var g=D.games[gi],a=T(g.away),h=T(g.home);
  var qs=(g.q||[]).length?'<div class="ncc-qq">Questionable: '+g.q.map(function(o){return E(o.name)+" ("+E(o.team)+" "+E(o.pos)+")"}).join(", ")+'</div>':"";
  return'<section class="ncc-slide '+dir+'" style="--g1:'+E(rgba(a.c1,.45))+';--g2:'+E(rgba(h.c1,.45))+'"><div class="ncc-gh"><span class="lg">'+badge(g.away,1)+badge(g.home,1)+'</span><div><div class="ncc-gt">'+E(a.nick)+' at '+E(h.nick)+(g.final&&g.score?' <span class="ncc-sc">'+scoreline(g)+'</span>':"")+'</div><div class="ncc-gm">'+(g.final?"Final":g.started?"In progress · ":"")+(!g.final?E(g.kick)+" ET":"")+(g.venue?" · "+E(g.venue):"")+(g.env?" · "+E(g.env):"")+(g.spread?" · "+E(g.spread):"")+(g.total?" · O/U "+E(g.total):"")+'</div></div></div>'+outs+qs+
  (g.panels||[]).map(function(p,pi){return panel(p,gi,pi)}).join("")+'<div class="ncc-foot">Bars: last 6 games, highlighted at the dashed mark. Tap a bar for the date, opponent and exact value. Tap a player to open his game log and every prop on our board. Pills switch the stat or the threshold and recompute the hit rate live. Usage over his last 3 games.</div></section>'}
-function results(){var R=D.results||{counts:{},rows:[]},c=R.counts||{},n=(c.hit||0)+(c.miss||0)+(c.void||0)+(c.pending||0);
-  var earlier=(D.games||[]).filter(function(g){return g.final&&!(g.calls||[]).length});
-  var rows=(R.rows||[]);
-  var hist=(D.history||[]);
-  var open=/#results\b/.test(location.hash);
-  return'<details class="ncc-results"'+(open?" open":"")+' id="ncc-results"><summary><span><b>Results</b> <span class="mut">Week '+(D.week||"")+' scouting calls</span></span>'+
-    '<span class="ncc-ctrs">'+[['hit','Hit',c.hit],['miss','Miss',c.miss],['void','Void',c.void],['pending','Pending',c.pending]].map(function(x){return'<span class="ncc-ct '+x[0]+'"><b>'+(x[2]||0)+'</b> '+x[1]+'</span>'}).join("")+'</span></summary><div class="ncc-rin">'+
-    (n||earlier.length?'<div class="ncc-foot">Graded from our box scores after the game is final. A player who did not play is a void, not a miss. Calls lock at kickoff. This week stays up until every game is final (after Monday night).</div>':'<div class="ncc-empty">No scouting calls have been graded yet. Results appear here automatically as each game goes final.</div>')+
-    (rows.length?'<div class="ncc-rlist">'+rows.map(function(r){return'<button type="button" class="ncc-rr" data-gid="'+E(r.game)+'" data-aid="'+E(r.aid)+'"><span class="lg">'+badge(r.away)+badge(r.home)+'</span><span class="tx"><b>'+E(r.player)+'</b> <span class="mut">'+E(r.pos)+' · '+E(r.away)+' at '+E(r.home)+'</span><br>'+E(r.thr+(r.lab?"+ "+r.lab:""))+(r.actual!=null?" · actual "+E(r.actual):"")+(r.soft?' · softest spot':"")+'</span>'+resTag(r.res,r.actual)+'</button>'}).join("")+'</div>':"")+
-    (earlier.length?'<div class="ncc-foot">Already final, no locked scouting call (played before this board started locking cards): '+earlier.map(function(g){return E(g.away)+" at "+E(g.home)+(g.score?" "+g.score.away+"–"+g.score.home:"")}).join("; ")+'.</div>':"")+
-    (hist.length?'<div class="ncc-sec">Past weeks</div>'+hist.map(function(h){return'<details class="ncc-hw" data-hf="'+E(h.file)+'"><summary>Week '+E(h.week)+' <span class="ncc-ctrs">'+[['hit','Hit',(h.counts||{}).hit],['miss','Miss',(h.counts||{}).miss],['void','Void',(h.counts||{}).void]].map(function(x){return'<span class="ncc-ct '+x[0]+'"><b>'+(x[2]||0)+'</b> '+x[1]+'</span>'}).join("")+'</span></summary><div class="ncc-hin mut">Loading…</div></details>'}).join(""):"")+
+/* ---- Results: one consolidated drop-down, one drop-down per week (newest first), saved weeks come from the append-only history file ---- */
+function pct(h,m){var n=(h||0)+(m||0);return n?Math.round(1000*(h||0)/n)/10+"%":"–"}
+function cnts(rows){var c={hit:0,miss:0,void:0,pending:0};rows.forEach(function(r){var k=r.res&&c[r.res]!=null?r.res:"pending";c[k]++});return c}
+function ctrs(c,hr){return'<span class="ncc-ctrs">'+[['hit','Hit',c.hit],['miss','Miss',c.miss],['void','Void',c.void]].concat(c.pending?[['pending','Pending',c.pending]]:[]).map(function(x){return'<span class="ncc-ct '+x[0]+'"><b>'+(x[2]||0)+'</b> '+x[1]+'</span>'}).join("")+(hr?'<span class="ncc-ct rec"><b>'+pct(c.hit,c.miss)+'</b> hit rate</span>':"")+'</span>'}
+function weekData(){var W={};
+  var H=(HIST&&HIST.weeks)||{};Object.keys(H).forEach(function(k){var e=H[k];W[k]={week:+k,rows:(e.rows||[]).slice(),games:(e.games||[]).slice()}});
+  Object.keys(OLDW).forEach(function(k){if(!W[k])W[k]={week:+k,rows:(OLDW[k].rows||[]).slice(),games:(OLDW[k].games||[]).slice()}});
+  var wk=String(D.week||"");
+  if(wk){var w=W[wk]||(W[wk]={week:+wk,rows:[],games:[]}),have={};w.rows.forEach(function(r,i){have[r.game+"|"+r.aid+"|"+r.m]=i});
+    var started={};(D.games||[]).forEach(function(g){if(g.started||g.final)started[g.id]=1});
+    ((D.results||{}).rows||[]).forEach(function(r){if(!started[r.game])return;var k=r.game+"|"+r.aid+"|"+r.m;
+      if(have[k]==null){have[k]=w.rows.length;w.rows.push(r)}else{var o=w.rows[have[k]];if((!o.res||o.res=="pending")&&r.res&&r.res!="pending")w.rows[have[k]]=Object.assign({},o,{res:r.res,actual:r.actual,final:r.final})}});
+    var gh={};w.games.forEach(function(g,i){gh[g.id]=i});
+    (D.games||[]).forEach(function(g){var o={id:g.id,away:g.away,home:g.home,kick:g.kick,final:!!g.final,score:g.score||null};if(gh[g.id]==null)w.games.push(o);else w.games[gh[g.id]]=Object.assign({},w.games[gh[g.id]],o,{score:o.score||w.games[gh[g.id]].score})})}
+  return Object.keys(W).map(function(k){return W[k]}).filter(function(w){return w.rows.length||w.games.length}).sort(function(a,b){return b.week-a.week})}
+function weekBlock(w,isCur){var c=cnts(w.rows),by={},order=[];
+  w.rows.forEach(function(r){if(!by[r.game]){by[r.game]=[];order.push(r.game)}by[r.game].push(r)});
+  var gm={};w.games.forEach(function(g){gm[g.id]=g});
+  var gl=(w.games.length?w.games.map(function(g){return g.id}):order);order.forEach(function(id){if(gl.indexOf(id)<0)gl.push(id)});
+  var none=[];
+  var body=gl.map(function(id){var rs=by[id];var g=gm[id]||(rs&&{away:rs[0].away,home:rs[0].home,kick:rs[0].kick,final:rs[0].final,score:rs[0].score})||{};
+    if(!rs||!rs.length){none.push(g);return""}
+    var gc=cnts(rs),sc=g.score&&g.score.away!=null&&g.score.home!=null?" · "+E(g.away)+" "+g.score.away+"–"+g.score.home+" "+E(g.home):"";
+    return'<div class="ncc-wg"><div class="ncc-wgh"><span class="lg">'+badge(g.away)+badge(g.home)+'</span><span class="tx"><b>'+E(g.away)+' at '+E(g.home)+'</b> <span class="mut">'+E(g.kick||"")+(g.final?" · Final"+sc:" · Not final")+'</span></span><span class="ncc-wgc">'+gc.hit+'–'+gc.miss+(gc.void?' · '+gc.void+' void':"")+(gc.pending?' · '+gc.pending+' pending':"")+'</span></div>'+
+      rs.map(function(r){var inner='<span class="tx"><b>'+E(r.player)+'</b> <span class="mut">'+E(r.pos)+'</span><br>'+E(r.thr+(r.lab?"+ "+r.lab:""))+(r.actual!=null?" · actual "+E(r.actual):"")+(r.soft?' · softest spot':"")+'</span>'+resTag(r.res,r.actual)+(r.res=="pending"?'<span class="ncc-res pd">Pending</span>':"");
+        var live=isCur&&(D.games||[]).some(function(x){return x.id==r.game});
+        return live?'<button type="button" class="ncc-rr" data-gid="'+E(r.game)+'" data-aid="'+E(r.aid)+'">'+inner+'</button>':'<div class="ncc-rr static">'+inner+'</div>'}).join("")+'</div>'}).join("");
+  var foot=none.length?'<div class="ncc-foot">No scouting call was saved for: '+none.map(function(g){return E(g.away)+" at "+E(g.home)+(g.score&&g.score.away!=null?" "+g.score.away+"–"+g.score.home:"")}).join("; ")+'. Those games were played before the board began saving calls, or no player was listed for them before kickoff.</div>':"";
+  var open=wkOpen[w.week]!=null?wkOpen[w.week]:(isCur||w.week==TOPW);
+  return'<details class="ncc-hw" data-wk="'+w.week+'"'+(open?" open":"")+'><summary><span class="ncc-wt">Week '+E(w.week)+'<span class="ncc-rec">'+c.hit+'–'+c.miss+(c.void?' · '+c.void+' void':"")+'</span></span>'+ctrs(c,true)+'</summary><div class="ncc-wb">'+(body||'<div class="ncc-empty">No scouting calls were saved for this week.</div>')+foot+'</div></details>'}
+function results(){var W=weekData(),open=resOpen||/#results\b/.test(location.hash),all=cnts([].concat.apply([],W.map(function(w){return w.rows}))),oldest=W.length?W[W.length-1].week:null;TOPW=W.length?W[0].week:null;
+  return'<details class="ncc-results"'+(open?" open":"")+' id="ncc-results"><summary><span><b>Results</b> <span class="mut">Scouting calls by week'+(W.length>1?' · Week '+W[0].week+' to Week '+oldest:"")+'</span></span>'+ctrs(all,true)+'</summary><div class="ncc-rin">'+
+    (W.length?'<div class="ncc-foot ncc-top">Graded from our box scores after each game is final. A player who did not play is a void, not a miss. Calls lock at kickoff and every locked call is saved here, so a refresh never removes a week.</div>'+W.map(function(w){return weekBlock(w,w.week==D.week)}).join("")+(oldest&&oldest>1?'<div class="ncc-foot">Weeks before Week '+oldest+' were played before this board began saving scouting calls, so there are no results to show for them.</div>':""):'<div class="ncc-empty">No scouting calls have been graded yet. Results appear here automatically as each game goes final.</div>')+
     '</div></details>'}
 function draw(){if(!D)return;ROOT.innerHTML=head()+(cur?game(cur-1):overview())+results()+'<div class="ncc-foot">Updated '+E(new Date(D.updated).toLocaleString("en-US",{timeZone:"America/New_York",weekday:"short",hour:"numeric",minute:"2-digit"}))+' ET · refreshes with every NFL board update. After Monday night, once every game is final, next week’s cards take over on the next refresh.</div>';dir=""}
 function bind(){
@@ -126,8 +148,7 @@ function bind(){
   if(b=t.closest("[data-gid]")){var i=(D.games||[]).findIndex(function(g){return g.id==b.dataset.gid});if(i>=0){if(b.dataset.aid){openPl[(i)+":0:"+b.dataset.aid]=1;/* panel unknown; open on arrival */}go(i+1)}return}
   if(b=t.closest("[data-pl]")){var k=b.dataset.pl;if(openPl[k])delete openPl[k];else{openPl={};openPl[k]=1}hash();draw();return}});
  ROOT.addEventListener("change",function(e){var s=e.target.closest("select[data-f]");if(!s)return;filt[s.dataset.f]=s.value;draw()});
- ROOT.addEventListener("toggle",function(e){var d=e.target.closest(".ncc-hw[data-hf]");if(!d||!d.open)return;var box=d.querySelector(".ncc-hin");if(!box||box.dataset.ok)return;
-  J(d.dataset.hf+"?v="+V).then(function(h){box.dataset.ok=1;var rows=h.rows||[];box.className="ncc-hin";box.innerHTML=rows.length?rows.map(function(r){return'<div class="ncc-rr static"><span class="tx"><b>'+E(r.player)+'</b> · '+E(r.away)+' at '+E(r.home)+' · '+E((r.thr||"")+" "+(r.lab||""))+(r.actual!=null?" · "+E(r.actual):"")+'</span>'+resTag(r.res,r.actual)+'</div>'}).join(""):'<div class="mut">No stored calls for this week.</div>'}).catch(function(){box.textContent="This week’s file isn’t on the site yet. Counters above are from the last refresh."})},true);
+ ROOT.addEventListener("toggle",function(e){var d=e.target;if(!d||!d.matches)return;if(d.matches("details.ncc-results")){resOpen=d.open;return}if(d.matches("details.ncc-hw[data-wk]"))wkOpen[+d.dataset.wk]=d.open},true);
  var x0=null,y0=null;ROOT.addEventListener("touchstart",function(e){if(e.target.closest(".ncc-strip,.ncc-filters,.ncc-results"))return;x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
  ROOT.addEventListener("touchend",function(e){if(x0==null)return;var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)go(cur+(dx<0?1:-1))},{passive:true});
  document.addEventListener("keydown",function(e){if(/input|textarea|select/i.test((e.target.tagName||"")))return;if(e.key=="ArrowRight")go(cur+1);else if(e.key=="ArrowLeft")go(cur-1)});
@@ -136,7 +157,9 @@ function applyHash(redraw){var h=location.hash,m=h.match(/g=(\w+)/),i=m?(D.games
   if(pm&&i){var aid=pm[1],g=D.games[i-1];(g.panels||[]).forEach(function(p,pi){(p.players||[]).forEach(function(x){if(x.aid==aid)openPl=(function(o){o[(i-1)+":"+pi+":"+aid]=1;return o})({})})})}
   if(i!=cur){cur=Math.max(0,i);if(redraw){draw();pill(true)}}}
 window.SLNflCC={mount:function(el){ROOT=el;
- Promise.all([J("data/nfl_command_center.json?v="+V),J("data/nfl_status.json?v="+V).catch(function(){return{}})]).then(function(r){D=r[0];(r[1].players||[]).forEach(function(p){ST[p[1]+"|"+N(p[0])]=p[2]});overlay();
+ Promise.all([J("data/nfl_command_center.json?v="+V),J("data/nfl_status.json?v="+V).catch(function(){return{}}),J("data/nfl_command_center_history.json?v="+V).catch(function(){return null})]).then(function(r){D=r[0];HIST=r[2];(r[1].players||[]).forEach(function(p){ST[p[1]+"|"+N(p[0])]=p[2]});overlay();
   if(D.label){document.title=D.label+" · Bet Lab";var a=document.querySelector('.sl-side a[data-k="nfl-command-center"]');if(a)a.textContent="📡 "+D.label}
-  applyHash(false);bind();draw();pill(false)}).catch(function(){el.innerHTML='<div class="ncc-empty">NFL Command Center is unavailable right now. Try again in a few minutes.</div>'})}};
+  applyHash(false);bind();draw();pill(false);
+  var miss=(D.history||[]).filter(function(h){return h.file&&!(HIST&&HIST.weeks&&HIST.weeks[h.week])});
+  if(miss.length)Promise.all(miss.map(function(h){return J(h.file+"?v="+V).then(function(x){OLDW[h.week]={rows:x.rows||[],games:(x.games||[]).map(function(g){return{id:g.id,away:g.away,home:g.home,kick:g.kick,final:true,score:g.score}})}}).catch(function(){})})).then(function(){if(Object.keys(OLDW).length)draw()})}).catch(function(){el.innerHTML='<div class="ncc-empty">NFL Command Center is unavailable right now. Try again in a few minutes.</div>'})}};
 })();
