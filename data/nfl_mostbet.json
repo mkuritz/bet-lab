@@ -1,1 +1,29 @@
-{"updated":"2026-12-07T00:35Z","rows":[{"rank":1,"player":"Bucky Irving"},{"rank":2,"player":"Christian McCaffrey"},{"rank":3,"player":"D'Andre Swift"},{"rank":4,"player":"Jahmyr Gibbs"},{"rank":5,"player":"Ja'Marr Chase"},{"rank":6,"player":"James Cook III"},{"rank":7,"player":"Christian Watson"},{"rank":8,"player":"Chuba Hubbard"},{"rank":9,"player":"Jonah Coleman"},{"rank":10,"player":"Jacory Croskey-Merritt"},{"rank":11,"player":"Amon-Ra St. Brown"},{"rank":12,"player":"Josh Jacobs"},{"rank":13,"player":"Tony Pollard"},{"rank":14,"player":"Chris Rodriguez Jr."},{"rank":15,"player":"George Kittle"},{"rank":16,"player":"Josh Allen"},{"rank":17,"player":"DeVonta Smith"},{"rank":18,"player":"Saquon Barkley"},{"rank":19,"player":"Justin Jefferson"},{"rank":20,"player":"Aaron Jones"},{"rank":21,"player":"Nico Collins"},{"rank":22,"player":"Jaylen Warren"},{"rank":23,"player":"DK Metcalf"},{"rank":24,"player":"David Montgomery"},{"rank":25,"player":"Pat Freiermuth"}]}
+{
+ "updated": "2026-12-07T20:35Z",
+ "rows": [
+  {
+   "rank": 1,
+   "player": "Jaxon Smith-Njigba"
+  },
+  {
+   "rank": 2,
+   "player": "CeeDee Lamb"
+  },
+  {
+   "rank": 3,
+   "player": "Javonte Williams"
+  },
+  {
+   "rank": 4,
+   "player": "George Pickens"
+  },
+  {
+   "rank": 5,
+   "player": "Zach Charbonnet"
+  },
+  {
+   "rank": 6,
+   "player": "Cooper Kupp"
+  }
+ ]
+}
