@@ -3995,7 +3995,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-154"
+   "id": "aic-w13-154",
+   "result": "loss",
+   "final": {
+    "SEA": 36.0,
+    "DAL": 10.0
+   }
   },
   {
    "sport": "nfl",
@@ -4012,7 +4017,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-155"
+   "id": "aic-w13-155",
+   "result": "loss",
+   "final": {
+    "SEA": 36.0,
+    "DAL": 10.0
+   }
   },
   {
    "sport": "nfl",
@@ -4031,7 +4041,12 @@
    "kind": "straight",
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-13-playoff-picture-and-slicing-it-thin/",
    "episode_date": "2026-12-02",
-   "id": "aic-w13-156"
+   "id": "aic-w13-156",
+   "result": "loss",
+   "final": {
+    "SEA": 36.0,
+    "DAL": 10.0
+   }
   },
   {
    "id": "aic-w13-parlay",
@@ -4118,17 +4133,17 @@
   "straight": {
    "overall": {
     "w": 74,
-    "l": 74,
+    "l": 77,
     "p": 5,
-    "units": -4.83,
-    "units_n": 153
+    "units": -7.83,
+    "units_n": 156
    },
    "nfl": {
     "w": 67,
-    "l": 68,
+    "l": 71,
     "p": 5,
-    "units": -4.99,
-    "units_n": 140
+    "units": -7.99,
+    "units_n": 143
    },
    "mlb": {
     "w": 2,
@@ -4191,17 +4206,17 @@
   },
   "overall": {
    "w": 74,
-   "l": 74,
+   "l": 77,
    "p": 5,
-   "units": -4.83,
-   "units_n": 153
+   "units": -7.83,
+   "units_n": 156
   },
   "nfl": {
    "w": 67,
-   "l": 68,
+   "l": 71,
    "p": 5,
-   "units": -4.99,
-   "units_n": 140
+   "units": -7.99,
+   "units_n": 143
   },
   "mlb": {
    "w": 2,
@@ -4231,7 +4246,7 @@
    "units": 4.74,
    "units_n": 27
   },
-  "pending": 3,
+  "pending": 0,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
