@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T23:11:08+00:00",
+"updated": "2026-12-08T23:24:05+00:00",
 "slate": "2026-12-08",
 "players": [
 {
@@ -8164,7 +8164,7 @@
 "team_stats": "2026-12-08T22:01:37+00:00"
 },
 "why": "Kyle Connor has two or more goals in 16% of 32 games this season and 10% of his last 10 (6% last season). He reached 1+ goal (one short of the line or better) in 50% of his last 40, on 22.2 minutes a night over the last 10 and 4.1 shots a game, with a spot on power-play unit 1. PHI allows 2.69 goals a game to forwards (#12 of 32, 1 = most). Projected goalie Joseph Woll is at a 0.883 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8484801-g2",
@@ -8312,7 +8312,7 @@
 "team_stats": "2026-12-08T22:01:37+00:00"
 },
 "why": "Macklin Celebrini has two or more goals in 3% of 31 games this season and 0% of his last 10 (10% last season). He reached 1+ goal (one short of the line or better) in 45% of his last 40, on 21.3 minutes a night over the last 10 and 3.7 shots a game, with a spot on power-play unit 1. SEA allows 3.18 goals a game to forwards (#2 of 32, 1 = most). Projected goalie Joey Daccord is at a 0.880 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8476887-g2",
@@ -8460,7 +8460,7 @@
 "team_stats": "2026-12-08T22:01:37+00:00"
 },
 "why": "Filip Forsberg has two or more goals in 7% of 30 games this season and 0% of his last 10 (6% last season). He reached 1+ goal (one short of the line or better) in 38% of his last 40, on 19.3 minutes a night over the last 10 and 2.7 shots a game, with a spot on power-play unit 1. CGY allows 2.9 goals a game to forwards (#10 of 32, 1 = most). Projected goalie Dustin Wolf is at a 0.885 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 }
 ],
 "record": {
