@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08T08:01:52-05:00",
- "asof": "2026-12-08",
+ "generated_at": "2026-12-09T08:01:43-05:00",
+ "asof": "2026-12-09",
  "window": {
-  "from": "2026-12-01",
-  "to": "2026-12-07",
+  "from": "2026-12-02",
+  "to": "2026-12-08",
   "tz": "America/New_York"
  },
  "min_wildness": 95.0,
@@ -13,11 +13,11 @@
  },
  "coverage": {
   "nba": {
-   "games_in_window": 37,
-   "games_with_box_or_events": 37,
-   "season_games_loaded": 340,
-   "cards": 4,
-   "candidates_over_threshold": 10
+   "games_in_window": 31,
+   "games_with_box_or_events": 31,
+   "season_games_loaded": 342,
+   "cards": 5,
+   "candidates_over_threshold": 11
   },
   "nfl": {
    "games_in_window": 14,
@@ -27,11 +27,11 @@
    "candidates_over_threshold": 15
   },
   "nhl": {
-   "games_in_window": 50,
-   "games_with_box_or_events": 50,
-   "season_games_loaded": 485,
-   "cards": 4,
-   "candidates_over_threshold": 16
+   "games_in_window": 51,
+   "games_with_box_or_events": 51,
+   "season_games_loaded": 495,
+   "cards": 5,
+   "candidates_over_threshold": 19
   },
   "cfb": {
    "games_in_window": 10,
@@ -41,21 +41,72 @@
    "candidates_over_threshold": 5
   },
   "cbb": {
-   "games_in_window": 368,
-   "games_with_box_or_events": 368,
-   "season_games_loaded": 2013,
+   "games_in_window": 359,
+   "games_with_box_or_events": 359,
+   "season_games_loaded": 2069,
    "cards": 2,
-   "candidates_over_threshold": 52
+   "candidates_over_threshold": 55
   },
   "soccer": {
-   "games_in_window": 211,
-   "games_with_box_or_events": 211,
-   "season_games_loaded": 218,
+   "games_in_window": 209,
+   "games_with_box_or_events": 209,
+   "season_games_loaded": 230,
    "cards": 0,
-   "candidates_over_threshold": 2
+   "candidates_over_threshold": 1
   }
  },
  "cards": [
+  {
+   "sport": "nba",
+   "type": "contrast",
+   "tag": "CONTRAST",
+   "hook": "Victor Wembanyama outscores MEM by himself in the 1st quarter: 20-19",
+   "lines": [
+    {
+     "k": "20",
+     "t": "points in the 1st quarter by Victor Wembanyama"
+    },
+    {
+     "k": "19",
+     "t": "points for MEM as a whole team in the 1st quarter"
+    },
+    {
+     "k": "35",
+     "t": "points in the game for him"
+    }
+   ],
+   "game": {
+    "eid": "401937080",
+    "sport": "nba",
+    "date_et": "2026-12-08",
+    "date_label": "Tue Dec 8, 2026",
+    "score": "SA 109, MEM 91",
+    "home": "MEM",
+    "away": "SA",
+    "home_score": 91,
+    "away_score": 109,
+    "ot": 0,
+    "so": false,
+    "home_lines": [
+     "19",
+     "30",
+     "21",
+     "21"
+    ],
+    "away_lines": [
+     "28",
+     "34",
+     "26",
+     "21"
+    ]
+   },
+   "rare": "Top 0.0% of 196,300 player-periods since Oct 2023 in our data (time a player outscored the other team in a quarter with 20+ points)",
+   "scope": "history",
+   "wildness": 99.99,
+   "k": 28,
+   "n": 196300,
+   "id": "ws-nba-contrast-401937080-1"
+  },
   {
    "sport": "cfb",
    "type": "rare_line",
@@ -105,7 +156,7 @@
    "wildness": 99.99,
    "k": 1,
    "n": 17099,
-   "id": "ws-cfb-rare_line-401869533-1"
+   "id": "ws-cfb-rare_line-401869533-2"
   },
   {
    "sport": "nhl",
@@ -149,12 +200,12 @@
      "2"
     ]
    },
-   "rare": "Top 0.00% of the 87,491 tracked player-games since Mar 2021 in our data (6-point game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.00% of the 88,108 tracked player-games since Mar 2021 in our data (6-point game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.99,
-   "k": 3,
-   "n": 87491,
-   "id": "ws-nhl-rare_line-401892879-2"
+   "k": 4,
+   "n": 88108,
+   "id": "ws-nhl-rare_line-401892879-3"
   },
   {
    "sport": "nba",
@@ -200,12 +251,12 @@
      "37"
     ]
    },
-   "rare": "Only 6 games with 45+ points and 10+ rebounds and 10+ assists in our data since Oct 2023; the one before was Thu Dec 25, 2025 (86,727 player-games)",
+   "rare": "Only 6 games with 45+ points and 10+ rebounds and 10+ assists in our data since Oct 2023; the one before was Thu Dec 25, 2025 (86,769 player-games)",
    "scope": "history",
    "wildness": 99.99,
    "k": 6,
-   "n": 86727,
-   "id": "ws-nba-rare_line-401910081-3"
+   "n": 86769,
+   "id": "ws-nba-rare_line-401910081-4"
   },
   {
    "sport": "nba",
@@ -251,12 +302,12 @@
      "16"
     ]
    },
-   "rare": "Top 0.0% of 196,206 player-periods since Oct 2023 in our data (time a player outscored the other team in a quarter with 18+ points)",
+   "rare": "Top 0.0% of 196,300 player-periods since Oct 2023 in our data (time a player outscored the other team in a quarter with 18+ points)",
    "scope": "history",
    "wildness": 99.98,
-   "k": 40,
-   "n": 196206,
-   "id": "ws-nba-contrast-401909450-4"
+   "k": 41,
+   "n": 196300,
+   "id": "ws-nba-contrast-401909450-5"
   },
   {
    "sport": "nba",
@@ -306,12 +357,12 @@
      "28"
     ]
    },
-   "rare": "Top 0.0% of 86,727 player-games since Oct 2023 in our data (54+ point game)",
+   "rare": "Top 0.0% of 86,769 player-games since Oct 2023 in our data (54+ point game)",
    "scope": "history",
    "wildness": 99.97,
    "k": 26,
-   "n": 86727,
-   "id": "ws-nba-rare_line-401937104-5"
+   "n": 86769,
+   "id": "ws-nba-rare_line-401937104-6"
   },
   {
    "sport": "nfl",
@@ -357,12 +408,12 @@
      "14"
     ]
    },
-   "rare": "Top 0.05% of the 9,893 tracked player-games since Dec 2016 in our data (219+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.05% of the 9,892 tracked player-games since Dec 2016 in our data (219+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.95,
    "k": 5,
-   "n": 9893,
-   "id": "ws-nfl-rare_line-401873106-6"
+   "n": 9892,
+   "id": "ws-nfl-rare_line-401873106-7"
   },
   {
    "sport": "nhl",
@@ -406,12 +457,12 @@
      "0"
     ]
    },
-   "rare": "Top 0.07% of the 87,491 tracked player-games since Mar 2021 in our data (5-point game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.07% of the 88,108 tracked player-games since Mar 2021 in our data (5-point game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
-   "wildness": 99.94,
-   "k": 57,
-   "n": 87491,
-   "id": "ws-nhl-rare_line-401892846-7"
+   "wildness": 99.93,
+   "k": 59,
+   "n": 88108,
+   "id": "ws-nhl-rare_line-401892846-8"
   },
   {
    "sport": "nfl",
@@ -457,12 +508,57 @@
      "10"
     ]
    },
-   "rare": "Top 0.16% of the 9,893 tracked player-games since Dec 2016 in our data (187+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.16% of the 9,892 tracked player-games since Dec 2016 in our data (187+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.84,
    "k": 16,
-   "n": 9893,
-   "id": "ws-nfl-rare_line-401873102-8"
+   "n": 9892,
+   "id": "ws-nfl-rare_line-401873102-9"
+  },
+  {
+   "sport": "nhl",
+   "type": "goalie",
+   "tag": "GOALIE",
+   "hook": "Joel Hofer stands on his head: 43 saves",
+   "lines": [
+    {
+     "k": "43",
+     "t": "saves on 45 shots"
+    },
+    {
+     "k": "2",
+     "t": "goals allowed"
+    }
+   ],
+   "game": {
+    "eid": "401892886",
+    "sport": "nhl",
+    "date_et": "2026-12-08",
+    "date_label": "Tue Dec 8, 2026",
+    "score": "STL 5, COL 2",
+    "home": "STL",
+    "away": "COL",
+    "home_score": 5,
+    "away_score": 2,
+    "ot": 0,
+    "so": false,
+    "home_lines": [
+     "2",
+     "2",
+     "1"
+    ],
+    "away_lines": [
+     "1",
+     "1",
+     "0"
+    ]
+   },
+   "rare": "Top 0.58% of the 5,990 tracked player-games since Oct 2023 in our data (43+ save game). Tracked players only, so this is a share, not a league-wide count.",
+   "scope": "history",
+   "wildness": 99.42,
+   "k": 35,
+   "n": 5990,
+   "id": "ws-nhl-goalie-401892886-10"
   },
   {
    "sport": "cfb",
@@ -515,7 +611,7 @@
    "wildness": 98.61,
    "k": 349,
    "n": 25001,
-   "id": "ws-cfb-rare_line-401869532-9"
+   "id": "ws-cfb-rare_line-401869532-11"
   },
   {
    "sport": "nhl",
@@ -555,59 +651,12 @@
      "2"
     ]
    },
-   "rare": "Top 1.45% of the 5,951 tracked player-games since Oct 2023 in our data (40+ save game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 1.45% of the 5,990 tracked player-games since Oct 2023 in our data (40+ save game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 98.56,
-   "k": 86,
-   "n": 5951,
-   "id": "ws-nhl-goalie-401892848-10"
-  },
-  {
-   "sport": "cbb",
-   "type": "rare_line",
-   "tag": "RARE LINE",
-   "hook": "Devin Williams fills the stat sheet: 9-9-0",
-   "lines": [
-    {
-     "k": "9-9-0",
-     "t": "points-rebounds-assists"
-    },
-    {
-     "k": "35",
-     "t": "minutes played"
-    },
-    {
-     "k": "3-of-6",
-     "t": "from the field, 3-of-4 at the line"
-    }
-   ],
-   "game": {
-    "eid": "401909801",
-    "sport": "cbb",
-    "date_et": "2026-12-04",
-    "date_label": "Fri Dec 4, 2026",
-    "score": "HALL 72, KSU 57",
-    "home": "HALL",
-    "away": "KSU",
-    "home_score": 72,
-    "away_score": 57,
-    "ot": 0,
-    "so": false,
-    "home_lines": [
-     "34",
-     "38"
-    ],
-    "away_lines": [
-     "35",
-     "22"
-    ]
-   },
-   "rare": "First 8+ block game of the 2026-27 season so far (7,915 player-games compared since Dec 1, 2026). Earlier seasons are not in this comparison, so this is not a record.",
-   "scope": "season",
-   "wildness": null,
-   "k": 1,
-   "n": 7915,
-   "id": "ws-cbb-rare_line-401909801-11"
+   "k": 87,
+   "n": 5990,
+   "id": "ws-nhl-goalie-401892848-12"
   },
   {
    "sport": "cbb",
@@ -649,12 +698,59 @@
      "26"
     ]
    },
-   "rare": "First time a player outscored the other team in a half with 28+ points of the 2026-27 season so far (10,002 player-periods compared since Dec 1, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First time a player outscored the other team in a half with 28+ points of the 2026-27 season so far (9,715 player-periods compared since Dec 2, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 10002,
-   "id": "ws-cbb-contrast-401925704-12"
+   "n": 9715,
+   "id": "ws-cbb-contrast-401925704-13"
+  },
+  {
+   "sport": "cbb",
+   "type": "rare_line",
+   "tag": "RARE LINE",
+   "hook": "Jeremy Fears Jr. fills the stat sheet: 19-10-12",
+   "lines": [
+    {
+     "k": "19-10-12",
+     "t": "points-rebounds-assists"
+    },
+    {
+     "k": "32",
+     "t": "minutes played"
+    },
+    {
+     "k": "5-of-10",
+     "t": "from the field, 8-of-10 at the line"
+    }
+   ],
+   "game": {
+    "eid": "401925758",
+    "sport": "cbb",
+    "date_et": "2026-12-05",
+    "date_label": "Sat Dec 5, 2026",
+    "score": "MSU 77, DRKE 67",
+    "home": "MSU",
+    "away": "DRKE",
+    "home_score": 77,
+    "away_score": 67,
+    "ot": 0,
+    "so": false,
+    "home_lines": [
+     "38",
+     "39"
+    ],
+    "away_lines": [
+     "34",
+     "33"
+    ]
+   },
+   "rare": "First game with 15+ points and 10+ rebounds and 10+ assists of the 2026-27 season so far (7,781 player-games compared since Dec 2, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "scope": "season",
+   "wildness": null,
+   "k": 1,
+   "n": 7781,
+   "id": "ws-cbb-rare_line-401925758-14"
   },
   {
    "sport": "nba",
@@ -709,7 +805,7 @@
    "wildness": null,
    "k": 1,
    "n": 361,
-   "id": "ws-nba-streak-401937101-13"
+   "id": "ws-nba-streak-401937101-15"
   },
   {
    "sport": "nfl",
@@ -760,17 +856,17 @@
    "wildness": null,
    "k": 2,
    "n": 565,
-   "id": "ws-nfl-streak-401873095-14"
+   "id": "ws-nfl-streak-401873095-16"
   },
   {
    "sport": "nhl",
    "type": "win_streak",
    "tag": "TEAM RUN",
-   "hook": "Colorado Avalanche have won 8 straight",
+   "hook": "Colorado Avalanche ran off 8 straight wins",
    "lines": [
     {
      "k": "8",
-     "t": "straight wins, still active"
+     "t": "straight wins"
     },
     {
      "k": "1-6",
@@ -808,12 +904,12 @@
      "1"
     ]
    },
-   "rare": "One of 2 win streaks of 8+ in the 2026-27 season so far (246 win streaks compared since Sep 29, 2026). Earlier seasons are not in this comparison.",
+   "rare": "One of 2 win streaks of 8+ in the 2026-27 season so far (250 win streaks compared since Sep 29, 2026). Earlier seasons are not in this comparison.",
    "scope": "season",
    "wildness": null,
    "k": 2,
-   "n": 246,
-   "id": "ws-nhl-win_streak-401892877-15"
+   "n": 250,
+   "id": "ws-nhl-win_streak-401892877-17"
   }
  ]
 }
