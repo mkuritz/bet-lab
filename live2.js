@@ -1,12 +1,12 @@
 // Bet Lab live tracker for College Football + Soccer (same UX as the NFL tracker).
 // Browser polls ESPN's free public scoreboard + match summaries (CORS open)., nothing server-side.
 (function(){
-const PATH={nfl:"football/nfl",nhl:"hockey/nhl",mlb:"baseball/mlb",nba:"basketball/nba"},GEN=sp=>!!PATH[sp];
+const PATH={nfl:"football/nfl",nhl:"hockey/nhl",mlb:"baseball/mlb",nba:"basketball/nba",ncaamb:"basketball/mens-college-basketball"},GEN=sp=>!!PATH[sp];
 const SB={cfb:"https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=300",soccer:lg=>`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/scoreboard`};
 const SUM={cfb:id=>"https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event="+id,soccer:(lg,id)=>`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/summary?event=${id}`};
 const SOC_KEY={goals:["totalGoals"],assists:["goalAssists"],shots:["totalShots"],sot:["shotsOnTarget"],fouls:["foulsCommitted"],saves:["saves"],cards:["yellowCards","redCards"]};
-const S={};["nfl","cfb","nhl","mlb","nba","soccer"].forEach(k=>S[k]={games:[],box:{},ev:{},at:null,err:null,timer:null,picks:null});
-const LAB={nfl:"NFL",cfb:"College football",nhl:"NHL",mlb:"MLB",nba:"NBA",soccer:"Soccer"};
+const S={};["nfl","cfb","nhl","mlb","nba","ncaamb","soccer"].forEach(k=>S[k]={games:[],box:{},ev:{},at:null,err:null,timer:null,picks:null});
+const LAB={nfl:"NFL",cfb:"College football",nhl:"NHL",mlb:"MLB",nba:"NBA",ncaamb:"College basketball",soccer:"Soccer"};
 const E=s=>String(s??"").replace(/[<>&"]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;"}[c]));
 const P=x=>x==null?"—":Math.round(x*100)+"%";
 const etT=d=>d.toLocaleTimeString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit",second:"2-digit"})+" ET";
@@ -32,11 +32,12 @@ const gameOf=e=>e.ref?.game||(e.legs&&e.legs[0]&&e.legs[0].game);
 function parseEv(e,sp){const c=e.competitions[0],st=c.status;return{id:e.id,name:e.shortName,state:st.type.state,detail:st.type.shortDetail,period:st.period,clock:st.displayClock,start:e.date,lg:e._lg,
  teams:c.competitors.map(t=>({ab:t.team.abbreviation,id:t.team.id,name:t.team.displayName,score:+t.score||0,ha:t.homeAway,rank:t.curatedRank&&t.curatedRank.current<26?t.curatedRank.current:null})),sit:window.LiveEv?LiveEv.sbSit(c):null}}
 function done(g,sp){if(g.state=="post")return 1;if(g.state!="in")return 0;
+ if(sp=="ncaamb"){const[m,s]=String(g.clock||"0:00").split(":").map(Number),p=g.period||1;return Math.min(1,p>2?1:((p-1)*1200+(1200-((m||0)*60+(s||0))))/2400)}
  if(sp=="nfl"||sp=="nhl"||sp=="nba"){const pl=sp=="nhl"?1200:sp=="nba"?720:900,np=sp=="nhl"?3:4,[m,s]=String(g.clock||"0:00").split(":").map(Number);return Math.min(1,((g.period-1)*pl+(pl-((m||0)*60+(s||0))))/(pl*np))}
  if(sp=="mlb")return Math.min(1,Math.max(0,((g.period||1)-1+(/Bot|Mid|End/.test(g.detail||"")?.5:0))/9));
  if(sp=="cfb"){const[m,s]=String(g.clock||"0:00").split(":").map(Number);return Math.min(1,((g.period-1)*900+(900-((m||0)*60+(s||0))))/3600)}
  const mm=String(g.clock||"").match(/(\d+)'(?:\+(\d+))?/);let m=mm?+mm[1]:0;if(/HT/.test(g.detail))m=45;return Math.min(1,m/90)}
-const clk=(g,sp)=>sp=="mlb"?(g.detail||""):sp=="nhl"?(g.period>3?"OT ":"P"+g.period+" ")+g.clock:(sp=="cfb"||sp=="nfl"||sp=="nba")?(g.period>4?"OT ":"Q"+g.period+" ")+g.clock:(/HT/.test(g.detail)?"HT":g.clock);
+const clk=(g,sp)=>sp=="mlb"?(g.detail||""):sp=="nhl"?(g.period>3?"OT ":"P"+g.period+" ")+g.clock:sp=="ncaamb"?(g.period>2?"OT ":"H"+g.period+" ")+g.clock:(sp=="cfb"||sp=="nfl"||sp=="nba")?(g.period>4?"OT ":"Q"+g.period+" ")+g.clock:(/HT/.test(g.detail)?"HT":g.clock);
 function boxCfb(d){const m={};for(const t of d.boxscore?.players||[])for(const c of t.statistics||[])for(const a of c.athletes||[]){const o=m[a.athlete.id]||(m[a.athlete.id]={_n:a.athlete.displayName,_t:t.team.abbreviation});
   c.keys.forEach((k,i)=>{const v=a.stats[i];if(k.includes("/")){const[x,y]=k.split("/"),[p,q]=String(v).split("/");o[x]=+p;o[y]=+q}else if(!(k=="interceptions"&&c.name!="passing"))o[k]=+v||0})}return m}
 function boxGen(d,sp){const m={};for(const t of d.boxscore?.players||[])for(const c of t.statistics||[])for(const a of c.athletes||[]){const o=m[a.athlete.id]||(m[a.athlete.id]={_n:a.athlete.displayName,_t:t.team.abbreviation});
@@ -50,7 +51,7 @@ function evCfb(d){return (d.scoringPlays||[]).map(p=>({t:(p.period?"Q"+p.period.
 async function poll(sp){const L=S[sp];clearTimeout(L.timer);
  try{const picks=await loadPicks(sp),slips=slipsFor(sp).filter(b=>b.legs.some(l=>l.sport==sp));let ev=[];
   if(sp=="cfb"){const d=await jx(SB.cfb);ev=(d.events||[]).map(e=>parseEv(e,sp))}
-  else if(GEN(sp)){const d=await jx(`https://site.api.espn.com/apis/site/v2/sports/${PATH[sp]}/scoreboard`);ev=(d.events||[]).map(e=>parseEv(e,sp))}
+  else if(GEN(sp)){const d=await jx(`https://site.api.espn.com/apis/site/v2/sports/${PATH[sp]}/scoreboard`+(sp=="ncaamb"?"?groups=50&limit=400":""));ev=(d.events||[]).map(e=>parseEv(e,sp))}
   else{await ensure("soccer");const lgs=new Set((DATA.soccer||[]).filter(r=>eday(r.time)==today()).map(r=>r.lg));picks.forEach(p=>p.legs.forEach(l=>lgs.add(l.lg)));
    slips.forEach(b=>b.legs.forEach(l=>{if(l.sport=="soccer"){const r=find("soccer",l.aid+"|"+l.market);if(r)lgs.add(r.lg)}}));
    const rs=await Promise.all([...lgs].map(lg=>jx(SB.soccer(lg)).then(d=>(d.events||[]).map(e=>(e._lg=lg,parseEv(e,sp)))).catch(()=>[])));ev=rs.flat()}
@@ -58,7 +59,10 @@ async function poll(sp){const L=S[sp];clearTimeout(L.timer);
   const want=new Set(picks.map(gameOf));slips.forEach(b=>b.legs.forEach(l=>{if(l.sport==sp)want.add(String(l.game))}));
   if(sp=="cfb"&&typeof CFBD!="undefined"&&CFBD&&CFBD.games)CFBD.games.forEach(g=>want.add(g.id));
   if(sp=="soccer"||GEN(sp)){if(GEN(sp))await ensure(sp);(DATA[sp]||[]).forEach(r=>want.add(String(r.game)))}
-  ev.forEach(g=>g.tracked=want.has(g.id));
+  if(sp=="ncaamb"){   // college hoops: no prop board yet, so track every game with a ranked or top-100 team (top 100 by rating from the CBB Hub feed); the rest show as a compact list
+   if(!L.top){try{const h=await (await fetch("data/cbb_hub.json?v="+Math.floor(Date.now()/18e4))).json();L.top=new Set((h.teams||[]).filter(t=>t.adjEM!=null).sort((a,b)=>b.adjEM-a.adjEM).slice(0,100).map(t=>(/ncaa\/500\/(\d+)\.png/.exec(t.logo||"")||[])[1]).filter(Boolean));(h.games||[]).forEach(g=>{L.feat=L.feat||new Set();L.feat.add(String(g.id))})}catch(e){L.top=new Set()}}
+   ev.forEach(g=>g.tracked=want.has(g.id)||!!(L.feat&&L.feat.has(g.id))||g.teams.some(t=>t.rank||L.top.has(String(t.id))))}
+  else ev.forEach(g=>g.tracked=want.has(g.id));
   L.games=ev;const live=ev.filter(g=>g.tracked&&(g.state=="in"||(g.state=="post"&&Date.now()-new Date(g.start)<4*36e5))).slice(0,16);
   await Promise.all(live.map(async g=>{if(g.state=="post"&&L.box[g.id]&&L.box[g.id]._final)return;try{const d=await jx(sp=="cfb"?SUM.cfb(g.id):GEN(sp)?`https://site.api.espn.com/apis/site/v2/sports/${PATH[sp]}/summary?event=${g.id}`:SUM.soccer(g.lg,g.id));
    L.box[g.id]=sp=="cfb"?boxCfb(d):GEN(sp)?boxGen(d,sp):boxSoc(d);L.ev[g.id]=sp=="cfb"?evCfb(d):GEN(sp)?evGen(d):evSoc(d);if(window.LiveEv)LiveEv.ingest(sp+"|"+g.id,sp,d);if(g.state=="post")L.box[g.id]._final=1}catch(e){}}));
@@ -125,6 +129,9 @@ function draw(sp){const el=$("live"),L=S[sp];if(!el)return;const lab=LAB[sp]||sp
  const up=nxt.filter(g=>(Date.parse(g.start)-Date.now())<36*36e5).map(preCard).filter(Boolean);
  if(up.length)h+=`<div class="kick" style="margin:10px 0 6px">Up next · highlights we're tracking</div>`+up.slice(0,12).join("");else if(!live.length&&nxt.length)h+=`<div class="mut" style="font-size:12px;margin:6px 0">Next: ${nxt.slice(0,5).map(g=>E(g.name+" · "+g.detail)).join(" · ")}</div>`;
  if(fin.length)h+=`<div class="kick" style="margin:10px 0 6px">Final today</div>`+fin.slice(0,12).map(card).join("");
+ if(sp=="ncaamb"){const oth=L.games.filter(g=>!g.tracked&&g.state!="pre").sort((a,b)=>(a.state=="in"?0:1)-(b.state=="in"?0:1)||new Date(b.start)-new Date(a.start)),pre=L.games.filter(g=>g.state=="pre").length;
+  if(oth.length)h+=`<details style="margin-top:12px"${oth.some(g=>g.state=="in")?" open":""}><summary class="kick" style="cursor:pointer">Other Division I games (${oth.length})</summary>${oth.map(g=>{const t=g.teams.slice().sort((a,b)=>a.ha=="away"?-1:1);return `<div class="lp" style="grid-template-columns:1fr auto"><div>${t.map(x=>E(x.ab)+" <b>"+x.score+"</b>").join(" – ")}</div><div class="mut">${g.state=="in"?'● '+E(clk(g,sp)):"Final"}</div></div>`}).join("")}</details>`;
+  if(pre)h+=`<div class="mut" style="font-size:12px;margin:8px 0">${pre} more game${pre>1?"s":""} not started yet today.</div>`}
  el.innerHTML=h+"</div>"}
-window.LiveX={view(sp){const L=S[sp];if(!L.at&&!L.err){$("live").innerHTML=`<div class="card empty">Loading live games…</div>`;poll(sp)}else draw(sp)},sports:["nfl","cfb","nhl","mlb","nba","soccer"],count(sp){const L=S[sp];return L&&L.at?L.games.filter(g=>g.tracked&&g.state=="in").length:null},S};
+window.LiveX={view(sp){const L=S[sp];if(!L.at&&!L.err){$("live").innerHTML=`<div class="card empty">Loading live games…</div>`;poll(sp)}else draw(sp)},sports:["nfl","cfb","nhl","mlb","nba","ncaamb","soccer"],count(sp){const L=S[sp];return L&&L.at?L.games.filter(g=>g.tracked&&g.state=="in").length:null},S};
 })();

@@ -10,7 +10,7 @@ function build(sp,d){const out=[],FB=sp=="nfl"||sp=="cfb";
  if(FB){const D=d.drives||{},all=[...(D.previous||[]),...(D.current?[D.current]:[])];
   all.forEach(dr=>(dr.plays||[]).forEach(p=>{const t=p.type?.text||"",tx=p.text||"";if(/Timeout|End Period|End of|Kickoff$/.test(t)&&!p.scoringPlay)return;
    out.push({k:p.id,t:(p.period?.number>4?"OT":"Q"+(p.period?.number||""))+" "+(p.clock?.displayValue||""),x:p.scoringPlay?(t||"Score"):t,txt:tx.replace(/^\(\d+:\d+\)\s*/,"").replace(/^(No Huddle-)?(Shotgun|No Huddle)\s*/,"").replace(/#\d+\s*/g,"").replace(/,? clock \d+:\d+/,""),ids:ids(p),nm:nms(p),always:!!p.scoringPlay||/injur/i.test(tx)&&false,sc:!!p.scoringPlay,inj:/injur/i.test(tx)})}));
-  if(!out.length)(d.scoringPlays||[]).forEach(p=>out.push({k:p.id,t:"Q"+(p.period?.number||"")+" "+(p.clock?.displayValue||""),x:p.type?.text||"Score",txt:p.text||"",ids:[],nm:[],always:true,sc:true}));
+  if(!out.length)(d.scoringPlays||[]).forEach(p=>out.push({k:p.id,t:(sp=="ncaamb"?(p.period?.number>2?"OT":"H"+(p.period?.number||"")):"Q"+(p.period?.number||""))+" "+(p.clock?.displayValue||""),x:p.type?.text||"Score",txt:p.text||"",ids:[],nm:[],always:true,sc:true}));
   const cur=D.current,lp=cur&&(cur.plays||[]).slice(-1)[0];C[sp+"sit"]=null;
   return{ev:out,sit:lp&&lp.end&&lp.end.shortDownDistanceText?{poss:cur.team?.abbreviation||"",dd:lp.end.shortDownDistanceText+(lp.end.possessionText?" at "+lp.end.possessionText:""),rz:(lp.end.yardsToEndzone??99)<=20}:null}}
  if(sp=="soccer"){const seen=new Set();
@@ -25,7 +25,7 @@ function build(sp,d){const out=[],FB=sp=="nfl"||sp=="cfb";
  if(sp=="mlb"){let last=null;P.forEach(p=>{if(p.type?.text!="Play Result")return;last=p;const alt=p.alternativeType?.text||"",pc=/relieved|Pitching Change/i.test(p.text||"")||/Lineup Change/.test(alt)&&/relieved/.test(p.text||"");
    const sub=/Lineup Change|Defensive/.test(alt)&&!pc;out.push({k:p.id,t:(p.period?.type=="Top"?"▲":"▼")+(p.period?.number||""),x:pc?"Pitching change":p.scoringPlay?"Run scores":alt||"Play",txt:p.text||"",ids:ids(p),nm:[],always:!!p.scoringPlay||pc,sc:!!p.scoringPlay,sub})});
   return{ev:out.filter(e=>!e.sub||e.ids.length),sit:last&&last.outs!=null?{dd:last.outs+" out"}:null}}
- P.forEach(p=>{const t=p.type?.text||"";if(/Timeout|End|Jumpball|Period/.test(t))return;out.push({k:p.id,t:"Q"+(p.period?.number||"")+" "+(p.clock?.displayValue||""),x:t,txt:p.text||"",ids:ids(p),nm:[],always:false,sc:!!p.scoringPlay})});
+ P.forEach(p=>{const t=p.type?.text||"";if(/Timeout|End|Jumpball|Period/.test(t))return;out.push({k:p.id,t:(sp=="ncaamb"?(p.period?.number>2?"OT":"H"+(p.period?.number||"")):"Q"+(p.period?.number||""))+" "+(p.clock?.displayValue||""),x:t,txt:p.text||"",ids:ids(p),nm:[],always:false,sc:!!p.scoringPlay})});
  return{ev:out,sit:null}}
 function ingest(key,sp,d){try{C[key]=Object.assign({sp},build(sp,d))}catch(e){console.warn("LiveEv",e)}}
 function mt(e,ids,names){if(e.ids.some(i=>ids.has(i)))return true;const blob=norm(e.nm.join(" ")+" "+e.txt);

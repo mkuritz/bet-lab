@@ -120,12 +120,33 @@ fetch("data/cbb_hub.json?v="+Math.floor(Date.now()/18e4)).then(r=>r.json()).then
   else if(location.hash==="#teams")TAB="teams";
   else if(location.hash==="#live")TAB="live";
   renderKPIs();
-  loadLive();
+  loadLive();loadScores();
   render();
 });
 
 // ---- 🔴 Live tab: Cold-Shooting Home Favorite Trailing (PREVIEW). Data: data/cbb_live_alerts.json (box-side runner, every ~3 min).
-let LV=null,LR=null,LVt=null;
+let LV=null,LR=null,LVt=null,SC=null,SCt=null;
+// Scoreboard for every Division I game today (ET): scores, clocks, tip times, with a link to each game's matchup page. Public scoreboard feed read in the browser, refreshed every minute while this tab is open.
+function loadScores(){
+  const d=new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"}).replace(/-/g,"");
+  fetch("https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=400&dates="+d).then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{
+    SC=j?(j.events||[]).map(e=>{const c=e.competitions[0],st=c.status.type,t=c.competitors.slice().sort((a,b)=>a.homeAway==="away"?-1:1);
+      return{id:e.id,state:st.state,detail:st.shortDetail,start:e.date,t:t.map(x=>({ab:x.team.abbreviation,score:+x.score||0,rank:x.curatedRank&&x.curatedRank.current<26?x.curatedRank.current:null,win:!!x.winner}))}}):null;
+    if(TAB==="live")render();
+  });
+  clearTimeout(SCt);SCt=setTimeout(loadScores,TAB==="live"?6e4:3e5);
+}
+function scoreRow(g){const t=g.t,tip=new Date(g.start).toLocaleTimeString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit"});
+  const st=g.state==="in"?`<span class="badge bad" style="gap:5px"><span class="live-dot"></span>${E(g.detail)}</span>`:g.state==="post"?`<span class="badge">Final</span>`:`<span class="mut" style="font-size:12px">${E(tip)} ET</span>`;
+  return `<a class="sc-row" href="https://cbblab.sportslabshq.com/game.html?id=${E(g.id)}" style="display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 12px">
+    <span style="font-size:13.5px;font-weight:700">${t.map(x=>(x.rank?`<span class="mut" style="font-weight:600">#${x.rank}</span> `:"")+E(x.ab)+(g.state==="pre"?"":` <b>${x.score}</b>`)).join(g.state==="pre"?" at ":" &ndash; ")}</span>${st}</a>`}
+function renderScores(){
+  if(SC==null)return `<div class="card mut" style="font-size:12.5px;padding:10px 12px">Today's scoreboard is not loading right now. It retries every minute.</div>`;
+  if(!SC.length)return `<div class="card mut" style="font-size:12.5px;padding:10px 12px">No Division I games today.</div>`;
+  const live=SC.filter(g=>g.state==="in"),pre=SC.filter(g=>g.state==="pre").sort((a,b)=>new Date(a.start)-new Date(b.start)),fin=SC.filter(g=>g.state==="post");
+  const blk=(h,a,open)=>a.length?`<details${open?" open":""} style="margin:8px 0"><summary style="cursor:pointer;font-weight:800;font-size:13px">${h} (${a.length})</summary><div style="display:grid;gap:6px;margin-top:8px">${a.map(scoreRow).join("")}</div></details>`:"";
+  return `<h3 style="margin:6px 0 4px;font-size:14px">Today's Division I scoreboard</h3><div class="mut" style="font-size:12px;margin-bottom:6px">${SC.length} games today. Tap a game for projected lineups, matchups and the simulation.</div>`
+    +(live.length?blk("Live now",live,true):`<div class="card mut" style="font-size:12.5px;padding:10px 12px">No games in progress right now.</div>`)+blk("Up next",pre,!live.length)+blk("Final",fin,false)}
 function loadLive(){
   const v=Math.floor(Date.now()/6e4);
   Promise.all([fetch("data/cbb_live_alerts.json?v="+v).then(r=>r.ok?r.json():null).catch(()=>null),
@@ -169,7 +190,7 @@ function liveCard(a){
 function renderLive(out){
   const A=(LV&&LV.alerts)||[],act=A.filter(a=>!a.result),done=A.filter(a=>a.result);
   const rec=LR&&LR.n?`${LR.home_win}-${LR.n-LR.home_win} home wins · ${LR.ats_w}-${LR.ats_l}${LR.ats_p?"-"+LR.ats_p:""} vs pregame spread · ${LR.won_rest}/${LR.n} won the rest of the game`:"No graded alerts yet";
-  out.innerHTML=`<div class="ctl-bar" style="justify-content:space-between">
+  out.innerHTML=renderScores()+`<h3 style="margin:18px 0 8px;font-size:14px">Live alerts</h3><div class="ctl-bar" style="justify-content:space-between">
       <span style="font-weight:800"><span class="live-dot"></span>&nbsp; Cold-Shooting Home Favorite Trailing <span class="badge warn">Preview</span></span>
       <span class="mut" style="font-size:12px">${LV&&LV.updated_et?"Updated "+E(LV.updated_et):"Waiting for the first poll"}${LV&&LV.live_games!=null?" · "+LV.live_games+" games live":""} · refreshes every minute</span>
     </div>
@@ -355,7 +376,7 @@ function render(){
 
 document.addEventListener("click",e=>{
   const tb=e.target.closest("#cbb-tabs button[data-tab]");
-  if(tb){TAB=tb.dataset.tab;if(TAB==="live")loadLive();render();return}
+  if(tb){TAB=tb.dataset.tab;if(TAB==="live"){loadLive();loadScores()}render();return}
   const sb=e.target.closest("[data-seg]");
   if(sb){F.seg=sb.dataset.seg;render();return}
   const hb=e.target.closest("[data-hcat]");
