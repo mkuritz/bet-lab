@@ -845,7 +845,7 @@ function initQuickSearch(){
     </div>
    </div>`;
   }
-  html+=`<div style="font:800 10.5px/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#53e3a6;margin-bottom:6px">🎯 5-Pillar Golden-Source Execution Spots (${topHits.length})</div>`;
+  html+=`<div style="font:800 10.5px/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em;color:#53e3a6;margin-bottom:6px">🎯 5-Pillar Verified Execution Spots (${topHits.length})</div>`;
   html+=topHits.map((h,i)=>{
    const sr=h.r.spot||{};
    const th=h.r.execution_thesis||{};

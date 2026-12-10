@@ -134,7 +134,7 @@
 
   function gemmaSection(play) {
     const r = structuredReview(play);
-    if (!r) return `<div class="he-sec"><h4>Gemma review</h4>${miss('structured review')}</div>`;
+    if (!r) return `<div class="he-sec"><h4>Second check</h4>${miss('structured review')}</div>`;
     const pill = r.verdict === 'pass' ? 'pass' : r.verdict === 'caution' ? 'caution' : r.verdict === 'fail' ? 'fail' : 'na';
     const label = r.verdict === 'pass' ? 'Pass' : r.verdict === 'caution' ? 'Caution' : r.verdict === 'fail' ? 'Fail' : 'Unavailable';
     const conf = r.confidence != null ? Math.round(r.confidence * 100) + '%' : null;
@@ -145,7 +145,7 @@
     if (r.entry_timing) body += `<p class="he-meta">${esc(r.entry_timing)}</p>`;
     if (r.risk_payoff_grade) body += `<p class="he-meta">${esc(r.risk_payoff_grade)}</p>`;
     if (r.reviewed_at && et(r.reviewed_at)) body += `<p class="he-meta">Reviewed ${esc(et(r.reviewed_at))}</p>`;
-    return `<div class="he-sec"><h4>Gemma's verdict</h4>${body}</div>`;
+    return `<div class="he-sec"><h4>Second check verdict</h4>${body}</div>`;
   }
 
   function drawerHtml(play, injuryIndex) {

@@ -347,7 +347,7 @@ function buildSpotExecutionCard(r,sp){
    ${th.target_execution?`<div style="padding-top:3px;border-top:1px dashed rgba(255,255,255,.08)"><b style="color:#53e3a6">Target Execution:</b> ${H(th.target_execution)}</div>`:""}
   </div>`:((s.reasons&&s.reasons.length)?`<ul style="margin:6px 0 8px 16px;padding:0;font-size:11.5px;line-height:1.45;color:var(--txt,#e6ebf5)">${s.reasons.map(x=>`<li>${H(x)}</li>`).join("")}</ul>`:"")}
   <div style="margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,255,255,.07)">
-   <div class="mut" style="font:800 10px/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px">5-Pillar Golden-Source Execution Checklist</div>
+   <div class="mut" style="font:800 10px/1 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px">5-Pillar Verified Execution Checklist</div>
    ${(s.checks||[]).map(c=>`<div class="bld-chk-row">
     <span class="mut">${icon(c.st)} ${H(c.k)}</span>
     <b style="color:${stCol(c.st)};text-align:right;font-size:11px">${H(c.v)}</b>
