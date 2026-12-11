@@ -1,1 +1,1975 @@
-{"updated":"2026-12-11T15:16:31+00:00","slate":"2026-12-11","players":[{"id":"8484801-p2","aid":"8484801","player":"Macklin Celebrini","pos":"C","team":"SJ","opp":"LA","home":true,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.3693,"fair":171,"book":130,"book_letter":"Book A","edge":-0.151,"grade":"A","start":"2026-12-12T03:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-23","o":"MIN","at":"vs","v":2},{"d":"2026-11-25","o":"ANA","at":"@","v":0},{"d":"2026-11-27","o":"VGK","at":"vs","v":2},{"d":"2026-11-28","o":"COL","at":"@","v":2},{"d":"2026-12-01","o":"NJ","at":"@","v":1},{"d":"2026-12-03","o":"NYR","at":"@","v":2},{"d":"2026-12-04","o":"NYI","at":"@","v":1},{"d":"2026-12-06","o":"PIT","at":"@","v":2},{"d":"2026-12-08","o":"SEA","at":"vs","v":3},{"d":"2026-12-09","o":"LA","at":"@","v":1}],"rates":{"season":0.455,"season_n":33,"l10":0.6,"l40":0.45,"last_season":0.378,"last_season_n":82,"near":0.275,"ceiling_pct":0.725},"trend":"up","vs_opp":{"games":6,"hits":2,"avg":1.5},"usage":{"toi_l10":20.95,"pp_pts_pg":0.5,"shots_pg":3.7,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-09"}},"matchup":{"allowed":{"goals_pg":2.64,"goals_rank":14,"shots_pg":19.8,"shots_rank":13,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":3.25,"opp_sh_rank":8,"pace_5v5_attempts":89.8,"goalie":{"name":"Darcy Kuemper","sv":0.8939,"l10_sv":0.897,"l10_gsax":1.0,"last_start":"2026-12-09","status":"projected starter"},"opp_form":{"games":5,"gf":21,"ga":15}},"parts":{"opp_factor":1.017,"goalie_factor":1.006},"asof":{"game_log":"2026-12-11T15:01:56+00:00","goalie":"2026-12-11T14:03:54+00:00","lines":"2026-12-11T12:50:00+00:00","injuries":"2026-12-11T14:03:54+00:00","book":"2026-12-11T14:32:00+00:00","team_stats":"2026-12-11T15:01:38+00:00"},"why":"Macklin Celebrini has two or more points in 46% of 33 games this season and 60% of his last 10 (38% last season). He reached 1+ point (one short of the line or better) in 73% of his last 40, on 21.0 minutes a night over the last 10 and 3.7 shots a game, with a spot on power-play unit 1. LA allows 2.64 goals a game to forwards (#14 of 32, 1 = most). Projected goalie Darcy Kuemper is at a 0.897 save rate over his last 10.","check":"ok"},{"id":"8478550-p2","aid":"8478550","player":"Artemi Panarin","pos":"L","team":"LA","opp":"SJ","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.3127,"fair":220,"book":165,"book_letter":"Book A","edge":-0.171,"grade":"A","start":"2026-12-12T03:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-07","o":"PIT","at":"vs","v":1},{"d":"2026-11-10","o":"NSH","at":"vs","v":0},{"d":"2026-11-12","o":"NYI","at":"vs","v":1},{"d":"2026-11-23","o":"MTL","at":"@","v":1},{"d":"2026-11-27","o":"ANA","at":"@","v":1},{"d":"2026-11-28","o":"ANA","at":"vs","v":4},{"d":"2026-12-01","o":"VGK","at":"vs","v":1},{"d":"2026-12-03","o":"MIN","at":"vs","v":1},{"d":"2026-12-05","o":"UTA","at":"vs","v":1},{"d":"2026-12-09","o":"SJ","at":"vs","v":2}],"rates":{"season":0.333,"season_n":24,"l10":0.2,"l40":0.275,"last_season":0.295,"last_season_n":78,"near":0.425,"ceiling_pct":0.7},"trend":"down","vs_opp":{"games":5,"hits":3,"avg":1.6},"usage":{"toi_l10":19.34,"pp_pts_pg":0.4,"shots_pg":2.77,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-09"}},"matchup":{"allowed":{"goals_pg":3.17,"goals_rank":3,"shots_pg":21.5,"shots_rank":3,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":3.49,"opp_sh_rank":3,"pace_5v5_attempts":89.8,"goalie":{"name":"Yaroslav Askarov","sv":0.8855,"l10_sv":0.874,"l10_gsax":-3.7,"last_start":"2026-12-09","status":"projected starter"},"opp_form":{"games":5,"gf":16,"ga":25}},"parts":{"opp_factor":1.196,"goalie_factor":1.064},"asof":{"game_log":"2026-12-11T15:01:56+00:00","goalie":"2026-12-11T14:03:54+00:00","lines":"2026-12-11T12:50:00+00:00","injuries":"2026-12-11T14:03:54+00:00","book":"2026-12-11T14:32:00+00:00","team_stats":"2026-12-11T15:01:38+00:00"},"why":"Artemi Panarin has two or more points in 33% of 24 games this season and 20% of his last 10 (30% last season). He reached 1+ point (one short of the line or better) in 70% of his last 40, on 19.3 minutes a night over the last 10 and 2.8 shots a game, with a spot on power-play unit 1. SJ allows 3.17 goals a game to forwards (#3 of 32, 1 = most). Projected goalie Yaroslav Askarov is at a 0.874 save rate over his last 10.","check":"ok"},{"id":"8479323-p2","aid":"8479323","player":"Adam Fox","pos":"D","team":"NYR","opp":"DET","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2973,"fair":236,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-12T00:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-13","o":"VAN","at":"@","v":1},{"d":"2026-11-16","o":"MTL","at":"vs","v":1},{"d":"2026-11-22","o":"CAR","at":"vs","v":2},{"d":"2026-11-25","o":"BUF","at":"@","v":1},{"d":"2026-11-27","o":"CHI","at":"@","v":1},{"d":"2026-11-28","o":"CGY","at":"vs","v":0},{"d":"2026-11-30","o":"CAR","at":"vs","v":0},{"d":"2026-12-03","o":"SJ","at":"vs","v":2},{"d":"2026-12-07","o":"NJ","at":"vs","v":1},{"d":"2026-12-08","o":"CAR","at":"@","v":0}],"rates":{"season":0.267,"season_n":30,"l10":0.2,"l40":0.325,"last_season":0.309,"last_season_n":55,"near":0.4,"ceiling_pct":0.725},"trend":"flat","vs_opp":{"games":4,"hits":1,"avg":0.75},"usage":{"toi_l10":22.29,"pp_pts_pg":0.5,"shots_pg":1.57,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-08"}},"matchup":{"allowed":{"goals_pg":0.53,"goals_rank":13,"shots_pg":7.0,"shots_rank":22,"of":32,"group":"defensemen"},"opp_times_shorthanded_pg":2.57,"opp_sh_rank":27,"pace_5v5_attempts":89.5,"goalie":{"name":"John Gibson","sv":0.8931,"l10_sv":0.871,"l10_gsax":-4.0,"last_start":"2026-12-05","status":"projected starter"},"opp_form":{"games":5,"gf":7,"ga":22}},"parts":{"opp_factor":0.969,"goalie_factor":1.011},"asof":{"game_log":"2026-12-11T15:01:56+00:00","goalie":"2026-12-11T14:03:54+00:00","lines":"2026-12-11T12:50:00+00:00","injuries":"2026-12-11T14:03:54+00:00","book":"2026-12-11T14:32:00+00:00","team_stats":"2026-12-11T15:01:38+00:00"},"why":"Adam Fox has two or more points in 27% of 30 games this season and 20% of his last 10 (31% last season). He reached 1+ point (one short of the line or better) in 73% of his last 40, on 22.3 minutes a night over the last 10 and 1.6 shots a game, with a spot on power-play unit 1. DET allows 0.53 goals a game to defensemen (#13 of 32, 1 = most). Projected goalie John Gibson is at a 0.871 save rate over his last 10.","check":"ok"},{"id":"8484801-s5","aid":"8484801","player":"Macklin Celebrini","pos":"C","team":"SJ","opp":"LA","home":true,"market":"5+ Shots on Goal","mk":"s5","hurdle":5,"p":0.2789,"fair":259,"book":null,"book_letter":null,"edge":null,"grade":"A","start":"2026-12-12T03:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-23","o":"MIN","at":"vs","v":1},{"d":"2026-11-25","o":"ANA","at":"@","v":2},{"d":"2026-11-27","o":"VGK","at":"vs","v":4},{"d":"2026-11-28","o":"COL","at":"@","v":6},{"d":"2026-12-01","o":"NJ","at":"@","v":5},{"d":"2026-12-03","o":"NYR","at":"@","v":2},{"d":"2026-12-04","o":"NYI","at":"@","v":3},{"d":"2026-12-06","o":"PIT","at":"@","v":0},{"d":"2026-12-08","o":"SEA","at":"vs","v":5},{"d":"2026-12-09","o":"LA","at":"@","v":2}],"rates":{"season":0.455,"season_n":33,"l10":0.3,"l40":0.4,"last_season":0.329,"last_season_n":82,"near":0.1,"ceiling_pct":0.5},"trend":"down","vs_opp":{"games":6,"hits":2,"avg":3.83},"usage":{"toi_l10":20.95,"pp_pts_pg":0.5,"shots_pg":3.7,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-09"}},"matchup":{"allowed":{"goals_pg":2.64,"goals_rank":14,"shots_pg":19.8,"shots_rank":13,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":3.25,"opp_sh_rank":8,"pace_5v5_attempts":89.8,"goalie":{"name":"Darcy Kuemper","sv":0.8939,"l10_sv":0.897,"l10_gsax":1.0,"last_start":"2026-12-09","status":"projected starter"},"opp_form":{"games":5,"gf":21,"ga":15}},"parts":{"opp_factor":1.016,"goalie_factor":1.006},"asof":{"game_log":"2026-12-11T15:01:56+00:00","goalie":"2026-12-11T14:03:54+00:00","lines":"2026-12-11T12:50:00+00:00","injuries":"2026-12-11T14:03:54+00:00","book":"2026-12-11T14:32:00+00:00","team_stats":"2026-12-11T15:01:38+00:00"},"why":"Macklin Celebrini has five or more shots on goal in 46% of 33 games this season and 30% of his last 10 (33% last season). He reached 4+ shots on goal (one short of the line or better) in 50% of his last 40, on 21.0 minutes a night over the last 10 and 3.7 shots a game, with a spot on power-play unit 1. LA allows 19.8 shots a game to forwards (#13 of 32, 1 = most).","check":"ok"},{"id":"8478427-p2","aid":"8478427","player":"Sebastian Aho","pos":"C","team":"CAR","opp":"NYI","home":true,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2786,"fair":259,"book":130,"book_letter":"Book A","edge":-0.359,"grade":"B","start":"2026-12-12T00:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-14","o":"SEA","at":"vs","v":1},{"d":"2026-11-19","o":"MTL","at":"vs","v":0},{"d":"2026-11-21","o":"EDM","at":"vs","v":3},{"d":"2026-11-22","o":"NYR","at":"@","v":1},{"d":"2026-11-25","o":"TB","at":"@","v":1},{"d":"2026-11-28","o":"OTT","at":"vs","v":1},{"d":"2026-11-30","o":"NYR","at":"@","v":1},{"d":"2026-12-03","o":"CBJ","at":"vs","v":0},{"d":"2026-12-05","o":"TOR","at":"vs","v":2},{"d":"2026-12-08","o":"NYR","at":"vs","v":3}],"rates":{"season":0.433,"season_n":30,"l10":0.3,"l40":0.35,"last_season":0.266,"last_season_n":79,"near":0.425,"ceiling_pct":0.775},"trend":"down","vs_opp":{"games":3,"hits":1,"avg":1.0},"usage":{"toi_l10":19.84,"pp_pts_pg":0.47,"shots_pg":2.77,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-08"}},"matchup":{"allowed":{"goals_pg":2.45,"goals_rank":21,"shots_pg":20.4,"shots_rank":7,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":2.84,"opp_sh_rank":22,"pace_5v5_attempts":91.9,"goalie":{"name":"Ilya Sorokin","sv":0.9049,"l10_sv":0.914,"l10_gsax":4.1,"last_start":"2026-12-10","status":"projected starter"},"opp_form":{"games":5,"gf":10,"ga":15}},"parts":{"opp_factor":0.908,"goalie_factor":0.929},"asof":{"game_log":"2026-12-11T15:01:56+00:00","goalie":"2026-12-11T14:03:54+00:00","lines":"2026-12-11T12:50:00+00:00","injuries":"2026-12-11T14:03:54+00:00","book":"2026-12-11T14:32:00+00:00","team_stats":"2026-12-11T15:01:38+00:00"},"why":"Sebastian Aho has two or more points in 43% of 30 games this season and 30% of his last 10 (27% last season). He reached 1+ point (one short of the line or better) in 78% of his last 40, on 19.8 minutes a night over the last 10 and 2.8 shots a game, with a spot on power-play unit 1. NYI allows 2.45 goals a game to forwards (#21 of 32, 1 = most). Projected goalie Ilya Sorokin is at a 0.914 save rate over his last 10.","check":"ok"},{"id":"8482155-p2","aid":"8482155","player":"Alex Laferriere","pos":"R","team":"LA","opp":"SJ","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2392,"fair":318,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-12T03:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-17","o":"BOS","at":"@","v":0},{"d":"2026-11-19","o":"TOR","at":"@","v":1},{"d":"2026-11-21","o":"OTT","at":"@","v":0},{"d":"2026-11-23","o":"MTL","at":"@","v":1},{"d":"2026-11-27","o":"ANA","at":"@","v":0},{"d":"2026-11-28","o":"ANA","at":"vs","v":4},{"d":"2026-12-01","o":"VGK","at":"vs","v":2},{"d":"2026-12-03","o":"MIN","at":"vs","v":0},{"d":"2026-12-05","o":"UTA","at":"vs","v":0},{"d":"2026-12-09","o":"SJ","at":"vs","v":3}],"rates":{"season":0.25,"season_n":28,"l10":0.3,"l40":0.225,"last_season":0.061,"last_season_n":82,"near":0.325,"ceiling_pct":0.55},"trend":"flat","vs_opp":{"games":6,"hits":1,"avg":1.0},"usage":{"toi_l10":20.35,"pp_pts_pg":0.28,"shots_pg":3.2,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-09"}},"matchup":{"allowed":{"goals_pg":3.17,"goals_rank":3,"shots_pg":21.5,"shots_rank":3,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":3.49,"opp_sh_rank":3,"pace_5v5_attempts":89.8,"goalie":{"name":"Yaroslav Askarov","sv":0.8855,"l10_sv":0.874,"l10_gsax":-3.7,"last_start":"2026-12-09","status":"projected starter"},"opp_form":{"games":5,"gf":16,"ga":25}},"parts":{"opp_factor":1.196,"goalie_factor":1.064},"asof":{"game_log":"2026-12-11T15:01:56+00:00","goalie":"2026-12-11T14:03:54+00:00","lines":"2026-12-11T12:50:00+00:00","injuries":"2026-12-11T14:03:54+00:00","book":"2026-12-11T14:32:00+00:00","team_stats":"2026-12-11T15:01:38+00:00"},"why":"Alex Laferriere has two or more points in 25% of 28 games this season and 30% of his last 10 (6% last season). He reached 1+ point (one short of the line or better) in 55% of his last 40, on 20.4 minutes a night over the last 10 and 3.2 shots a game, with a spot on power-play unit 1. SJ allows 3.17 goals a game to forwards (#3 of 32, 1 = most). Projected goalie Yaroslav Askarov is at a 0.874 save rate over his last 10.","check":"ok"},{"id":"8482155-s5","aid":"8482155","player":"Alex Laferriere","pos":"R","team":"LA","opp":"SJ","home":false,"market":"5+ Shots on Goal","mk":"s5","hurdle":5,"p":0.2129,"fair":370,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-12T03:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-17","o":"BOS","at":"@","v":2},{"d":"2026-11-19","o":"TOR","at":"@","v":6},{"d":"2026-11-21","o":"OTT","at":"@","v":2},{"d":"2026-11-23","o":"MTL","at":"@","v":4},{"d":"2026-11-27","o":"ANA","at":"@","v":3},{"d":"2026-11-28","o":"ANA","at":"vs","v":4},{"d":"2026-12-01","o":"VGK","at":"vs","v":7},{"d":"2026-12-03","o":"MIN","at":"vs","v":2},{"d":"2026-12-05","o":"UTA","at":"vs","v":3},{"d":"2026-12-09","o":"SJ","at":"vs","v":2}],"rates":{"season":0.25,"season_n":28,"l10":0.2,"l40":0.25,"last_season":0.146,"last_season_n":82,"near":0.1,"ceiling_pct":0.35},"trend":"flat","vs_opp":{"games":6,"hits":0,"avg":1.67},"usage":{"toi_l10":20.35,"pp_pts_pg":0.28,"shots_pg":3.2,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-09"}},"matchup":{"allowed":{"goals_pg":3.17,"goals_rank":3,"shots_pg":21.5,"shots_rank":3,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":3.49,"opp_sh_rank":3,"pace_5v5_attempts":89.8,"goalie":{"name":"Yaroslav Askarov","sv":0.8855,"l10_sv":0.874,"l10_gsax":-3.7,"last_start":"2026-12-09","status":"projected starter"},"opp_form":{"games":5,"gf":16,"ga":25}},"parts":{"opp_factor":1.089,"goalie_factor":1.064},"asof":{"game_log":"2026-12-11T15:01:56+00:00","goalie":"2026-12-11T14:03:54+00:00","lines":"2026-12-11T12:50:00+00:00","injuries":"2026-12-11T14:03:54+00:00","book":"2026-12-11T14:32:00+00:00","team_stats":"2026-12-11T15:01:38+00:00"},"why":"Alex Laferriere has five or more shots on goal in 25% of 28 games this season and 20% of his last 10 (15% last season). He reached 4+ shots on goal (one short of the line or better) in 35% of his last 40, on 20.4 minutes a night over the last 10 and 3.2 shots a game, with a spot on power-play unit 1. SJ allows 21.5 shots a game to forwards (#3 of 32, 1 = most).","check":"ok"},{"id":"8479337-s5","aid":"8479337","player":"Alex DeBrincat","pos":"R","team":"DET","opp":"NYR","home":true,"market":"5+ Shots on Goal","mk":"s5","hurdle":5,"p":0.209,"fair":379,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-12T00:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-14","o":"TB","at":"@","v":3},{"d":"2026-11-18","o":"BOS","at":"vs","v":5},{"d":"2026-11-21","o":"NYI","at":"vs","v":6},{"d":"2026-11-25","o":"VAN","at":"vs","v":2},{"d":"2026-11-27","o":"CBJ","at":"@","v":2},{"d":"2026-11-28","o":"NSH","at":"vs","v":2},{"d":"2026-12-01","o":"CGY","at":"vs","v":5},{"d":"2026-12-03","o":"COL","at":"vs","v":3},{"d":"2026-12-05","o":"BOS","at":"@","v":1},{"d":"2026-12-09","o":"NJ","at":"@","v":3}],"rates":{"season":0.233,"season_n":30,"l10":0.3,"l40":0.25,"last_season":0.232,"last_season_n":82,"near":0.2,"ceiling_pct":0.45},"trend":"flat","vs_opp":{"games":4,"hits":0,"avg":2.25},"usage":{"toi_l10":19.11,"pp_pts_pg":0.2,"shots_pg":3.38,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-09"}},"matchup":{"allowed":{"goals_pg":2.32,"goals_rank":24,"shots_pg":19.0,"shots_rank":17,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":3.19,"opp_sh_rank":10,"pace_5v5_attempts":89.5,"goalie":{"name":"Dylan Garand","sv":0.8982,"l10_sv":0.898,"l10_gsax":0.8,"last_start":"2026-12-08","status":"projected starter"},"opp_form":{"games":5,"gf":15,"ga":27}},"parts":{"opp_factor":1.021,"goalie_factor":0.984},"asof":{"game_log":"2026-12-11T15:01:56+00:00","goalie":"2026-12-11T14:03:54+00:00","lines":"2026-12-11T12:50:00+00:00","injuries":"2026-12-11T14:03:54+00:00","book":"2026-12-11T14:32:00+00:00","team_stats":"2026-12-11T15:01:38+00:00"},"why":"Alex DeBrincat has five or more shots on goal in 23% of 30 games this season and 30% of his last 10 (23% last season). He reached 4+ shots on goal (one short of the line or better) in 45% of his last 40, on 19.1 minutes a night over the last 10 and 3.4 shots a game, with a spot on power-play unit 1. NYR allows 19.0 shots a game to forwards (#17 of 32, 1 = most).","check":"ok"},{"id":"8485366-s5","aid":"8485366","player":"Matthew Schaefer","pos":"D","team":"NYI","opp":"CAR","home":false,"market":"5+ Shots on Goal","mk":"s5","hurdle":5,"p":0.182,"fair":449,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-12T00:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-21","o":"DET","at":"@","v":2},{"d":"2026-11-23","o":"TOR","at":"vs","v":1},{"d":"2026-11-25","o":"STL","at":"vs","v":5},{"d":"2026-11-27","o":"WPG","at":"vs","v":1},{"d":"2026-11-28","o":"PHI","at":"@","v":2},{"d":"2026-12-01","o":"FLA","at":"vs","v":2},{"d":"2026-12-03","o":"PHI","at":"@","v":0},{"d":"2026-12-04","o":"SJ","at":"vs","v":6},{"d":"2026-12-07","o":"COL","at":"vs","v":5},{"d":"2026-12-10","o":"CGY","at":"vs","v":3}],"rates":{"season":0.29,"season_n":31,"l10":0.3,"l40":0.275,"last_season":0.134,"last_season_n":82,"near":0.175,"ceiling_pct":0.45},"trend":"flat","vs_opp":{"games":4,"hits":1,"avg":2.75},"usage":{"toi_l10":27.49,"pp_pts_pg":0.2,"shots_pg":3.42,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-10"}},"matchup":{"allowed":{"goals_pg":0.27,"goals_rank":32,"shots_pg":5.2,"shots_rank":32,"of":32,"group":"defensemen"},"opp_times_shorthanded_pg":2.97,"opp_sh_rank":19,"pace_5v5_attempts":91.9,"goalie":{"name":"Brandon Bussi","sv":0.8944,"l10_sv":0.901,"l10_gsax":1.9,"last_start":"2026-12-05","status":"projected starter"},"opp_form":{"games":5,"gf":20,"ga":8}},"parts":{"opp_factor":0.851,"goalie_factor":1.002},"asof":{"game_log":"2026-12-11T15:01:56+00:00","goalie":"2026-12-11T14:03:54+00:00","lines":"2026-12-11T12:50:00+00:00","injuries":"2026-12-11T14:03:54+00:00","book":"2026-12-11T14:32:00+00:00","team_stats":"2026-12-11T15:01:38+00:00"},"why":"Matthew Schaefer has five or more shots on goal in 29% of 31 games this season and 30% of his last 10 (13% last season). He reached 4+ shots on goal (one short of the line or better) in 45% of his last 40, on 27.5 minutes a night over the last 10 and 3.4 shots a game, with a spot on power-play unit 1. CAR allows 5.2 shots a game to defensemen (#32 of 32, 1 = most).","check":"ok"},{"id":"8482702-s5","aid":"8482702","player":"Logan Stankoven","pos":"C","team":"CAR","opp":"NYI","home":true,"market":"5+ Shots on Goal","mk":"s5","hurdle":5,"p":0.1702,"fair":487,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-12T00:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-12","o":"SEA","at":"@","v":1},{"d":"2026-11-14","o":"SEA","at":"vs","v":3},{"d":"2026-11-19","o":"MTL","at":"vs","v":1},{"d":"2026-11-21","o":"EDM","at":"vs","v":3},{"d":"2026-11-22","o":"NYR","at":"@","v":7},{"d":"2026-11-25","o":"TB","at":"@","v":0},{"d":"2026-11-28","o":"OTT","at":"vs","v":4},{"d":"2026-12-03","o":"CBJ","at":"vs","v":5},{"d":"2026-12-05","o":"TOR","at":"vs","v":5},{"d":"2026-12-08","o":"NYR","at":"vs","v":7}],"rates":{"season":0.31,"season_n":29,"l10":0.4,"l40":0.25,"last_season":0.037,"last_season_n":81,"near":0.1,"ceiling_pct":0.35},"trend":"up","vs_opp":{"games":4,"hits":0,"avg":2.0},"usage":{"toi_l10":16.32,"pp_pts_pg":0.17,"shots_pg":3.02,"pp_unit":null},"matchup":{"allowed":{"goals_pg":2.45,"goals_rank":21,"shots_pg":20.4,"shots_rank":7,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":2.84,"opp_sh_rank":22,"pace_5v5_attempts":91.9,"goalie":{"name":"Ilya Sorokin","sv":0.9049,"l10_sv":0.914,"l10_gsax":4.1,"last_start":"2026-12-10","status":"projected starter"},"opp_form":{"games":5,"gf":10,"ga":15}},"parts":{"opp_factor":1.046,"goalie_factor":0.929},"asof":{"game_log":"2026-12-11T15:01:56+00:00","goalie":"2026-12-11T14:03:54+00:00","lines":"2026-12-11T12:50:00+00:00","injuries":"2026-12-11T14:03:54+00:00","book":"2026-12-11T14:32:00+00:00","team_stats":"2026-12-11T15:01:38+00:00"},"why":"Logan Stankoven has five or more shots on goal in 31% of 29 games this season and 40% of his last 10 (4% last season). He reached 4+ shots on goal (one short of the line or better) in 35% of his last 40, on 16.3 minutes a night over the last 10 and 3.0 shots a game. NYI allows 20.4 shots a game to forwards (#7 of 32, 1 = most).","check":"ok"},{"id":"8477960-s5","aid":"8477960","player":"Adrian Kempe","pos":"R","team":"LA","opp":"SJ","home":false,"market":"5+ Shots on Goal","mk":"s5","hurdle":5,"p":0.1643,"fair":509,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-12T03:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-17","o":"BOS","at":"@","v":0},{"d":"2026-11-19","o":"TOR","at":"@","v":2},{"d":"2026-11-21","o":"OTT","at":"@","v":0},{"d":"2026-11-23","o":"MTL","at":"@","v":3},{"d":"2026-11-27","o":"ANA","at":"@","v":4},{"d":"2026-11-28","o":"ANA","at":"vs","v":5},{"d":"2026-12-01","o":"VGK","at":"vs","v":1},{"d":"2026-12-03","o":"MIN","at":"vs","v":2},{"d":"2026-12-05","o":"UTA","at":"vs","v":2},{"d":"2026-12-09","o":"SJ","at":"vs","v":4}],"rates":{"season":0.222,"season_n":27,"l10":0.1,"l40":0.25,"last_season":0.16,"last_season_n":81,"near":0.1,"ceiling_pct":0.35},"trend":"down","vs_opp":{"games":6,"hits":2,"avg":3.33},"usage":{"toi_l10":18.34,"pp_pts_pg":0.28,"shots_pg":2.85,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-09"}},"matchup":{"allowed":{"goals_pg":3.17,"goals_rank":3,"shots_pg":21.5,"shots_rank":3,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":3.49,"opp_sh_rank":3,"pace_5v5_attempts":89.8,"goalie":{"name":"Yaroslav Askarov","sv":0.8855,"l10_sv":0.874,"l10_gsax":-3.7,"last_start":"2026-12-09","status":"projected starter"},"opp_form":{"games":5,"gf":16,"ga":25}},"parts":{"opp_factor":1.089,"goalie_factor":1.064},"asof":{"game_log":"2026-12-11T15:01:56+00:00","goalie":"2026-12-11T14:03:54+00:00","lines":"2026-12-11T12:50:00+00:00","injuries":"2026-12-11T14:03:54+00:00","book":"2026-12-11T14:32:00+00:00","team_stats":"2026-12-11T15:01:38+00:00"},"why":"Adrian Kempe has five or more shots on goal in 22% of 27 games this season and 10% of his last 10 (16% last season). He reached 4+ shots on goal (one short of the line or better) in 35% of his last 40, on 18.3 minutes a night over the last 10 and 2.9 shots a game, with a spot on power-play unit 1. SJ allows 21.5 shots a game to forwards (#3 of 32, 1 = most).","check":"ok"},{"id":"8484801-g2","aid":"8484801","player":"Macklin Celebrini","pos":"C","team":"SJ","opp":"LA","home":true,"market":"2+ Goals","mk":"g2","hurdle":2,"p":0.0789,"fair":1168,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-12T03:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-23","o":"MIN","at":"vs","v":0},{"d":"2026-11-25","o":"ANA","at":"@","v":0},{"d":"2026-11-27","o":"VGK","at":"vs","v":1},{"d":"2026-11-28","o":"COL","at":"@","v":1},{"d":"2026-12-01","o":"NJ","at":"@","v":1},{"d":"2026-12-03","o":"NYR","at":"@","v":1},{"d":"2026-12-04","o":"NYI","at":"@","v":1},{"d":"2026-12-06","o":"PIT","at":"@","v":0},{"d":"2026-12-08","o":"SEA","at":"vs","v":0},{"d":"2026-12-09","o":"LA","at":"@","v":0}],"rates":{"season":0.03,"season_n":33,"l10":0.0,"l40":0.05,"last_season":0.098,"last_season_n":82,"near":0.375,"ceiling_pct":0.425},"trend":"flat","vs_opp":{"games":6,"hits":0,"avg":0.33},"usage":{"toi_l10":20.95,"pp_pts_pg":0.5,"shots_pg":3.7,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-09"}},"matchup":{"allowed":{"goals_pg":2.64,"goals_rank":14,"shots_pg":19.8,"shots_rank":13,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":3.25,"opp_sh_rank":8,"pace_5v5_attempts":89.8,"goalie":{"name":"Darcy Kuemper","sv":0.8939,"l10_sv":0.897,"l10_gsax":1.0,"last_start":"2026-12-09","status":"projected starter"},"opp_form":{"games":5,"gf":21,"ga":15}},"parts":{"opp_factor":1.017,"goalie_factor":1.006},"asof":{"game_log":"2026-12-11T15:01:56+00:00","goalie":"2026-12-11T14:03:54+00:00","lines":"2026-12-11T12:50:00+00:00","injuries":"2026-12-11T14:03:54+00:00","book":"2026-12-11T14:32:00+00:00","team_stats":"2026-12-11T15:01:38+00:00"},"why":"Macklin Celebrini has two or more goals in 3% of 33 games this season and 0% of his last 10 (10% last season). He reached 1+ goal (one short of the line or better) in 43% of his last 40, on 21.0 minutes a night over the last 10 and 3.7 shots a game, with a spot on power-play unit 1. LA allows 2.64 goals a game to forwards (#14 of 32, 1 = most). Projected goalie Darcy Kuemper is at a 0.897 save rate over his last 10.","check":"ok"},{"id":"8478550-g2","aid":"8478550","player":"Artemi Panarin","pos":"L","team":"LA","opp":"SJ","home":false,"market":"2+ Goals","mk":"g2","hurdle":2,"p":0.072,"fair":1290,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-12T03:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-07","o":"PIT","at":"vs","v":0},{"d":"2026-11-10","o":"NSH","at":"vs","v":0},{"d":"2026-11-12","o":"NYI","at":"vs","v":0},{"d":"2026-11-23","o":"MTL","at":"@","v":0},{"d":"2026-11-27","o":"ANA","at":"@","v":0},{"d":"2026-11-28","o":"ANA","at":"vs","v":2},{"d":"2026-12-01","o":"VGK","at":"vs","v":0},{"d":"2026-12-03","o":"MIN","at":"vs","v":1},{"d":"2026-12-05","o":"UTA","at":"vs","v":0},{"d":"2026-12-09","o":"SJ","at":"vs","v":1}],"rates":{"season":0.083,"season_n":24,"l10":0.1,"l40":0.05,"last_season":0.051,"last_season_n":78,"near":0.35,"ceiling_pct":0.4},"trend":"flat","vs_opp":{"games":5,"hits":0,"avg":0.4},"usage":{"toi_l10":19.34,"pp_pts_pg":0.4,"shots_pg":2.77,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-09"}},"matchup":{"allowed":{"goals_pg":3.17,"goals_rank":3,"shots_pg":21.5,"shots_rank":3,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":3.49,"opp_sh_rank":3,"pace_5v5_attempts":89.8,"goalie":{"name":"Yaroslav Askarov","sv":0.8855,"l10_sv":0.874,"l10_gsax":-3.7,"last_start":"2026-12-09","status":"projected starter"},"opp_form":{"games":5,"gf":16,"ga":25}},"parts":{"opp_factor":1.196,"goalie_factor":1.064},"asof":{"game_log":"2026-12-11T15:01:56+00:00","goalie":"2026-12-11T14:03:54+00:00","lines":"2026-12-11T12:50:00+00:00","injuries":"2026-12-11T14:03:54+00:00","book":"2026-12-11T14:32:00+00:00","team_stats":"2026-12-11T15:01:38+00:00"},"why":"Artemi Panarin has two or more goals in 8% of 24 games this season and 10% of his last 10 (5% last season). He reached 1+ goal (one short of the line or better) in 40% of his last 40, on 19.3 minutes a night over the last 10 and 2.8 shots a game, with a spot on power-play unit 1. SJ allows 3.17 goals a game to forwards (#3 of 32, 1 = most). Projected goalie Yaroslav Askarov is at a 0.874 save rate over his last 10.","check":"ok"}],"record":{"2+ Goals":{"B":[7,111],"C":[4,92],"A":[6,71]},"2+ Points":{"A":[103,340],"B":[112,412],"C":[0,4]},"5+ Shots on Goal":{"A":[56,205],"B":[26,175],"C":[2,8]}},"bands":{"2+ Goals":"A 10%+, B 7%+","2+ Points":"A 30%+, B 22%+","5+ Shots on Goal":"A 22%+, B 16%+"}}
+{
+"updated": "2026-12-11T22:14:43+00:00",
+"slate": "2026-12-11",
+"players": [
+{
+"id": "8484801-p2",
+"aid": "8484801",
+"player": "Macklin Celebrini",
+"pos": "C",
+"team": "SJ",
+"opp": "LA",
+"home": true,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.3693,
+"fair": 171,
+"book": 170,
+"book_letter": "Exchange C",
+"edge": -0.003,
+"grade": "A",
+"start": "2026-12-12T03:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-23",
+"o": "MIN",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-11-25",
+"o": "ANA",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-11-27",
+"o": "VGK",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-11-28",
+"o": "COL",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-01",
+"o": "NJ",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-03",
+"o": "NYR",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-04",
+"o": "NYI",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-06",
+"o": "PIT",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-08",
+"o": "SEA",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-09",
+"o": "LA",
+"at": "@",
+"v": 1
+}
+],
+"rates": {
+"season": 0.455,
+"season_n": 33,
+"l10": 0.6,
+"l40": 0.45,
+"last_season": 0.378,
+"last_season_n": 82,
+"near": 0.275,
+"ceiling_pct": 0.725
+},
+"trend": "up",
+"vs_opp": {
+"games": 6,
+"hits": 2,
+"avg": 1.5
+},
+"usage": {
+"toi_l10": 20.95,
+"pp_pts_pg": 0.5,
+"shots_pg": 3.7,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-09"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.64,
+"goals_rank": 14,
+"shots_pg": 19.8,
+"shots_rank": 13,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": 3.25,
+"opp_sh_rank": 8,
+"pace_5v5_attempts": 89.8,
+"goalie": {
+"name": "Darcy Kuemper",
+"sv": 0.8939,
+"l10_sv": 0.897,
+"l10_gsax": 1.0,
+"last_start": "2026-12-09",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 21,
+"ga": 15
+}
+},
+"parts": {
+"opp_factor": 1.017,
+"goalie_factor": 1.006
+},
+"asof": {
+"game_log": "2026-12-11T22:01:36+00:00",
+"goalie": "2026-12-11T21:04:05+00:00",
+"lines": "2026-12-11T21:09:00+00:00",
+"injuries": "2026-12-11T21:04:05+00:00",
+"book": "2026-12-11T19:57:00+00:00",
+"team_stats": "2026-12-11T22:01:24+00:00"
+},
+"why": "Macklin Celebrini has two or more points in 46% of 33 games this season and 60% of his last 10 (38% last season). He reached 1+ point (one short of the line or better) in 73% of his last 40, on 21.0 minutes a night over the last 10 and 3.7 shots a game, with a spot on power-play unit 1. LA allows 2.64 goals a game to forwards (#14 of 32, 1 = most). Projected goalie Darcy Kuemper is at a 0.897 save rate over his last 10.",
+"check": "ok"
+},
+{
+"id": "8478550-p2",
+"aid": "8478550",
+"player": "Artemi Panarin",
+"pos": "L",
+"team": "LA",
+"opp": "SJ",
+"home": false,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.3128,
+"fair": 220,
+"book": 190,
+"book_letter": "Exchange C",
+"edge": -0.093,
+"grade": "A",
+"start": "2026-12-12T03:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-07",
+"o": "PIT",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-11-10",
+"o": "NSH",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-11-12",
+"o": "NYI",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-11-23",
+"o": "MTL",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-11-27",
+"o": "ANA",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-11-28",
+"o": "ANA",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-12-01",
+"o": "VGK",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-03",
+"o": "MIN",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-05",
+"o": "UTA",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-09",
+"o": "SJ",
+"at": "vs",
+"v": 2
+}
+],
+"rates": {
+"season": 0.333,
+"season_n": 24,
+"l10": 0.2,
+"l40": 0.275,
+"last_season": 0.295,
+"last_season_n": 78,
+"near": 0.425,
+"ceiling_pct": 0.7
+},
+"trend": "down",
+"vs_opp": {
+"games": 5,
+"hits": 3,
+"avg": 1.6
+},
+"usage": {
+"toi_l10": 19.34,
+"pp_pts_pg": 0.4,
+"shots_pg": 2.77,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-09"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.17,
+"goals_rank": 3,
+"shots_pg": 21.5,
+"shots_rank": 3,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": 3.49,
+"opp_sh_rank": 3,
+"pace_5v5_attempts": 89.8,
+"goalie": {
+"name": "Yaroslav Askarov",
+"sv": 0.8855,
+"l10_sv": 0.874,
+"l10_gsax": -3.7,
+"last_start": "2026-12-09",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 16,
+"ga": 25
+}
+},
+"parts": {
+"opp_factor": 1.196,
+"goalie_factor": 1.064
+},
+"asof": {
+"game_log": "2026-12-11T22:01:36+00:00",
+"goalie": "2026-12-11T21:04:05+00:00",
+"lines": "2026-12-11T21:09:00+00:00",
+"injuries": "2026-12-11T21:04:05+00:00",
+"book": "2026-12-11T19:57:00+00:00",
+"team_stats": "2026-12-11T22:01:24+00:00"
+},
+"why": "Artemi Panarin has two or more points in 33% of 24 games this season and 20% of his last 10 (30% last season). He reached 1+ point (one short of the line or better) in 70% of his last 40, on 19.3 minutes a night over the last 10 and 2.8 shots a game, with a spot on power-play unit 1. SJ allows 3.17 goals a game to forwards (#3 of 32, 1 = most). Projected goalie Yaroslav Askarov is at a 0.874 save rate over his last 10.",
+"check": "ok"
+},
+{
+"id": "8479323-p2",
+"aid": "8479323",
+"player": "Adam Fox",
+"pos": "D",
+"team": "NYR",
+"opp": "DET",
+"home": false,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2974,
+"fair": 236,
+"book": 305,
+"book_letter": "Exchange D",
+"edge": 0.204,
+"grade": "A",
+"start": "2026-12-12T00:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-13",
+"o": "VAN",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-11-16",
+"o": "MTL",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-11-22",
+"o": "CAR",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-11-25",
+"o": "BUF",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-11-27",
+"o": "CHI",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-11-28",
+"o": "CGY",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-11-30",
+"o": "CAR",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-03",
+"o": "SJ",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-07",
+"o": "NJ",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-08",
+"o": "CAR",
+"at": "@",
+"v": 0
+}
+],
+"rates": {
+"season": 0.267,
+"season_n": 30,
+"l10": 0.2,
+"l40": 0.325,
+"last_season": 0.309,
+"last_season_n": 55,
+"near": 0.4,
+"ceiling_pct": 0.725
+},
+"trend": "flat",
+"vs_opp": {
+"games": 4,
+"hits": 1,
+"avg": 0.75
+},
+"usage": {
+"toi_l10": 22.29,
+"pp_pts_pg": 0.5,
+"shots_pg": 1.57,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-08"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 0.53,
+"goals_rank": 13,
+"shots_pg": 7.0,
+"shots_rank": 23,
+"of": 32,
+"group": "defensemen"
+},
+"opp_times_shorthanded_pg": 2.57,
+"opp_sh_rank": 27,
+"pace_5v5_attempts": 89.5,
+"goalie": {
+"name": "John Gibson",
+"sv": 0.8931,
+"l10_sv": 0.871,
+"l10_gsax": -4.0,
+"last_start": "2026-12-05",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 7,
+"ga": 22
+}
+},
+"parts": {
+"opp_factor": 0.97,
+"goalie_factor": 1.011
+},
+"asof": {
+"game_log": "2026-12-11T22:01:36+00:00",
+"goalie": "2026-12-11T21:04:05+00:00",
+"lines": "2026-12-11T21:09:00+00:00",
+"injuries": "2026-12-11T21:04:05+00:00",
+"book": "2026-12-11T19:57:00+00:00",
+"team_stats": "2026-12-11T22:01:24+00:00"
+},
+"why": "Adam Fox has two or more points in 27% of 30 games this season and 20% of his last 10 (31% last season). He reached 1+ point (one short of the line or better) in 73% of his last 40, on 22.3 minutes a night over the last 10 and 1.6 shots a game, with a spot on power-play unit 1. DET allows 0.53 goals a game to defensemen (#13 of 32, 1 = most). Projected goalie John Gibson is at a 0.871 save rate over his last 10.",
+"check": "ok"
+},
+{
+"id": "8484801-s5",
+"aid": "8484801",
+"player": "Macklin Celebrini",
+"pos": "C",
+"team": "SJ",
+"opp": "LA",
+"home": true,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.2791,
+"fair": 258,
+"book": 257,
+"book_letter": "Exchange C",
+"edge": -0.003,
+"grade": "A",
+"start": "2026-12-12T03:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-23",
+"o": "MIN",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-11-25",
+"o": "ANA",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-11-27",
+"o": "VGK",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-11-28",
+"o": "COL",
+"at": "@",
+"v": 6
+},
+{
+"d": "2026-12-01",
+"o": "NJ",
+"at": "@",
+"v": 5
+},
+{
+"d": "2026-12-03",
+"o": "NYR",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-04",
+"o": "NYI",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-06",
+"o": "PIT",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-08",
+"o": "SEA",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-12-09",
+"o": "LA",
+"at": "@",
+"v": 2
+}
+],
+"rates": {
+"season": 0.455,
+"season_n": 33,
+"l10": 0.3,
+"l40": 0.4,
+"last_season": 0.329,
+"last_season_n": 82,
+"near": 0.1,
+"ceiling_pct": 0.5
+},
+"trend": "down",
+"vs_opp": {
+"games": 6,
+"hits": 2,
+"avg": 3.83
+},
+"usage": {
+"toi_l10": 20.95,
+"pp_pts_pg": 0.5,
+"shots_pg": 3.7,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-09"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.64,
+"goals_rank": 14,
+"shots_pg": 19.8,
+"shots_rank": 13,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": 3.25,
+"opp_sh_rank": 8,
+"pace_5v5_attempts": 89.8,
+"goalie": {
+"name": "Darcy Kuemper",
+"sv": 0.8939,
+"l10_sv": 0.897,
+"l10_gsax": 1.0,
+"last_start": "2026-12-09",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 21,
+"ga": 15
+}
+},
+"parts": {
+"opp_factor": 1.017,
+"goalie_factor": 1.006
+},
+"asof": {
+"game_log": "2026-12-11T22:01:36+00:00",
+"goalie": "2026-12-11T21:04:05+00:00",
+"lines": "2026-12-11T21:09:00+00:00",
+"injuries": "2026-12-11T21:04:05+00:00",
+"book": "2026-12-11T19:57:00+00:00",
+"team_stats": "2026-12-11T22:01:24+00:00"
+},
+"why": "Macklin Celebrini has five or more shots on goal in 46% of 33 games this season and 30% of his last 10 (33% last season). He reached 4+ shots on goal (one short of the line or better) in 50% of his last 40, on 21.0 minutes a night over the last 10 and 3.7 shots a game, with a spot on power-play unit 1. LA allows 19.8 shots a game to forwards (#13 of 32, 1 = most).",
+"check": "ok"
+},
+{
+"id": "8478427-p2",
+"aid": "8478427",
+"player": "Sebastian Aho",
+"pos": "C",
+"team": "CAR",
+"opp": "NYI",
+"home": true,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2787,
+"fair": 259,
+"book": 156,
+"book_letter": "Exchange C",
+"edge": -0.287,
+"grade": "B",
+"start": "2026-12-12T00:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-14",
+"o": "SEA",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-11-19",
+"o": "MTL",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-11-21",
+"o": "EDM",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-11-22",
+"o": "NYR",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-11-25",
+"o": "TB",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-11-28",
+"o": "OTT",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-11-30",
+"o": "NYR",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-03",
+"o": "CBJ",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-05",
+"o": "TOR",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-08",
+"o": "NYR",
+"at": "vs",
+"v": 3
+}
+],
+"rates": {
+"season": 0.433,
+"season_n": 30,
+"l10": 0.3,
+"l40": 0.35,
+"last_season": 0.266,
+"last_season_n": 79,
+"near": 0.425,
+"ceiling_pct": 0.775
+},
+"trend": "down",
+"vs_opp": {
+"games": 3,
+"hits": 1,
+"avg": 1.0
+},
+"usage": {
+"toi_l10": 19.84,
+"pp_pts_pg": 0.47,
+"shots_pg": 2.77,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-08"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.45,
+"goals_rank": 21,
+"shots_pg": 20.4,
+"shots_rank": 7,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": 2.84,
+"opp_sh_rank": 22,
+"pace_5v5_attempts": 91.9,
+"goalie": {
+"name": "Ilya Sorokin",
+"sv": 0.9049,
+"l10_sv": 0.914,
+"l10_gsax": 4.1,
+"last_start": "2026-12-10",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 10,
+"ga": 15
+}
+},
+"parts": {
+"opp_factor": 0.909,
+"goalie_factor": 0.929
+},
+"asof": {
+"game_log": "2026-12-11T22:01:36+00:00",
+"goalie": "2026-12-11T21:04:05+00:00",
+"lines": "2026-12-11T21:09:00+00:00",
+"injuries": "2026-12-11T21:04:05+00:00",
+"book": "2026-12-11T19:57:00+00:00",
+"team_stats": "2026-12-11T22:01:24+00:00"
+},
+"why": "Sebastian Aho has two or more points in 43% of 30 games this season and 30% of his last 10 (27% last season). He reached 1+ point (one short of the line or better) in 78% of his last 40, on 19.8 minutes a night over the last 10 and 2.8 shots a game, with a spot on power-play unit 1. NYI allows 2.45 goals a game to forwards (#21 of 32, 1 = most). Projected goalie Ilya Sorokin is at a 0.914 save rate over his last 10.",
+"check": "ok"
+},
+{
+"id": "8482155-p2",
+"aid": "8482155",
+"player": "Alex Laferriere",
+"pos": "R",
+"team": "LA",
+"opp": "SJ",
+"home": false,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2392,
+"fair": 318,
+"book": 265,
+"book_letter": "Exchange D",
+"edge": -0.127,
+"grade": "B",
+"start": "2026-12-12T03:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-17",
+"o": "BOS",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-11-19",
+"o": "TOR",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-11-21",
+"o": "OTT",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-11-23",
+"o": "MTL",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-11-27",
+"o": "ANA",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-11-28",
+"o": "ANA",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-12-01",
+"o": "VGK",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-03",
+"o": "MIN",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-05",
+"o": "UTA",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-09",
+"o": "SJ",
+"at": "vs",
+"v": 3
+}
+],
+"rates": {
+"season": 0.25,
+"season_n": 28,
+"l10": 0.3,
+"l40": 0.225,
+"last_season": 0.061,
+"last_season_n": 82,
+"near": 0.325,
+"ceiling_pct": 0.55
+},
+"trend": "flat",
+"vs_opp": {
+"games": 6,
+"hits": 1,
+"avg": 1.0
+},
+"usage": {
+"toi_l10": 20.35,
+"pp_pts_pg": 0.28,
+"shots_pg": 3.2,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-09"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.17,
+"goals_rank": 3,
+"shots_pg": 21.5,
+"shots_rank": 3,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": 3.49,
+"opp_sh_rank": 3,
+"pace_5v5_attempts": 89.8,
+"goalie": {
+"name": "Yaroslav Askarov",
+"sv": 0.8855,
+"l10_sv": 0.874,
+"l10_gsax": -3.7,
+"last_start": "2026-12-09",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 16,
+"ga": 25
+}
+},
+"parts": {
+"opp_factor": 1.196,
+"goalie_factor": 1.064
+},
+"asof": {
+"game_log": "2026-12-11T22:01:36+00:00",
+"goalie": "2026-12-11T21:04:05+00:00",
+"lines": "2026-12-11T21:09:00+00:00",
+"injuries": "2026-12-11T21:04:05+00:00",
+"book": "2026-12-11T19:57:00+00:00",
+"team_stats": "2026-12-11T22:01:24+00:00"
+},
+"why": "Alex Laferriere has two or more points in 25% of 28 games this season and 30% of his last 10 (6% last season). He reached 1+ point (one short of the line or better) in 55% of his last 40, on 20.4 minutes a night over the last 10 and 3.2 shots a game, with a spot on power-play unit 1. SJ allows 3.17 goals a game to forwards (#3 of 32, 1 = most). Projected goalie Yaroslav Askarov is at a 0.874 save rate over his last 10.",
+"check": "ok"
+},
+{
+"id": "8482155-s5",
+"aid": "8482155",
+"player": "Alex Laferriere",
+"pos": "R",
+"team": "LA",
+"opp": "SJ",
+"home": false,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.2129,
+"fair": 370,
+"book": 376,
+"book_letter": "Exchange C",
+"edge": 0.014,
+"grade": "B",
+"start": "2026-12-12T03:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-17",
+"o": "BOS",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-11-19",
+"o": "TOR",
+"at": "@",
+"v": 6
+},
+{
+"d": "2026-11-21",
+"o": "OTT",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-11-23",
+"o": "MTL",
+"at": "@",
+"v": 4
+},
+{
+"d": "2026-11-27",
+"o": "ANA",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-11-28",
+"o": "ANA",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-12-01",
+"o": "VGK",
+"at": "vs",
+"v": 7
+},
+{
+"d": "2026-12-03",
+"o": "MIN",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-05",
+"o": "UTA",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-09",
+"o": "SJ",
+"at": "vs",
+"v": 2
+}
+],
+"rates": {
+"season": 0.25,
+"season_n": 28,
+"l10": 0.2,
+"l40": 0.25,
+"last_season": 0.146,
+"last_season_n": 82,
+"near": 0.1,
+"ceiling_pct": 0.35
+},
+"trend": "flat",
+"vs_opp": {
+"games": 6,
+"hits": 0,
+"avg": 1.67
+},
+"usage": {
+"toi_l10": 20.35,
+"pp_pts_pg": 0.28,
+"shots_pg": 3.2,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-09"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.17,
+"goals_rank": 3,
+"shots_pg": 21.5,
+"shots_rank": 3,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": 3.49,
+"opp_sh_rank": 3,
+"pace_5v5_attempts": 89.8,
+"goalie": {
+"name": "Yaroslav Askarov",
+"sv": 0.8855,
+"l10_sv": 0.874,
+"l10_gsax": -3.7,
+"last_start": "2026-12-09",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 16,
+"ga": 25
+}
+},
+"parts": {
+"opp_factor": 1.089,
+"goalie_factor": 1.064
+},
+"asof": {
+"game_log": "2026-12-11T22:01:36+00:00",
+"goalie": "2026-12-11T21:04:05+00:00",
+"lines": "2026-12-11T21:09:00+00:00",
+"injuries": "2026-12-11T21:04:05+00:00",
+"book": "2026-12-11T19:57:00+00:00",
+"team_stats": "2026-12-11T22:01:24+00:00"
+},
+"why": "Alex Laferriere has five or more shots on goal in 25% of 28 games this season and 20% of his last 10 (15% last season). He reached 4+ shots on goal (one short of the line or better) in 35% of his last 40, on 20.4 minutes a night over the last 10 and 3.2 shots a game, with a spot on power-play unit 1. SJ allows 21.5 shots a game to forwards (#3 of 32, 1 = most).",
+"check": "ok"
+},
+{
+"id": "8479337-s5",
+"aid": "8479337",
+"player": "Alex DeBrincat",
+"pos": "R",
+"team": "DET",
+"opp": "NYR",
+"home": true,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.2089,
+"fair": 379,
+"book": 213,
+"book_letter": "Exchange C",
+"edge": -0.346,
+"grade": "B",
+"start": "2026-12-12T00:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-14",
+"o": "TB",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-11-18",
+"o": "BOS",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-11-21",
+"o": "NYI",
+"at": "vs",
+"v": 6
+},
+{
+"d": "2026-11-25",
+"o": "VAN",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-11-27",
+"o": "CBJ",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-11-28",
+"o": "NSH",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-01",
+"o": "CGY",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-12-03",
+"o": "COL",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-05",
+"o": "BOS",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-09",
+"o": "NJ",
+"at": "@",
+"v": 3
+}
+],
+"rates": {
+"season": 0.233,
+"season_n": 30,
+"l10": 0.3,
+"l40": 0.25,
+"last_season": 0.232,
+"last_season_n": 82,
+"near": 0.2,
+"ceiling_pct": 0.45
+},
+"trend": "flat",
+"vs_opp": {
+"games": 4,
+"hits": 0,
+"avg": 2.25
+},
+"usage": {
+"toi_l10": 19.11,
+"pp_pts_pg": 0.2,
+"shots_pg": 3.38,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-09"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.32,
+"goals_rank": 24,
+"shots_pg": 19.0,
+"shots_rank": 17,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": 3.19,
+"opp_sh_rank": 10,
+"pace_5v5_attempts": 89.5,
+"goalie": {
+"name": "Dylan Garand",
+"sv": 0.8983,
+"l10_sv": 0.898,
+"l10_gsax": 0.8,
+"last_start": "2026-12-08",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 15,
+"ga": 27
+}
+},
+"parts": {
+"opp_factor": 1.021,
+"goalie_factor": 0.984
+},
+"asof": {
+"game_log": "2026-12-11T22:01:36+00:00",
+"goalie": "2026-12-11T21:04:05+00:00",
+"lines": "2026-12-11T21:09:00+00:00",
+"injuries": "2026-12-11T21:04:05+00:00",
+"book": "2026-12-11T19:57:00+00:00",
+"team_stats": "2026-12-11T22:01:24+00:00"
+},
+"why": "Alex DeBrincat has five or more shots on goal in 23% of 30 games this season and 30% of his last 10 (23% last season). He reached 4+ shots on goal (one short of the line or better) in 45% of his last 40, on 19.1 minutes a night over the last 10 and 3.4 shots a game, with a spot on power-play unit 1. NYR allows 19.0 shots a game to forwards (#17 of 32, 1 = most).",
+"check": "ok"
+},
+{
+"id": "8485366-s5",
+"aid": "8485366",
+"player": "Matthew Schaefer",
+"pos": "D",
+"team": "NYI",
+"opp": "CAR",
+"home": false,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.1816,
+"fair": 451,
+"book": 669,
+"book_letter": "Exchange C",
+"edge": 0.397,
+"grade": "A",
+"start": "2026-12-12T00:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-21",
+"o": "DET",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-11-23",
+"o": "TOR",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-11-25",
+"o": "STL",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-11-27",
+"o": "WPG",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-11-28",
+"o": "PHI",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-01",
+"o": "FLA",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-03",
+"o": "PHI",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-04",
+"o": "SJ",
+"at": "vs",
+"v": 6
+},
+{
+"d": "2026-12-07",
+"o": "COL",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-12-10",
+"o": "CGY",
+"at": "vs",
+"v": 3
+}
+],
+"rates": {
+"season": 0.29,
+"season_n": 31,
+"l10": 0.3,
+"l40": 0.275,
+"last_season": 0.134,
+"last_season_n": 82,
+"near": 0.175,
+"ceiling_pct": 0.45
+},
+"trend": "flat",
+"vs_opp": {
+"games": 4,
+"hits": 1,
+"avg": 2.75
+},
+"usage": {
+"toi_l10": 27.49,
+"pp_pts_pg": 0.2,
+"shots_pg": 3.42,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-10"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 0.27,
+"goals_rank": 32,
+"shots_pg": 5.1,
+"shots_rank": 32,
+"of": 32,
+"group": "defensemen"
+},
+"opp_times_shorthanded_pg": 2.97,
+"opp_sh_rank": 19,
+"pace_5v5_attempts": 91.9,
+"goalie": {
+"name": "Brandon Bussi",
+"sv": 0.8944,
+"l10_sv": 0.901,
+"l10_gsax": 1.9,
+"last_start": "2026-12-05",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 20,
+"ga": 8
+}
+},
+"parts": {
+"opp_factor": 0.849,
+"goalie_factor": 1.002
+},
+"asof": {
+"game_log": "2026-12-11T22:01:36+00:00",
+"goalie": "2026-12-11T21:04:05+00:00",
+"lines": "2026-12-11T21:09:00+00:00",
+"injuries": "2026-12-11T21:04:05+00:00",
+"book": "2026-12-11T19:57:00+00:00",
+"team_stats": "2026-12-11T22:01:24+00:00"
+},
+"why": "Matthew Schaefer has five or more shots on goal in 29% of 31 games this season and 30% of his last 10 (13% last season). He reached 4+ shots on goal (one short of the line or better) in 45% of his last 40, on 27.5 minutes a night over the last 10 and 3.4 shots a game, with a spot on power-play unit 1. CAR allows 5.1 shots a game to defensemen (#32 of 32, 1 = most).",
+"check": "ok"
+},
+{
+"id": "8482702-s5",
+"aid": "8482702",
+"player": "Logan Stankoven",
+"pos": "C",
+"team": "CAR",
+"opp": "NYI",
+"home": true,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.1704,
+"fair": 487,
+"book": 567,
+"book_letter": "Exchange C",
+"edge": 0.137,
+"grade": "A",
+"start": "2026-12-12T00:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-12",
+"o": "SEA",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-11-14",
+"o": "SEA",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-11-19",
+"o": "MTL",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-11-21",
+"o": "EDM",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-11-22",
+"o": "NYR",
+"at": "@",
+"v": 7
+},
+{
+"d": "2026-11-25",
+"o": "TB",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-11-28",
+"o": "OTT",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-12-03",
+"o": "CBJ",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-12-05",
+"o": "TOR",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-12-08",
+"o": "NYR",
+"at": "vs",
+"v": 7
+}
+],
+"rates": {
+"season": 0.31,
+"season_n": 29,
+"l10": 0.4,
+"l40": 0.25,
+"last_season": 0.037,
+"last_season_n": 81,
+"near": 0.1,
+"ceiling_pct": 0.35
+},
+"trend": "up",
+"vs_opp": {
+"games": 4,
+"hits": 0,
+"avg": 2.0
+},
+"usage": {
+"toi_l10": 16.32,
+"pp_pts_pg": 0.17,
+"shots_pg": 3.02,
+"pp_unit": null
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.45,
+"goals_rank": 21,
+"shots_pg": 20.4,
+"shots_rank": 7,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": 2.84,
+"opp_sh_rank": 22,
+"pace_5v5_attempts": 91.9,
+"goalie": {
+"name": "Ilya Sorokin",
+"sv": 0.9049,
+"l10_sv": 0.914,
+"l10_gsax": 4.1,
+"last_start": "2026-12-10",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 10,
+"ga": 15
+}
+},
+"parts": {
+"opp_factor": 1.047,
+"goalie_factor": 0.929
+},
+"asof": {
+"game_log": "2026-12-11T22:01:36+00:00",
+"goalie": "2026-12-11T21:04:05+00:00",
+"lines": "2026-12-11T21:09:00+00:00",
+"injuries": "2026-12-11T21:04:05+00:00",
+"book": "2026-12-11T19:57:00+00:00",
+"team_stats": "2026-12-11T22:01:24+00:00"
+},
+"why": "Logan Stankoven has five or more shots on goal in 31% of 29 games this season and 40% of his last 10 (4% last season). He reached 4+ shots on goal (one short of the line or better) in 35% of his last 40, on 16.3 minutes a night over the last 10 and 3.0 shots a game. NYI allows 20.4 shots a game to forwards (#7 of 32, 1 = most).",
+"check": "ok"
+},
+{
+"id": "8477960-s5",
+"aid": "8477960",
+"player": "Adrian Kempe",
+"pos": "R",
+"team": "LA",
+"opp": "SJ",
+"home": false,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.1643,
+"fair": 509,
+"book": 506,
+"book_letter": "Exchange C",
+"edge": -0.004,
+"grade": "B",
+"start": "2026-12-12T03:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-17",
+"o": "BOS",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-11-19",
+"o": "TOR",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-11-21",
+"o": "OTT",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-11-23",
+"o": "MTL",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-11-27",
+"o": "ANA",
+"at": "@",
+"v": 4
+},
+{
+"d": "2026-11-28",
+"o": "ANA",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-12-01",
+"o": "VGK",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-03",
+"o": "MIN",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-05",
+"o": "UTA",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-09",
+"o": "SJ",
+"at": "vs",
+"v": 4
+}
+],
+"rates": {
+"season": 0.222,
+"season_n": 27,
+"l10": 0.1,
+"l40": 0.25,
+"last_season": 0.16,
+"last_season_n": 81,
+"near": 0.1,
+"ceiling_pct": 0.35
+},
+"trend": "down",
+"vs_opp": {
+"games": 6,
+"hits": 2,
+"avg": 3.33
+},
+"usage": {
+"toi_l10": 18.34,
+"pp_pts_pg": 0.28,
+"shots_pg": 2.85,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-09"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.17,
+"goals_rank": 3,
+"shots_pg": 21.5,
+"shots_rank": 3,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": 3.49,
+"opp_sh_rank": 3,
+"pace_5v5_attempts": 89.8,
+"goalie": {
+"name": "Yaroslav Askarov",
+"sv": 0.8855,
+"l10_sv": 0.874,
+"l10_gsax": -3.7,
+"last_start": "2026-12-09",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 16,
+"ga": 25
+}
+},
+"parts": {
+"opp_factor": 1.089,
+"goalie_factor": 1.064
+},
+"asof": {
+"game_log": "2026-12-11T22:01:36+00:00",
+"goalie": "2026-12-11T21:04:05+00:00",
+"lines": "2026-12-11T21:09:00+00:00",
+"injuries": "2026-12-11T21:04:05+00:00",
+"book": "2026-12-11T19:57:00+00:00",
+"team_stats": "2026-12-11T22:01:24+00:00"
+},
+"why": "Adrian Kempe has five or more shots on goal in 22% of 27 games this season and 10% of his last 10 (16% last season). He reached 4+ shots on goal (one short of the line or better) in 35% of his last 40, on 18.3 minutes a night over the last 10 and 2.9 shots a game, with a spot on power-play unit 1. SJ allows 21.5 shots a game to forwards (#3 of 32, 1 = most).",
+"check": "ok"
+},
+{
+"id": "8484801-g2",
+"aid": "8484801",
+"player": "Macklin Celebrini",
+"pos": "C",
+"team": "SJ",
+"opp": "LA",
+"home": true,
+"market": "2+ Goals",
+"mk": "g2",
+"hurdle": 2,
+"p": 0.0789,
+"fair": 1168,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2026-12-12T03:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-23",
+"o": "MIN",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-11-25",
+"o": "ANA",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-11-27",
+"o": "VGK",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-11-28",
+"o": "COL",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-01",
+"o": "NJ",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-03",
+"o": "NYR",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-04",
+"o": "NYI",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-06",
+"o": "PIT",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-08",
+"o": "SEA",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-09",
+"o": "LA",
+"at": "@",
+"v": 0
+}
+],
+"rates": {
+"season": 0.03,
+"season_n": 33,
+"l10": 0.0,
+"l40": 0.05,
+"last_season": 0.098,
+"last_season_n": 82,
+"near": 0.375,
+"ceiling_pct": 0.425
+},
+"trend": "flat",
+"vs_opp": {
+"games": 6,
+"hits": 0,
+"avg": 0.33
+},
+"usage": {
+"toi_l10": 20.95,
+"pp_pts_pg": 0.5,
+"shots_pg": 3.7,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-09"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.64,
+"goals_rank": 14,
+"shots_pg": 19.8,
+"shots_rank": 13,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": 3.25,
+"opp_sh_rank": 8,
+"pace_5v5_attempts": 89.8,
+"goalie": {
+"name": "Darcy Kuemper",
+"sv": 0.8939,
+"l10_sv": 0.897,
+"l10_gsax": 1.0,
+"last_start": "2026-12-09",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 21,
+"ga": 15
+}
+},
+"parts": {
+"opp_factor": 1.017,
+"goalie_factor": 1.006
+},
+"asof": {
+"game_log": "2026-12-11T22:01:36+00:00",
+"goalie": "2026-12-11T21:04:05+00:00",
+"lines": "2026-12-11T21:09:00+00:00",
+"injuries": "2026-12-11T21:04:05+00:00",
+"book": "2026-12-11T19:57:00+00:00",
+"team_stats": "2026-12-11T22:01:24+00:00"
+},
+"why": "Macklin Celebrini has two or more goals in 3% of 33 games this season and 0% of his last 10 (10% last season). He reached 1+ goal (one short of the line or better) in 43% of his last 40, on 21.0 minutes a night over the last 10 and 3.7 shots a game, with a spot on power-play unit 1. LA allows 2.64 goals a game to forwards (#14 of 32, 1 = most). Projected goalie Darcy Kuemper is at a 0.897 save rate over his last 10.",
+"check": "ok"
+},
+{
+"id": "8478550-g2",
+"aid": "8478550",
+"player": "Artemi Panarin",
+"pos": "L",
+"team": "LA",
+"opp": "SJ",
+"home": false,
+"market": "2+ Goals",
+"mk": "g2",
+"hurdle": 2,
+"p": 0.072,
+"fair": 1289,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2026-12-12T03:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-07",
+"o": "PIT",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-11-10",
+"o": "NSH",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-11-12",
+"o": "NYI",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-11-23",
+"o": "MTL",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-11-27",
+"o": "ANA",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-11-28",
+"o": "ANA",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-01",
+"o": "VGK",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-03",
+"o": "MIN",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-05",
+"o": "UTA",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-09",
+"o": "SJ",
+"at": "vs",
+"v": 1
+}
+],
+"rates": {
+"season": 0.083,
+"season_n": 24,
+"l10": 0.1,
+"l40": 0.05,
+"last_season": 0.051,
+"last_season_n": 78,
+"near": 0.35,
+"ceiling_pct": 0.4
+},
+"trend": "flat",
+"vs_opp": {
+"games": 5,
+"hits": 0,
+"avg": 0.4
+},
+"usage": {
+"toi_l10": 19.34,
+"pp_pts_pg": 0.4,
+"shots_pg": 2.77,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-09"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.17,
+"goals_rank": 3,
+"shots_pg": 21.5,
+"shots_rank": 3,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": 3.49,
+"opp_sh_rank": 3,
+"pace_5v5_attempts": 89.8,
+"goalie": {
+"name": "Yaroslav Askarov",
+"sv": 0.8855,
+"l10_sv": 0.874,
+"l10_gsax": -3.7,
+"last_start": "2026-12-09",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 16,
+"ga": 25
+}
+},
+"parts": {
+"opp_factor": 1.196,
+"goalie_factor": 1.064
+},
+"asof": {
+"game_log": "2026-12-11T22:01:36+00:00",
+"goalie": "2026-12-11T21:04:05+00:00",
+"lines": "2026-12-11T21:09:00+00:00",
+"injuries": "2026-12-11T21:04:05+00:00",
+"book": "2026-12-11T19:57:00+00:00",
+"team_stats": "2026-12-11T22:01:24+00:00"
+},
+"why": "Artemi Panarin has two or more goals in 8% of 24 games this season and 10% of his last 10 (5% last season). He reached 1+ goal (one short of the line or better) in 40% of his last 40, on 19.3 minutes a night over the last 10 and 2.8 shots a game, with a spot on power-play unit 1. SJ allows 3.17 goals a game to forwards (#3 of 32, 1 = most). Projected goalie Yaroslav Askarov is at a 0.874 save rate over his last 10.",
+"check": "ok"
+}
+],
+"record": {
+"2+ Goals": {
+"B": [
+7,
+111
+],
+"C": [
+4,
+92
+],
+"A": [
+6,
+71
+]
+},
+"2+ Points": {
+"A": [
+103,
+340
+],
+"B": [
+112,
+412
+],
+"C": [
+0,
+4
+]
+},
+"5+ Shots on Goal": {
+"A": [
+56,
+205
+],
+"B": [
+26,
+175
+],
+"C": [
+2,
+8
+]
+}
+},
+"bands": {
+"2+ Goals": "A 10%+, B 7%+",
+"2+ Points": "A 30%+, B 22%+",
+"5+ Shots on Goal": "A 22%+, B 16%+"
+}
+}
