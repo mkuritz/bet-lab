@@ -5408,6 +5408,25 @@
     "CHI": 21.0,
     "NO": 13.0
    }
+  },
+  {
+   "id": "ek-w14-lean-1",
+   "week": 14,
+   "date": "2026-12-10",
+   "episode_date": "2026-12-10",
+   "sport": "nfl",
+   "category": "leans",
+   "kind": "straight",
+   "type": "future",
+   "team": "LV",
+   "player": "Fernando Mendoza",
+   "desc": "Fernando Mendoza Rookie of the Year (+400 Stated Price)",
+   "odds": 400,
+   "odds_source": "stated",
+   "odds_assumed": false,
+   "source_url": "https://www.tiktok.com/@erik.kuselias/video/7717466769757162782",
+   "source_label": "Video @ 0:44",
+   "timestamp": "0:44"
   }
  ],
  "record": {
@@ -5557,7 +5576,7 @@
    "units": -2.14,
    "units_n": 6
   },
-  "pending": 2,
+  "pending": 3,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
