@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:51:01Z",
+ "updated": "2026-12-11T22:36:25Z",
  "months": [
   "2026-10",
   "2026-11",
@@ -21,10 +21,10 @@
   "2026-10-h2": 11471,
   "2026-11-h1": 1375488,
   "2026-11-h2": 3113838,
-  "2026-12-h1": 2357030
+  "2026-12-h1": 2359484
  },
  "max_shard_bytes": 5242880,
- "total": 9262,
+ "total": 9265,
  "earliest_by_sport": {
   "mlb": "2026-10-28",
   "nba": "2026-11-08",
@@ -43,13 +43,13 @@
   "nba": 3982,
   "nfl": 1480,
   "nhl": 2477,
-  "soccer": 886
+  "soccer": 895
  },
  "total_by_sport": {
   "mlb": 13,
   "nba": 4038,
-  "nfl": 1695,
-  "nhl": 2505,
+  "nfl": 1696,
+  "nhl": 2507,
   "soccer": 1011
  },
  "note": "Compact 5-Pillar Confirmed history (score>=70; A/B/C). Half-month shards; freeze graded; seed live 90+; lower-tier backfill only."
