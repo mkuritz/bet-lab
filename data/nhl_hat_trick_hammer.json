@@ -1,1 +1,19 @@
-{"feature":"Hat-Trick Hammer","sport":"NHL","preview":false,"updated":"2026-12-11T22:14:43+00:00","slate":"2026-12-11","hurdle":"3+ goals in the game (regulation and overtime; shootout goals do not count)","probability_label":"Research estimate - not calibrated, no graded record","record":"0-28 graded 3+ goal picks","assumptions":"Goals per game = shots/game (half last 10, half since 2025-26) x shooting % regressed to 9.5% over 60 shots, x opponent shots-allowed factor (0.88-1.12) x goalie save % factor (0.85-1.20); P(3+) = Poisson tail, which ignores game-to-game variance in ice time and score effects. Not fitted to 3+ outcomes.","market":"No 3+ goals price in our feed; likelihood only, not value","candidate":{"id":"8484801","name":"Macklin Celebrini","pos":"C","team":"SJ","opp":"LA","home":true,"game":"2026020513","start":"2026-12-12T03:00:00Z","start_et":"Fri Dec 11, 10:00 PM ET","profile":"./#player/8484801","status":"Active roster, no injury listed","qualified":true,"est_lambda":0.467,"est_p3":0.012,"evidence":{"games":115,"season_goals":15,"season_gp":33,"shots_pg_blend":3.3,"dup_rows_dropped":0,"shooting_pct_regressed":0.1389,"toi_l10":20.9,"shots_l10":30,"hat_tricks_since_2025_26":2,"pp":{"unit":1,"conf":"High","asof":"2026-12-09"},"opp_shots_allowed_pg":27.82142,"opp_factor":1.018,"goalie":null,"goalie_factor":1.0,"last5":[{"game_id":"2026020498","d":"2026-12-09","o":"LA","g":0,"s":2},{"game_id":"2026020495","d":"2026-12-08","o":"SEA","g":0,"s":5},{"game_id":"2026020476","d":"2026-12-06","o":"PIT","g":0,"s":0},{"game_id":"2026020460","d":"2026-12-04","o":"NYI","g":1,"s":3},{"game_id":"2026020451","d":"2026-12-03","o":"NYR","g":1,"s":2}]},"narrative":[],"fit":"3.3 shots a game (recent and since last season blended) with 20.9 minutes a night and a spot on power-play unit 1; LA allows 27.8 shots a game.","downside":"A hat trick is rare even for top scorers: the estimate is about 1.2%, so the most likely result is not a hat trick. The opposing goalie is unknown.","tiebreak":null,"narrative_note":"No verified narrative for this player today"},"runners_up":[],"n_checked":180,"record_stats":{"graded":28,"hits":0,"misses":28,"pending":1,"text":"0-28","label":"0-28 graded 3+ goal picks"}}
+{
+ "feature": "Hat-Trick Hammer",
+ "sport": "NHL",
+ "preview": false,
+ "updated": "2026-12-12T06:31:24+00:00",
+ "slate": null,
+ "candidate": null,
+ "reason": "Today's pick posts at about 10 AM ET on game days.",
+ "probability_label": "Research estimate - not calibrated, no graded record",
+ "record_stats": {
+  "graded": 29,
+  "hits": 0,
+  "misses": 29,
+  "pending": 0,
+  "text": "0-29",
+  "label": "0-29 graded 3+ goal picks"
+ },
+ "record": "0-29 graded 3+ goal picks"
+}
