@@ -6969,7 +6969,13 @@
    "source_url": "https://x.com/CodyBrownBets/status/2131414140191384056",
    "posted_at": "2026-12-11T15:41:45Z",
    "ticket": "XMASL2",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 6.0,
+   "result": "win",
+   "final": {
+    "BOS": 94.0,
+    "SA": 84.0
+   }
   },
   {
    "week": 14,
@@ -7002,7 +7008,13 @@
      "side": "over",
      "line": 24.5,
      "odds": -313,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 30.0,
+     "result": "win",
+     "final": {
+      "BOS": 94.0,
+      "SA": 84.0
+     }
     },
     {
      "desc": "Payton Pritchard 17+ Points+Rebounds+Assists (SA @ BOS)",
@@ -7016,7 +7028,13 @@
      "side": "over",
      "line": 16.5,
      "odds": -333,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 10.0,
+     "result": "loss",
+     "final": {
+      "BOS": 94.0,
+      "SA": 84.0
+     }
     },
     {
      "desc": "Jayson Tatum 6+ Assists (SA @ BOS)",
@@ -7030,7 +7048,13 @@
      "side": "over",
      "line": 5.5,
      "odds": -180,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 7.0,
+     "result": "win",
+     "final": {
+      "BOS": 94.0,
+      "SA": 84.0
+     }
     },
     {
      "desc": "Stephon Castle 15+ Points (SA @ BOS)",
@@ -7044,14 +7068,23 @@
      "side": "over",
      "line": 14.5,
      "odds": -214,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 15.0,
+     "result": "win",
+     "final": {
+      "BOS": 94.0,
+      "SA": 84.0
+     }
     }
    ],
    "legs_total": 4,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 4,
+   "legs_hit": 3,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Payton Pritchard 17+ Points+Rebounds+Assists (SA @ BOS)"
+   ],
+   "result": "loss"
   },
   {
    "week": 14,
@@ -7167,11 +7200,11 @@
  "record": {
   "straight": {
    "overall": {
-    "w": 9,
+    "w": 10,
     "l": 5,
     "p": 1,
-    "units": 0.21,
-    "units_n": 15
+    "units": 1.03,
+    "units_n": 16
    },
    "nfl": {
     "w": 4,
@@ -7188,11 +7221,11 @@
     "units_n": 0
    },
    "nba": {
-    "w": 5,
+    "w": 6,
     "l": 1,
     "p": 1,
-    "units": 1.84,
-    "units_n": 7
+    "units": 2.66,
+    "units_n": 8
    },
    "ncaaf": {
     "w": 0,
@@ -7205,10 +7238,10 @@
   "parlay": {
    "overall": {
     "w": 7,
-    "l": 44,
+    "l": 45,
     "p": 0,
-    "units": -33.61,
-    "units_n": 51
+    "units": -34.61,
+    "units_n": 52
    },
    "nfl": {
     "w": 5,
@@ -7226,10 +7259,10 @@
    },
    "nba": {
     "w": 2,
-    "l": 15,
+    "l": 16,
     "p": 0,
-    "units": -13.09,
-    "units_n": 17
+    "units": -14.09,
+    "units_n": 18
    },
    "ncaaf": {
     "w": 0,
@@ -7240,11 +7273,11 @@
    }
   },
   "overall": {
-   "w": 9,
+   "w": 10,
    "l": 5,
    "p": 1,
-   "units": 0.21,
-   "units_n": 15
+   "units": 1.03,
+   "units_n": 16
   },
   "nfl": {
    "w": 4,
@@ -7261,11 +7294,11 @@
    "units_n": 0
   },
   "nba": {
-   "w": 5,
+   "w": 6,
    "l": 1,
    "p": 1,
-   "units": 1.84,
-   "units_n": 7
+   "units": 2.66,
+   "units_n": 8
   },
   "ncaaf": {
    "w": 0,
@@ -7275,36 +7308,36 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 16,
-   "l": 49,
+   "w": 17,
+   "l": 50,
    "p": 1,
-   "units": -33.4,
-   "units_n": 66
+   "units": -33.58,
+   "units_n": 68
   },
   "categories": {
    "best": {
-    "w": 9,
+    "w": 10,
     "l": 5,
     "p": 1,
-    "units": 0.21,
-    "units_n": 15
+    "units": 1.03,
+    "units_n": 16
    },
    "parlays": {
     "w": 7,
-    "l": 44,
+    "l": 45,
     "p": 0,
-    "units": -33.61,
-    "units_n": 51
+    "units": -34.61,
+    "units_n": 52
    }
   },
   "parlay_legs": {
-   "w": 153,
-   "l": 70,
+   "w": 156,
+   "l": 71,
    "p": 0,
-   "units": -3.59,
-   "units_n": 223
+   "units": -3.24,
+   "units_n": 227
   },
-  "pending": 4,
+  "pending": 2,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
