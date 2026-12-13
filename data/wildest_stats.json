@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12T08:01:41-05:00",
- "asof": "2026-12-12",
+ "generated_at": "2026-12-13T08:01:58-05:00",
+ "asof": "2026-12-13",
  "window": {
-  "from": "2026-12-05",
-  "to": "2026-12-11",
+  "from": "2026-12-06",
+  "to": "2026-12-12",
   "tz": "America/New_York"
  },
  "min_wildness": 95.0,
@@ -13,9 +13,9 @@
  },
  "coverage": {
   "nba": {
-   "games_in_window": 29,
-   "games_with_box_or_events": 29,
-   "season_games_loaded": 356,
+   "games_in_window": 35,
+   "games_with_box_or_events": 35,
+   "season_games_loaded": 364,
    "cards": 6,
    "candidates_over_threshold": 10
   },
@@ -27,32 +27,32 @@
    "candidates_over_threshold": 15
   },
   "nhl": {
-   "games_in_window": 50,
-   "games_with_box_or_events": 50,
-   "season_games_loaded": 513,
+   "games_in_window": 51,
+   "games_with_box_or_events": 51,
+   "season_games_loaded": 526,
    "cards": 5,
-   "candidates_over_threshold": 22
+   "candidates_over_threshold": 23
   },
   "cfb": {
-   "games_in_window": 5,
-   "games_with_box_or_events": 5,
-   "season_games_loaded": 901,
-   "cards": 1,
-   "candidates_over_threshold": 2
+   "games_in_window": 0,
+   "games_with_box_or_events": 0,
+   "season_games_loaded": 0,
+   "cards": 0,
+   "candidates_over_threshold": 0
   },
   "cbb": {
-   "games_in_window": 328,
-   "games_with_box_or_events": 328,
-   "season_games_loaded": 2159,
+   "games_in_window": 309,
+   "games_with_box_or_events": 309,
+   "season_games_loaded": 2261,
    "cards": 2,
-   "candidates_over_threshold": 52
+   "candidates_over_threshold": 42
   },
   "soccer": {
-   "games_in_window": 201,
-   "games_with_box_or_events": 201,
-   "season_games_loaded": 216,
+   "games_in_window": 182,
+   "games_with_box_or_events": 182,
+   "season_games_loaded": 250,
    "cards": 0,
-   "candidates_over_threshold": 5
+   "candidates_over_threshold": 3
   }
  },
  "cards": [
@@ -100,11 +100,11 @@
      "21"
     ]
    },
-   "rare": "Top 0.0% of 197,000 player-periods since Oct 2023 in our data (time a player outscored the other team in a quarter with 20+ points)",
+   "rare": "Top 0.0% of 197,394 player-periods since Oct 2023 in our data (time a player outscored the other team in a quarter with 20+ points)",
    "scope": "history",
    "wildness": 99.99,
    "k": 28,
-   "n": 197000,
+   "n": 197394,
    "id": "ws-nba-contrast-401937080-1"
   },
   {
@@ -149,11 +149,11 @@
      "2"
     ]
    },
-   "rare": "Top 0.00% of the 89,169 tracked player-games since Mar 2021 in our data (6-point game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.00% of the 89,692 tracked player-games since Mar 2021 in our data (6-point game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.99,
    "k": 4,
-   "n": 89169,
+   "n": 89692,
    "id": "ws-nhl-rare_line-401892879-2"
   },
   {
@@ -204,11 +204,11 @@
      "28"
     ]
    },
-   "rare": "Top 0.0% of 87,075 player-games since Oct 2023 in our data (54+ point game)",
+   "rare": "Top 0.0% of 87,252 player-games since Oct 2023 in our data (54+ point game)",
    "scope": "history",
    "wildness": 99.97,
    "k": 26,
-   "n": 87075,
+   "n": 87252,
    "id": "ws-nba-rare_line-401937104-3"
   },
   {
@@ -255,11 +255,11 @@
      "14"
     ]
    },
-   "rare": "Top 0.05% of the 9,937 tracked player-games since Dec 2016 in our data (219+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.05% of the 9,950 tracked player-games since Dec 2016 in our data (219+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.95,
    "k": 5,
-   "n": 9937,
+   "n": 9950,
    "id": "ws-nfl-rare_line-401873106-4"
   },
   {
@@ -306,11 +306,11 @@
      "28"
     ]
    },
-   "rare": "Top 0.1% of 87,075 player-games since Oct 2023 in our data (game with 35+ points and 15+ rebounds)",
+   "rare": "Top 0.1% of 87,252 player-games since Oct 2023 in our data (game with 35+ points and 15+ rebounds)",
    "scope": "history",
    "wildness": 99.92,
    "k": 72,
-   "n": 87075,
+   "n": 87252,
    "id": "ws-nba-rare_line-401937099-5"
   },
   {
@@ -361,11 +361,11 @@
      "33"
     ]
    },
-   "rare": "Top 0.1% of 87,075 player-games since Oct 2023 in our data (6+ steal game)",
+   "rare": "Top 0.1% of 87,252 player-games since Oct 2023 in our data (6+ steal game)",
    "scope": "history",
    "wildness": 99.9,
    "k": 91,
-   "n": 87075,
+   "n": 87252,
    "id": "ws-nba-defense-401937115-6"
   },
   {
@@ -416,11 +416,11 @@
      "25"
     ]
    },
-   "rare": "Top 0.1% of 87,075 player-games since Oct 2023 in our data (6+ steal game)",
+   "rare": "Top 0.1% of 87,252 player-games since Oct 2023 in our data (6+ steal game)",
    "scope": "history",
    "wildness": 99.9,
    "k": 91,
-   "n": 87075,
+   "n": 87252,
    "id": "ws-nba-defense-401937116-7"
   },
   {
@@ -467,11 +467,11 @@
      "10"
     ]
    },
-   "rare": "Top 0.16% of the 9,937 tracked player-games since Dec 2016 in our data (187+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.16% of the 9,950 tracked player-games since Dec 2016 in our data (187+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.84,
    "k": 16,
-   "n": 9937,
+   "n": 9950,
    "id": "ws-nfl-rare_line-401873102-8"
   },
   {
@@ -516,11 +516,11 @@
      "0"
     ]
    },
-   "rare": "Top 0.19% of the 89,169 tracked player-games since Mar 2021 in our data (3-goal game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.19% of the 89,692 tracked player-games since Mar 2021 in our data (3-goal game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.81,
-   "k": 173,
-   "n": 89169,
+   "k": 172,
+   "n": 89692,
    "id": "ws-nhl-rare_line-401892883-9"
   },
   {
@@ -561,65 +561,12 @@
      "0"
     ]
    },
-   "rare": "Top 0.59% of the 6,055 tracked player-games since Oct 2023 in our data (43+ save game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.59% of the 6,094 tracked player-games since Oct 2023 in our data (43+ save game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
-   "wildness": 99.41,
+   "wildness": 99.42,
    "k": 36,
-   "n": 6055,
+   "n": 6094,
    "id": "ws-nhl-goalie-401892886-10"
-  },
-  {
-   "sport": "cfb",
-   "type": "rare_line",
-   "tag": "RARE LINE",
-   "hook": "Owen McCown scores 4 touchdowns",
-   "lines": [
-    {
-     "k": "4",
-     "t": "total touchdowns (3 passing, 1 receiving)"
-    },
-    {
-     "k": "169",
-     "t": "passing yards"
-    },
-    {
-     "k": "68",
-     "t": "receiving yards"
-    }
-   ],
-   "game": {
-    "eid": "401869532",
-    "sport": "cfb",
-    "date_et": "2026-12-05",
-    "date_label": "Sat Dec 5, 2026",
-    "score": "UTSA 39, UNT 38 (OT)",
-    "home": "UTSA",
-    "away": "UNT",
-    "home_score": 39,
-    "away_score": 38,
-    "ot": 1,
-    "so": false,
-    "home_lines": [
-     "7",
-     "7",
-     "7",
-     "10",
-     "8"
-    ],
-    "away_lines": [
-     "7",
-     "3",
-     "18",
-     "3",
-     "7"
-    ]
-   },
-   "rare": "Top 1.40% of the 24,903 tracked player-games since Aug 2022 in our data (4-touchdown game). Tracked players only, so this is a share, not a league-wide count.",
-   "scope": "history",
-   "wildness": 98.6,
-   "k": 348,
-   "n": 24903,
-   "id": "ws-cfb-rare_line-401869532-11"
   },
   {
    "sport": "nhl",
@@ -659,106 +606,59 @@
      "1"
     ]
    },
-   "rare": "Top 2.13% of the 6,055 tracked player-games since Oct 2023 in our data (39+ save game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 2.12% of the 6,094 tracked player-games since Oct 2023 in our data (39+ save game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
-   "wildness": 97.88,
+   "wildness": 97.89,
    "k": 129,
-   "n": 6055,
-   "id": "ws-nhl-goalie-401892899-12"
+   "n": 6094,
+   "id": "ws-nhl-goalie-401892899-11"
   },
   {
    "sport": "cbb",
    "type": "rare_line",
    "tag": "RARE LINE",
-   "hook": "Pace Prosser fills the stat sheet: 25-7-15",
+   "hook": "Motiejus Krivas fills the stat sheet: 26-10-10",
    "lines": [
     {
-     "k": "25-7-15",
+     "k": "26-10-10",
      "t": "points-rebounds-assists"
     },
     {
-     "k": "40",
+     "k": "27",
      "t": "minutes played"
     },
     {
-     "k": "10-of-17",
-     "t": "from the field, 1-of-1 at the line"
+     "k": "8-of-11",
+     "t": "from the field, 10-of-10 at the line"
     }
    ],
    "game": {
-    "eid": "401911266",
+    "eid": "401909746",
     "sport": "cbb",
-    "date_et": "2026-12-09",
-    "date_label": "Wed Dec 9, 2026",
-    "score": "SIE 92, SBU 90",
-    "home": "SIE",
-    "away": "SBU",
-    "home_score": 92,
-    "away_score": 90,
+    "date_et": "2026-12-12",
+    "date_label": "Sat Dec 12, 2026",
+    "score": "ARIZ 132, TNTC 101",
+    "home": "ARIZ",
+    "away": "TNTC",
+    "home_score": 132,
+    "away_score": 101,
     "ot": 0,
     "so": false,
     "home_lines": [
-     "36",
-     "56"
+     "71",
+     "61"
     ],
     "away_lines": [
-     "44",
-     "46"
+     "41",
+     "60"
     ]
    },
-   "rare": "First 15+ assist game of the 2026-27 season so far (7,185 player-games compared since Dec 5, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First game with 25+ points and 10+ rebounds and 10+ assists of the 2026-27 season so far (6,830 player-games compared since Dec 6, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 7185,
-   "id": "ws-cbb-rare_line-401911266-13"
-  },
-  {
-   "sport": "cbb",
-   "type": "contrast",
-   "tag": "CONTRAST",
-   "hook": "Mercy Miller outscores TXST by himself in the 2nd half: 28-26",
-   "lines": [
-    {
-     "k": "28",
-     "t": "points in the 2nd half by Mercy Miller"
-    },
-    {
-     "k": "26",
-     "t": "points for TXST as a whole team in the 2nd half"
-    },
-    {
-     "k": "36",
-     "t": "points in the game for him"
-    }
-   ],
-   "game": {
-    "eid": "401925704",
-    "sport": "cbb",
-    "date_et": "2026-12-05",
-    "date_label": "Sat Dec 5, 2026",
-    "score": "HOU 73, TXST 51",
-    "home": "HOU",
-    "away": "TXST",
-    "home_score": 73,
-    "away_score": 51,
-    "ot": 0,
-    "so": false,
-    "home_lines": [
-     "26",
-     "47"
-    ],
-    "away_lines": [
-     "25",
-     "26"
-    ]
-   },
-   "rare": "First time a player outscored the other team in a half with 28+ points of the 2026-27 season so far (8,823 player-periods compared since Dec 5, 2026). Earlier seasons are not in this comparison, so this is not a record.",
-   "scope": "season",
-   "wildness": null,
-   "k": 1,
-   "n": 8823,
-   "id": "ws-cbb-contrast-401925704-14"
+   "n": 6830,
+   "id": "ws-cbb-rare_line-401909746-12"
   },
   {
    "sport": "nba",
@@ -808,21 +708,21 @@
      "33"
     ]
    },
-   "rare": "First streak of 12+ straight games with 25+ points of the 2026-27 season so far (373 streaks compared since Oct 20, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First streak of 12+ straight games with 25+ points of the 2026-27 season so far (385 streaks compared since Oct 20, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 373,
-   "id": "ws-nba-streak-401937101-15"
+   "n": 385,
+   "id": "ws-nba-streak-401937101-13"
   },
   {
    "sport": "nhl",
    "type": "win_streak",
    "tag": "TEAM RUN",
-   "hook": "New Jersey Devils have won 9 straight",
+   "hook": "New Jersey Devils have won 10 straight",
    "lines": [
     {
-     "k": "9",
+     "k": "10",
      "t": "straight wins, still active"
     },
     {
@@ -830,39 +730,39 @@
      "t": "range of winning margins in the run"
     },
     {
-     "k": "9",
-     "t": "games, Nov 23 to Dec 9 (ET)"
+     "k": "10",
+     "t": "games, Nov 23 to Dec 12 (ET)"
     }
    ],
    "game": {
-    "eid": "401892891",
+    "eid": "401892909",
     "sport": "nhl",
-    "date_et": "2026-12-09",
-    "date_label": "Wed Dec 9, 2026",
-    "score": "NJ 7, DET 1",
-    "home": "NJ",
-    "away": "DET",
-    "home_score": 7,
-    "away_score": 1,
+    "date_et": "2026-12-12",
+    "date_label": "Sat Dec 12, 2026",
+    "score": "NJ 5, BOS 3",
+    "home": "BOS",
+    "away": "NJ",
+    "home_score": 3,
+    "away_score": 5,
     "ot": 0,
     "so": false,
     "home_lines": [
-     "4",
-     "2",
+     "1",
+     "1",
      "1"
     ],
     "away_lines": [
-     "1",
-     "0",
+     "2",
+     "3",
      "0"
     ]
    },
-   "rare": "First win streak of 9+ of the 2026-27 season so far (257 win streaks compared since Sep 29, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First win streak of 10+ of the 2026-27 season so far (263 win streaks compared since Sep 29, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 257,
-   "id": "ws-nhl-win_streak-401892891-16"
+   "n": 263,
+   "id": "ws-nhl-win_streak-401892909-14"
   },
   {
    "sport": "nfl",
@@ -913,7 +813,54 @@
    "wildness": null,
    "k": 2,
    "n": 565,
-   "id": "ws-nfl-streak-401873095-17"
+   "id": "ws-nfl-streak-401873095-15"
+  },
+  {
+   "sport": "cbb",
+   "type": "comeback",
+   "tag": "COMEBACK",
+   "hook": "Southeast Missouri State Redhawks storm back from 17 down",
+   "lines": [
+    {
+     "k": "17",
+     "t": "points is the biggest hole SEMO climbed out of (down 52-35 in the 2nd half)"
+    },
+    {
+     "k": "1",
+     "t": "point final margin"
+    },
+    {
+     "k": "13",
+     "t": "points behind after the 1st half"
+    }
+   ],
+   "game": {
+    "eid": "401921014",
+    "sport": "cbb",
+    "date_et": "2026-12-12",
+    "date_label": "Sat Dec 12, 2026",
+    "score": "SEMO 67, KC 66",
+    "home": "SEMO",
+    "away": "KC",
+    "home_score": 67,
+    "away_score": 66,
+    "ot": 0,
+    "so": false,
+    "home_lines": [
+     "31",
+     "36"
+    ],
+    "away_lines": [
+     "44",
+     "22"
+    ]
+   },
+   "rare": "One of 2 comebacks from 17+ points down in the 2026-27 season so far (307 games compared since Dec 6, 2026). Earlier seasons are not in this comparison.",
+   "scope": "season",
+   "wildness": null,
+   "k": 2,
+   "n": 307,
+   "id": "ws-cbb-comeback-401921014-16"
   }
  ]
 }
