@@ -7345,7 +7345,13 @@
    "source_url": "https://x.com/CodyBrownBets/status/2131770012268421274",
    "posted_at": "2026-12-12T15:15:51Z",
    "ticket": "BB1212",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 39.0,
+   "result": "win",
+   "final": {
+    "PHX": 119.0,
+    "MIN": 131.0
+   }
   },
   {
    "week": 14,
@@ -7370,17 +7376,23 @@
    "source_url": "https://x.com/CodyBrownBets/status/2131755101752816121",
    "posted_at": "2026-12-12T14:16:37Z",
    "ticket": "XMASL3",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 25.0,
+   "result": "win",
+   "final": {
+    "PHI": 100.0,
+    "ORL": 118.0
+   }
   }
  ],
  "record": {
   "straight": {
    "overall": {
-    "w": 10,
+    "w": 12,
     "l": 5,
     "p": 1,
-    "units": 1.03,
-    "units_n": 16
+    "units": 2.21,
+    "units_n": 18
    },
    "nfl": {
     "w": 4,
@@ -7397,11 +7409,11 @@
     "units_n": 0
    },
    "nba": {
-    "w": 6,
+    "w": 8,
     "l": 1,
     "p": 1,
-    "units": 2.66,
-    "units_n": 8
+    "units": 3.83,
+    "units_n": 10
    },
    "ncaaf": {
     "w": 0,
@@ -7449,11 +7461,11 @@
    }
   },
   "overall": {
-   "w": 10,
+   "w": 12,
    "l": 5,
    "p": 1,
-   "units": 1.03,
-   "units_n": 16
+   "units": 2.21,
+   "units_n": 18
   },
   "nfl": {
    "w": 4,
@@ -7470,11 +7482,11 @@
    "units_n": 0
   },
   "nba": {
-   "w": 6,
+   "w": 8,
    "l": 1,
    "p": 1,
-   "units": 2.66,
-   "units_n": 8
+   "units": 3.83,
+   "units_n": 10
   },
   "ncaaf": {
    "w": 0,
@@ -7484,19 +7496,19 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 17,
+   "w": 19,
    "l": 50,
    "p": 1,
-   "units": -33.58,
-   "units_n": 68
+   "units": -32.4,
+   "units_n": 70
   },
   "categories": {
    "best": {
-    "w": 10,
+    "w": 12,
     "l": 5,
     "p": 1,
-    "units": 1.03,
-    "units_n": 16
+    "units": 2.21,
+    "units_n": 18
    },
    "parlays": {
     "w": 7,
@@ -7513,7 +7525,7 @@
    "units": -3.24,
    "units_n": 227
   },
-  "pending": 6,
+  "pending": 4,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
