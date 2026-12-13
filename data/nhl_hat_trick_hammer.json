@@ -2,7 +2,7 @@
  "feature": "Hat-Trick Hammer",
  "sport": "NHL",
  "preview": false,
- "updated": "2026-12-13T15:24:49+00:00",
+ "updated": "2026-12-13T22:19:57+00:00",
  "slate": "2026-12-13",
  "hurdle": "3+ goals in the game (regulation and overtime; shootout goals do not count)",
  "probability_label": "Research estimate - not calibrated, no graded record",
@@ -107,22 +107,12 @@
  },
  "runners_up": [
   {
-   "name": "Andrei Svechnikov",
-   "team": "CAR",
-   "est_p3": 0.0124
-  },
-  {
    "name": "Auston Matthews",
    "team": "TOR",
    "est_p3": 0.0114
-  },
-  {
-   "name": "Seth Jarvis",
-   "team": "CAR",
-   "est_p3": 0.011
   }
  ],
- "n_checked": 189,
+ "n_checked": 144,
  "record_stats": {
   "graded": 30,
   "hits": 0,
