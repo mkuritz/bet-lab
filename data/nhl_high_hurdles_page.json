@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T22:42:38+00:00",
+"updated": "2026-12-14T22:57:01+00:00",
 "slate": "2026-12-14",
 "players": [
 {
@@ -3994,7 +3994,7 @@
 "team_stats": "2026-12-14T22:01:31+00:00"
 },
 "why": "Macklin Celebrini has two or more goals in 3% of 34 games this season and 0% of his last 10 (10% last season). He reached 1+ goal (one short of the line or better) in 43% of his last 40, on 20.8 minutes a night over the last 10 and 3.7 shots a game, with a spot on power-play unit 1. VAN allows 3.77 goals a game to forwards (#1 of 32, 1 = most). Projected goalie Leevi Meril\u00e4inen is at a 0.866 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 }
 ],
 "record": {
