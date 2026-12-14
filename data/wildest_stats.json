@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13T08:01:58-05:00",
- "asof": "2026-12-13",
+ "generated_at": "2026-12-14T08:01:21-05:00",
+ "asof": "2026-12-14",
  "window": {
-  "from": "2026-12-06",
-  "to": "2026-12-12",
+  "from": "2026-12-07",
+  "to": "2026-12-13",
   "tz": "America/New_York"
  },
  "min_wildness": 95.0,
@@ -13,25 +13,25 @@
  },
  "coverage": {
   "nba": {
-   "games_in_window": 35,
-   "games_with_box_or_events": 35,
-   "season_games_loaded": 364,
-   "cards": 6,
+   "games_in_window": 34,
+   "games_with_box_or_events": 34,
+   "season_games_loaded": 370,
+   "cards": 5,
    "candidates_over_threshold": 10
   },
   "nfl": {
-   "games_in_window": 14,
-   "games_with_box_or_events": 14,
-   "season_games_loaded": 194,
+   "games_in_window": 15,
+   "games_with_box_or_events": 15,
+   "season_games_loaded": 207,
    "cards": 3,
-   "candidates_over_threshold": 15
+   "candidates_over_threshold": 16
   },
   "nhl": {
-   "games_in_window": 51,
-   "games_with_box_or_events": 51,
-   "season_games_loaded": 526,
+   "games_in_window": 49,
+   "games_with_box_or_events": 49,
+   "season_games_loaded": 530,
    "cards": 5,
-   "candidates_over_threshold": 23
+   "candidates_over_threshold": 21
   },
   "cfb": {
    "games_in_window": 0,
@@ -41,18 +41,18 @@
    "candidates_over_threshold": 0
   },
   "cbb": {
-   "games_in_window": 309,
-   "games_with_box_or_events": 309,
-   "season_games_loaded": 2261,
+   "games_in_window": 304,
+   "games_with_box_or_events": 304,
+   "season_games_loaded": 2297,
    "cards": 2,
-   "candidates_over_threshold": 42
+   "candidates_over_threshold": 44
   },
   "soccer": {
    "games_in_window": 182,
    "games_with_box_or_events": 182,
-   "season_games_loaded": 250,
+   "season_games_loaded": 218,
    "cards": 0,
-   "candidates_over_threshold": 3
+   "candidates_over_threshold": 0
   }
  },
  "cards": [
@@ -100,11 +100,11 @@
      "21"
     ]
    },
-   "rare": "Top 0.0% of 197,394 player-periods since Oct 2023 in our data (time a player outscored the other team in a quarter with 20+ points)",
+   "rare": "Top 0.0% of 197,680 player-periods since Oct 2023 in our data (time a player outscored the other team in a quarter with 20+ points)",
    "scope": "history",
    "wildness": 99.99,
    "k": 28,
-   "n": 197394,
+   "n": 197680,
    "id": "ws-nba-contrast-401937080-1"
   },
   {
@@ -149,12 +149,65 @@
      "2"
     ]
    },
-   "rare": "Top 0.00% of the 89,692 tracked player-games since Mar 2021 in our data (6-point game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.00% of the 89,877 tracked player-games since Mar 2021 in our data (6-point game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.99,
    "k": 4,
-   "n": 89692,
+   "n": 89877,
    "id": "ws-nhl-rare_line-401892879-2"
+  },
+  {
+   "sport": "nba",
+   "type": "rare_line",
+   "tag": "RARE LINE",
+   "hook": "Victor Wembanyama posts a rare 46-15-8 line",
+   "lines": [
+    {
+     "k": "46-15-8",
+     "t": "points-rebounds-assists"
+    },
+    {
+     "k": "39",
+     "t": "minutes played"
+    },
+    {
+     "k": "18-35",
+     "t": "from the field, 8-of-9 at the line"
+    }
+   ],
+   "game": {
+    "eid": "401910102",
+    "sport": "nba",
+    "date_et": "2026-12-13",
+    "date_label": "Sun Dec 13, 2026",
+    "score": "SA 111, LAC 106 (OT)",
+    "home": "SA",
+    "away": "LAC",
+    "home_score": 111,
+    "away_score": 106,
+    "ot": 1,
+    "so": false,
+    "home_lines": [
+     "15",
+     "29",
+     "26",
+     "27",
+     "14"
+    ],
+    "away_lines": [
+     "36",
+     "26",
+     "15",
+     "20",
+     "9"
+    ]
+   },
+   "rare": "Only 11 games with 45+ points and 15+ rebounds in our data since Oct 2023; the one before was Sat Nov 21, 2026 (87,378 player-games)",
+   "scope": "history",
+   "wildness": 99.99,
+   "k": 11,
+   "n": 87378,
+   "id": "ws-nba-rare_line-401910102-3"
   },
   {
    "sport": "nba",
@@ -204,114 +257,12 @@
      "28"
     ]
    },
-   "rare": "Top 0.0% of 87,252 player-games since Oct 2023 in our data (54+ point game)",
+   "rare": "Top 0.0% of 87,378 player-games since Oct 2023 in our data (54+ point game)",
    "scope": "history",
    "wildness": 99.97,
    "k": 26,
-   "n": 87252,
-   "id": "ws-nba-rare_line-401937104-3"
-  },
-  {
-   "sport": "nfl",
-   "type": "rare_line",
-   "tag": "RARE LINE",
-   "hook": "Justin Jefferson goes off for 219 receiving yards",
-   "lines": [
-    {
-     "k": "219",
-     "t": "receiving yards on 13 catches"
-    },
-    {
-     "k": "16.8",
-     "t": "yards per catch"
-    },
-    {
-     "k": "1",
-     "t": "receiving touchdown"
-    }
-   ],
-   "game": {
-    "eid": "401873106",
-    "sport": "nfl",
-    "date_et": "2026-12-06",
-    "date_label": "Sun Dec 6, 2026",
-    "score": "MIN 30, CAR 17",
-    "home": "MIN",
-    "away": "CAR",
-    "home_score": 30,
-    "away_score": 17,
-    "ot": 0,
-    "so": false,
-    "home_lines": [
-     "10",
-     "10",
-     "7",
-     "3"
-    ],
-    "away_lines": [
-     "0",
-     "0",
-     "3",
-     "14"
-    ]
-   },
-   "rare": "Top 0.05% of the 9,950 tracked player-games since Dec 2016 in our data (219+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
-   "scope": "history",
-   "wildness": 99.95,
-   "k": 5,
-   "n": 9950,
-   "id": "ws-nfl-rare_line-401873106-4"
-  },
-  {
-   "sport": "nba",
-   "type": "rare_line",
-   "tag": "RARE LINE",
-   "hook": "Anthony Davis posts a rare 37-16-4 line",
-   "lines": [
-    {
-     "k": "37-16-4",
-     "t": "points-rebounds-assists"
-    },
-    {
-     "k": "40",
-     "t": "minutes played"
-    },
-    {
-     "k": "14-23",
-     "t": "from the field, 9-of-13 at the line"
-    }
-   ],
-   "game": {
-    "eid": "401937099",
-    "sport": "nba",
-    "date_et": "2026-12-06",
-    "date_label": "Sun Dec 6, 2026",
-    "score": "WSH 115, NY 112",
-    "home": "NY",
-    "away": "WSH",
-    "home_score": 112,
-    "away_score": 115,
-    "ot": 0,
-    "so": false,
-    "home_lines": [
-     "25",
-     "31",
-     "27",
-     "29"
-    ],
-    "away_lines": [
-     "29",
-     "26",
-     "32",
-     "28"
-    ]
-   },
-   "rare": "Top 0.1% of 87,252 player-games since Oct 2023 in our data (game with 35+ points and 15+ rebounds)",
-   "scope": "history",
-   "wildness": 99.92,
-   "k": 72,
-   "n": 87252,
-   "id": "ws-nba-rare_line-401937099-5"
+   "n": 87378,
+   "id": "ws-nba-rare_line-401937104-4"
   },
   {
    "sport": "nba",
@@ -361,12 +312,12 @@
      "33"
     ]
    },
-   "rare": "Top 0.1% of 87,252 player-games since Oct 2023 in our data (6+ steal game)",
+   "rare": "Top 0.1% of 87,378 player-games since Oct 2023 in our data (6+ steal game)",
    "scope": "history",
    "wildness": 99.9,
    "k": 91,
-   "n": 87252,
-   "id": "ws-nba-defense-401937115-6"
+   "n": 87378,
+   "id": "ws-nba-defense-401937115-5"
   },
   {
    "sport": "nba",
@@ -416,63 +367,12 @@
      "25"
     ]
    },
-   "rare": "Top 0.1% of 87,252 player-games since Oct 2023 in our data (6+ steal game)",
+   "rare": "Top 0.1% of 87,378 player-games since Oct 2023 in our data (6+ steal game)",
    "scope": "history",
    "wildness": 99.9,
    "k": 91,
-   "n": 87252,
-   "id": "ws-nba-defense-401937116-7"
-  },
-  {
-   "sport": "nfl",
-   "type": "rare_line",
-   "tag": "RARE LINE",
-   "hook": "Carnell Tate goes off for 187 receiving yards",
-   "lines": [
-    {
-     "k": "187",
-     "t": "receiving yards on 6 catches"
-    },
-    {
-     "k": "31.2",
-     "t": "yards per catch"
-    },
-    {
-     "k": "1",
-     "t": "receiving touchdown"
-    }
-   ],
-   "game": {
-    "eid": "401873102",
-    "sport": "nfl",
-    "date_et": "2026-12-06",
-    "date_label": "Sun Dec 6, 2026",
-    "score": "TEN 27, WSH 20",
-    "home": "TEN",
-    "away": "WSH",
-    "home_score": 27,
-    "away_score": 20,
-    "ot": 0,
-    "so": false,
-    "home_lines": [
-     "10",
-     "3",
-     "7",
-     "7"
-    ],
-    "away_lines": [
-     "0",
-     "3",
-     "7",
-     "10"
-    ]
-   },
-   "rare": "Top 0.16% of the 9,950 tracked player-games since Dec 2016 in our data (187+ yard receiving game). Tracked players only, so this is a share, not a league-wide count.",
-   "scope": "history",
-   "wildness": 99.84,
-   "k": 16,
-   "n": 9950,
-   "id": "ws-nfl-rare_line-401873102-8"
+   "n": 87378,
+   "id": "ws-nba-defense-401937116-6"
   },
   {
    "sport": "nhl",
@@ -516,12 +416,110 @@
      "0"
     ]
    },
-   "rare": "Top 0.19% of the 89,692 tracked player-games since Mar 2021 in our data (3-goal game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.19% of the 89,877 tracked player-games since Mar 2021 in our data (3-goal game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.81,
-   "k": 172,
-   "n": 89692,
-   "id": "ws-nhl-rare_line-401892883-9"
+   "k": 173,
+   "n": 89877,
+   "id": "ws-nhl-rare_line-401892883-7"
+  },
+  {
+   "sport": "nfl",
+   "type": "rare_line",
+   "tag": "RARE LINE",
+   "hook": "Sam Darnold scores 5 touchdowns",
+   "lines": [
+    {
+     "k": "5",
+     "t": "total touchdowns (5 passing)"
+    },
+    {
+     "k": "234",
+     "t": "passing yards"
+    }
+   ],
+   "game": {
+    "eid": "401873121",
+    "sport": "nfl",
+    "date_et": "2026-12-13",
+    "date_label": "Sun Dec 13, 2026",
+    "score": "SEA 38, NYG 10",
+    "home": "SEA",
+    "away": "NYG",
+    "home_score": 38,
+    "away_score": 10,
+    "ot": 0,
+    "so": false,
+    "home_lines": [
+     "7",
+     "10",
+     "14",
+     "7"
+    ],
+    "away_lines": [
+     "7",
+     "3",
+     "0",
+     "0"
+    ]
+   },
+   "rare": "Top 0.21% of the 13,097 tracked player-games since Dec 2016 in our data (5-touchdown game). Tracked players only, so this is a share, not a league-wide count.",
+   "scope": "history",
+   "wildness": 99.8,
+   "k": 27,
+   "n": 13097,
+   "id": "ws-nfl-rare_line-401873121-8"
+  },
+  {
+   "sport": "nfl",
+   "type": "rare_line",
+   "tag": "RARE LINE",
+   "hook": "Josh Allen scores 5 touchdowns",
+   "lines": [
+    {
+     "k": "5",
+     "t": "total touchdowns (4 passing, 1 rushing)"
+    },
+    {
+     "k": "256",
+     "t": "passing yards"
+    },
+    {
+     "k": "49",
+     "t": "rushing yards"
+    }
+   ],
+   "game": {
+    "eid": "401873122",
+    "sport": "nfl",
+    "date_et": "2026-12-13",
+    "date_label": "Sun Dec 13, 2026",
+    "score": "BUF 40, GB 37",
+    "home": "GB",
+    "away": "BUF",
+    "home_score": 37,
+    "away_score": 40,
+    "ot": 0,
+    "so": false,
+    "home_lines": [
+     "3",
+     "20",
+     "7",
+     "7"
+    ],
+    "away_lines": [
+     "7",
+     "6",
+     "14",
+     "13"
+    ]
+   },
+   "rare": "Top 0.21% of the 13,097 tracked player-games since Dec 2016 in our data (5-touchdown game). Tracked players only, so this is a share, not a league-wide count.",
+   "scope": "history",
+   "wildness": 99.8,
+   "k": 27,
+   "n": 13097,
+   "id": "ws-nfl-rare_line-401873122-9"
   },
   {
    "sport": "nhl",
@@ -561,11 +559,11 @@
      "0"
     ]
    },
-   "rare": "Top 0.59% of the 6,094 tracked player-games since Oct 2023 in our data (43+ save game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.59% of the 6,109 tracked player-games since Oct 2023 in our data (43+ save game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.42,
    "k": 36,
-   "n": 6094,
+   "n": 6109,
    "id": "ws-nhl-goalie-401892886-10"
   },
   {
@@ -606,11 +604,11 @@
      "1"
     ]
    },
-   "rare": "Top 2.12% of the 6,094 tracked player-games since Oct 2023 in our data (39+ save game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 2.11% of the 6,109 tracked player-games since Oct 2023 in our data (39+ save game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
-   "wildness": 97.89,
+   "wildness": 97.9,
    "k": 129,
-   "n": 6094,
+   "n": 6109,
    "id": "ws-nhl-goalie-401892899-11"
   },
   {
@@ -653,67 +651,65 @@
      "60"
     ]
    },
-   "rare": "First game with 25+ points and 10+ rebounds and 10+ assists of the 2026-27 season so far (6,830 player-games compared since Dec 6, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First game with 25+ points and 10+ rebounds and 10+ assists of the 2026-27 season so far (6,748 player-games compared since Dec 7, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 6830,
+   "n": 6748,
    "id": "ws-cbb-rare_line-401909746-12"
   },
   {
-   "sport": "nba",
-   "type": "streak",
-   "tag": "STREAK",
-   "hook": "Luka Doncic: 12 straight games with 25+ points",
+   "sport": "cbb",
+   "type": "comeback",
+   "tag": "COMEBACK",
+   "hook": "Grambling Tigers win after trailing by 8 inside the last 3:00",
    "lines": [
     {
-     "k": "12",
-     "t": "straight games with 25+ points"
+     "k": "10",
+     "t": "points is the biggest hole GRAM climbed out of (down 70-60 in the 2nd half)"
     },
     {
-     "k": "392",
-     "t": "points in the run (32.7 per game)"
+     "k": "8",
+     "t": "points down inside the last 3:00 of regulation"
     },
     {
-     "k": "45",
-     "t": "points in the best game of the run"
+     "k": "1",
+     "t": "point final margin after overtime"
     },
     {
-     "k": "12",
-     "t": "games, Nov 9 to Dec 6 (ET)"
+     "k": "2",
+     "t": "points behind after the 1st half"
     }
    ],
    "game": {
-    "eid": "401937101",
-    "sport": "nba",
-    "date_et": "2026-12-06",
-    "date_label": "Sun Dec 6, 2026",
-    "score": "LAL 117, OKC 113",
-    "home": "OKC",
-    "away": "LAL",
-    "home_score": 113,
-    "away_score": 117,
-    "ot": 0,
+    "eid": "401925053",
+    "sport": "cbb",
+    "date_et": "2026-12-13",
+    "date_label": "Sun Dec 13, 2026",
+    "score": "GRAM 81, NOLA 80 (OT)",
+    "home": "GRAM",
+    "away": "NOLA",
+    "home_score": 81,
+    "away_score": 80,
+    "ot": 1,
     "so": false,
     "home_lines": [
+     "37",
      "38",
-     "20",
-     "28",
-     "27"
+     "6"
     ],
     "away_lines": [
-     "34",
-     "27",
-     "23",
-     "33"
+     "39",
+     "36",
+     "5"
     ]
    },
-   "rare": "First streak of 12+ straight games with 25+ points of the 2026-27 season so far (385 streaks compared since Oct 20, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First win after trailing by 8+ points in the last 3 minutes of the 2026-27 season so far (302 games compared since Dec 7, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 385,
-   "id": "ws-nba-streak-401937101-13"
+   "n": 302,
+   "id": "ws-cbb-comeback-401925053-13"
   },
   {
    "sport": "nhl",
@@ -757,110 +753,63 @@
      "0"
     ]
    },
-   "rare": "First win streak of 10+ of the 2026-27 season so far (263 win streaks compared since Sep 29, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First win streak of 10+ of the 2026-27 season so far (265 win streaks compared since Sep 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 263,
+   "n": 265,
    "id": "ws-nhl-win_streak-401892909-14"
   },
   {
    "sport": "nfl",
-   "type": "streak",
-   "tag": "STREAK",
-   "hook": "Christian McCaffrey: 11 straight games with a rushing or receiving touchdown",
+   "type": "win_streak",
+   "tag": "TEAM RUN",
+   "hook": "Chicago Bears have won 8 straight",
    "lines": [
     {
-     "k": "11",
-     "t": "straight games with a rushing or receiving touchdown"
+     "k": "8",
+     "t": "straight wins, still active"
     },
     {
-     "k": "16",
-     "t": "touchdowns in the run"
+     "k": "3-18",
+     "t": "range of winning margins in the run"
     },
     {
-     "k": "11",
-     "t": "games, Sep 20 to Dec 6 (ET); still active"
+     "k": "8",
+     "t": "games, Oct 18 to Dec 13 (ET)"
     }
    ],
    "game": {
-    "eid": "401873095",
+    "eid": "401873111",
     "sport": "nfl",
-    "date_et": "2026-12-06",
-    "date_label": "Sun Dec 6, 2026",
-    "score": "SF 33, NYG 23",
-    "home": "NYG",
-    "away": "SF",
+    "date_et": "2026-12-13",
+    "date_label": "Sun Dec 13, 2026",
+    "score": "CHI 29, MIA 23",
+    "home": "MIA",
+    "away": "CHI",
     "home_score": 23,
-    "away_score": 33,
+    "away_score": 29,
     "ot": 0,
     "so": false,
     "home_lines": [
-     "10",
-     "6",
-     "0",
-     "7"
-    ],
-    "away_lines": [
-     "6",
-     "14",
      "3",
-     "10"
-    ]
-   },
-   "rare": "One of 2 streaks of 11+ straight games with a rushing or receiving touchdown in the 2026-27 season so far (565 streaks compared since Sep 2026). Earlier seasons are not in this comparison.",
-   "scope": "season",
-   "wildness": null,
-   "k": 2,
-   "n": 565,
-   "id": "ws-nfl-streak-401873095-15"
-  },
-  {
-   "sport": "cbb",
-   "type": "comeback",
-   "tag": "COMEBACK",
-   "hook": "Southeast Missouri State Redhawks storm back from 17 down",
-   "lines": [
-    {
-     "k": "17",
-     "t": "points is the biggest hole SEMO climbed out of (down 52-35 in the 2nd half)"
-    },
-    {
-     "k": "1",
-     "t": "point final margin"
-    },
-    {
-     "k": "13",
-     "t": "points behind after the 1st half"
-    }
-   ],
-   "game": {
-    "eid": "401921014",
-    "sport": "cbb",
-    "date_et": "2026-12-12",
-    "date_label": "Sat Dec 12, 2026",
-    "score": "SEMO 67, KC 66",
-    "home": "SEMO",
-    "away": "KC",
-    "home_score": 67,
-    "away_score": 66,
-    "ot": 0,
-    "so": false,
-    "home_lines": [
-     "31",
-     "36"
+     "10",
+     "7",
+     "3"
     ],
     "away_lines": [
-     "44",
-     "22"
+     "10",
+     "9",
+     "7",
+     "3"
     ]
    },
-   "rare": "One of 2 comebacks from 17+ points down in the 2026-27 season so far (307 games compared since Dec 6, 2026). Earlier seasons are not in this comparison.",
+   "rare": "First win streak of 8+ of the 2026-27 season so far (103 win streaks compared since Sep 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
-   "k": 2,
-   "n": 307,
-   "id": "ws-cbb-comeback-401921014-16"
+   "k": 1,
+   "n": 103,
+   "id": "ws-nfl-win_streak-401873111-15"
   }
  ]
 }
