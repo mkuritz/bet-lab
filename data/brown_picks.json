@@ -7124,7 +7124,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -160,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "BAL": 32.0,
+      "TB": 33.0
+     }
     },
     {
      "desc": "RJ Harvey Anytime TD (DEN @ NYJ)",
@@ -7138,7 +7144,13 @@
      "side": "over",
      "line": 0.5,
      "odds": 330,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "NYJ": 22.0,
+      "DEN": 24.0
+     }
     },
     {
      "desc": "Cam Ward Anytime TD (TEN @ DET)",
@@ -7152,7 +7164,13 @@
      "side": "over",
      "line": 0.5,
      "odds": 480,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "DET": 31.0,
+      "TEN": 24.0
+     }
     },
     {
      "desc": "Christian McCaffrey Anytime TD (LAR @ SF)",
@@ -7166,7 +7184,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -180,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "SF": 27.0,
+      "LAR": 12.0
+     }
     },
     {
      "desc": "Jameis Winston Anytime TD (NYG @ SEA)",
@@ -7180,7 +7204,13 @@
      "side": "over",
      "line": 0.5,
      "odds": 490,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "SEA": 38.0,
+      "NYG": 10.0
+     }
     },
     {
      "desc": "James Cook Anytime TD (BUF @ GB)",
@@ -7198,10 +7228,17 @@
     }
    ],
    "legs_total": 6,
-   "legs_graded": 0,
+   "legs_graded": 5,
    "legs_hit": 0,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Bucky Irving Anytime TD (TB @ BAL)",
+    "RJ Harvey Anytime TD (DEN @ NYJ)",
+    "Cam Ward Anytime TD (TEN @ DET)",
+    "Christian McCaffrey Anytime TD (LAR @ SF)",
+    "Jameis Winston Anytime TD (NYG @ SEA)"
+   ],
+   "result": "loss"
   },
   {
    "week": 14,
@@ -7232,7 +7269,13 @@
      "side": "over",
      "line": 249.5,
      "odds": -273,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 286.0,
+     "result": "win",
+     "final": {
+      "DET": 31.0,
+      "TEN": 24.0
+     }
     },
     {
      "desc": "Dalton Schultz 10+ Receiving Yards (HOU @ WSH)",
@@ -7246,7 +7289,13 @@
      "side": "over",
      "line": 9.5,
      "odds": -353,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 31.0,
+     "result": "win",
+     "final": {
+      "WSH": 22.0,
+      "HOU": 19.0
+     }
     },
     {
      "desc": "Travis Kelce 30+ Receiving Yards (KC @ CIN)",
@@ -7260,7 +7309,13 @@
      "side": "over",
      "line": 29.5,
      "odds": -312,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 100.0,
+     "result": "win",
+     "final": {
+      "CIN": 30.0,
+      "KC": 20.0
+     }
     },
     {
      "desc": "Brock Bowers 50+ Receiving Yards (LAC @ LV)",
@@ -7274,7 +7329,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -242,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 55.0,
+     "result": "win",
+     "final": {
+      "LV": 18.0,
+      "LAC": 41.0
+     }
     },
     {
      "desc": "Christian McCaffrey 3+ Receptions (LAR @ SF)",
@@ -7288,14 +7349,21 @@
      "side": "over",
      "line": 2.5,
      "odds": -403,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 3.0,
+     "result": "win",
+     "final": {
+      "SF": 27.0,
+      "LAR": 12.0
+     }
     }
    ],
    "legs_total": 5,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 5,
+   "legs_hit": 5,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [],
+   "result": "win"
   },
   {
    "week": 14,
@@ -7320,7 +7388,13 @@
    "source_url": "https://x.com/CodyBrownBets/status/2131887167609721071",
    "posted_at": "2026-12-12T23:01:23Z",
    "ticket": "W14BB",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 92.0,
+   "result": "win",
+   "final": {
+    "DET": 31.0,
+    "TEN": 24.0
+   }
   },
   {
    "week": 14,
@@ -7407,7 +7481,13 @@
    "source_url": "https://x.com/CodyBrownBets/status/2132123566996852946",
    "posted_at": "2026-12-13T14:40:45Z",
    "ticket": "XMASL4",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 52.0,
+   "result": "win",
+   "final": {
+    "LV": 18.0,
+    "LAC": 41.0
+   }
   },
   {
    "week": 14,
@@ -7440,7 +7520,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -192,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "win",
+     "final": {
+      "MIA": 23.0,
+      "CHI": 29.0
+     }
     },
     {
      "desc": "Omarion Hampton Anytime TD (LAC @ LV)",
@@ -7454,7 +7540,13 @@
      "side": "over",
      "line": 0.5,
      "odds": 125,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "win",
+     "final": {
+      "LV": 18.0,
+      "LAC": 41.0
+     }
     },
     {
      "desc": "Zach Charbonnet Anytime TD (NYG @ SEA)",
@@ -7468,14 +7560,21 @@
      "side": "over",
      "line": 0.5,
      "odds": -123,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "win",
+     "final": {
+      "SEA": 38.0,
+      "NYG": 10.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 3,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [],
+   "result": "win"
   },
   {
    "week": 14,
@@ -7507,7 +7606,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -215,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 83.0,
+     "result": "win",
+     "final": {
+      "WSH": 22.0,
+      "HOU": 19.0
+     }
     },
     {
      "desc": "Carnell Tate 50+ Receiving Yards (TEN @ DET)",
@@ -7521,7 +7626,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -400,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 112.0,
+     "result": "win",
+     "final": {
+      "DET": 31.0,
+      "TEN": 24.0
+     }
     },
     {
      "desc": "DeVonta Smith 50+ Receiving Yards (IND @ PHI)",
@@ -7535,31 +7646,40 @@
      "side": "over",
      "line": 49.5,
      "odds": -280,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "PHI": 0.0,
+      "IND": 27.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 2,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "DeVonta Smith 50+ Receiving Yards (IND @ PHI)"
+   ],
+   "result": "loss"
   }
  ],
  "record": {
   "straight": {
    "overall": {
-    "w": 12,
+    "w": 14,
     "l": 5,
     "p": 1,
-    "units": 2.21,
-    "units_n": 18
+    "units": 3.39,
+    "units_n": 20
    },
    "nfl": {
-    "w": 4,
+    "w": 6,
     "l": 4,
     "p": 0,
-    "units": -1.62,
-    "units_n": 8
+    "units": -0.44,
+    "units_n": 10
    },
    "mlb": {
     "w": 0,
@@ -7585,18 +7705,18 @@
   },
   "parlay": {
    "overall": {
-    "w": 7,
-    "l": 45,
+    "w": 9,
+    "l": 47,
     "p": 0,
-    "units": -34.61,
-    "units_n": 52
+    "units": -29.55,
+    "units_n": 56
    },
    "nfl": {
-    "w": 5,
-    "l": 28,
+    "w": 7,
+    "l": 30,
     "p": 0,
-    "units": -19.52,
-    "units_n": 33
+    "units": -14.46,
+    "units_n": 37
    },
    "mlb": {
     "w": 0,
@@ -7621,18 +7741,18 @@
    }
   },
   "overall": {
-   "w": 12,
+   "w": 14,
    "l": 5,
    "p": 1,
-   "units": 2.21,
-   "units_n": 18
+   "units": 3.39,
+   "units_n": 20
   },
   "nfl": {
-   "w": 4,
+   "w": 6,
    "l": 4,
    "p": 0,
-   "units": -1.62,
-   "units_n": 8
+   "units": -0.44,
+   "units_n": 10
   },
   "mlb": {
    "w": 0,
@@ -7656,36 +7776,36 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 19,
-   "l": 50,
+   "w": 23,
+   "l": 52,
    "p": 1,
-   "units": -32.4,
-   "units_n": 70
+   "units": -26.16,
+   "units_n": 76
   },
   "categories": {
    "best": {
-    "w": 12,
+    "w": 14,
     "l": 5,
     "p": 1,
-    "units": 2.21,
-    "units_n": 18
+    "units": 3.39,
+    "units_n": 20
    },
    "parlays": {
-    "w": 7,
-    "l": 45,
+    "w": 9,
+    "l": 47,
     "p": 0,
-    "units": -34.61,
-    "units_n": 52
+    "units": -29.55,
+    "units_n": 56
    }
   },
   "parlay_legs": {
-   "w": 156,
-   "l": 71,
+   "w": 166,
+   "l": 77,
    "p": 0,
-   "units": -3.24,
-   "units_n": 227
+   "units": -4.31,
+   "units_n": 243
   },
-  "pending": 7,
+  "pending": 1,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
