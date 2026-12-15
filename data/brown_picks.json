@@ -7778,7 +7778,12 @@
    "source_label": "X post",
    "posted_at": "2026-12-14T14:50:01Z",
    "ticket": "XMASL5",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "result": "win",
+   "final": {
+    "CHI": 120.0,
+    "MIA": 125.0
+   }
   },
   {
    "id": "cb-w14-mnfsgp-1214",
@@ -7811,7 +7816,13 @@
      "side": "over",
      "line": 39.5,
      "odds": -218,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 88.0,
+     "result": "win",
+     "final": {
+      "JAX": 27.0,
+      "PIT": 9.0
+     }
     },
     {
      "desc": "Jaylen Warren 40+ Rushing Yards (PIT @ JAX)",
@@ -7825,7 +7836,13 @@
      "side": "over",
      "line": 39.5,
      "odds": -471,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 42.0,
+     "result": "win",
+     "final": {
+      "JAX": 27.0,
+      "PIT": 9.0
+     }
     },
     {
      "desc": "Trevor Lawrence 10+ Rushing Yards (PIT @ JAX)",
@@ -7839,24 +7856,33 @@
      "side": "over",
      "line": 9.5,
      "odds": 368,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 2.0,
+     "result": "loss",
+     "final": {
+      "JAX": 27.0,
+      "PIT": 9.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 2,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Trevor Lawrence 10+ Rushing Yards (PIT @ JAX)"
+   ],
+   "result": "loss"
   }
  ],
  "record": {
   "straight": {
    "overall": {
-    "w": 14,
+    "w": 15,
     "l": 5,
     "p": 1,
-    "units": 3.39,
-    "units_n": 20
+    "units": 3.61,
+    "units_n": 21
    },
    "nfl": {
     "w": 6,
@@ -7873,11 +7899,11 @@
     "units_n": 0
    },
    "nba": {
-    "w": 8,
+    "w": 9,
     "l": 1,
     "p": 1,
-    "units": 3.83,
-    "units_n": 10
+    "units": 4.05,
+    "units_n": 11
    },
    "ncaaf": {
     "w": 0,
@@ -7890,17 +7916,17 @@
   "parlay": {
    "overall": {
     "w": 10,
-    "l": 47,
+    "l": 48,
     "p": 0,
-    "units": -27.39,
-    "units_n": 57
+    "units": -28.39,
+    "units_n": 58
    },
    "nfl": {
     "w": 8,
-    "l": 30,
+    "l": 31,
     "p": 0,
-    "units": -12.3,
-    "units_n": 38
+    "units": -13.3,
+    "units_n": 39
    },
    "mlb": {
     "w": 0,
@@ -7925,11 +7951,11 @@
    }
   },
   "overall": {
-   "w": 14,
+   "w": 15,
    "l": 5,
    "p": 1,
-   "units": 3.39,
-   "units_n": 20
+   "units": 3.61,
+   "units_n": 21
   },
   "nfl": {
    "w": 6,
@@ -7946,11 +7972,11 @@
    "units_n": 0
   },
   "nba": {
-   "w": 8,
+   "w": 9,
    "l": 1,
    "p": 1,
-   "units": 3.83,
-   "units_n": 10
+   "units": 4.05,
+   "units_n": 11
   },
   "ncaaf": {
    "w": 0,
@@ -7960,36 +7986,36 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 24,
-   "l": 52,
+   "w": 25,
+   "l": 53,
    "p": 1,
-   "units": -24.0,
-   "units_n": 77
+   "units": -24.78,
+   "units_n": 79
   },
   "categories": {
    "best": {
-    "w": 14,
+    "w": 15,
     "l": 5,
     "p": 1,
-    "units": 3.39,
-    "units_n": 20
+    "units": 3.61,
+    "units_n": 21
    },
    "parlays": {
     "w": 10,
-    "l": 47,
+    "l": 48,
     "p": 0,
-    "units": -27.39,
-    "units_n": 57
+    "units": -28.39,
+    "units_n": 58
    }
   },
   "parlay_legs": {
-   "w": 169,
-   "l": 77,
+   "w": 171,
+   "l": 78,
    "p": 0,
-   "units": -2.97,
-   "units_n": 246
+   "units": -3.3,
+   "units_n": 249
   },
-  "pending": 3,
+  "pending": 1,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
