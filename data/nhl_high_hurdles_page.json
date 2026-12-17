@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T20:46:20+00:00",
+"updated": "2026-12-17T21:46:36+00:00",
 "slate": "2026-12-17",
 "players": [
 {
@@ -2812,7 +2812,7 @@
 "team_stats": "2026-12-17T15:01:48+00:00"
 },
 "why": "Alex Laferriere has two or more points in 29% of 31 games this season and 50% of his last 10 (6% last season). He reached 1+ point (one short of the line or better) in 55% of his last 40, on 20.2 minutes a night over the last 10 and 3.4 shots a game, with a spot on power-play unit 1. PIT allows 2.88 goals a game to forwards (#9 of 32, 1 = most). Projected goalie Arturs Silovs is at a 0.883 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8474578-p2",
@@ -2960,7 +2960,7 @@
 "team_stats": "2026-12-17T15:01:48+00:00"
 },
 "why": "Erik Karlsson has two or more points in 18% of 34 games this season and 20% of his last 10 (27% last season). He reached 1+ point (one short of the line or better) in 60% of his last 40, on 22.0 minutes a night over the last 10 and 2.1 shots a game, with a spot on power-play unit 1. LA allows 0.61 goals a game to defensemen (#4 of 32, 1 = most). Projected goalie Darcy Kuemper is at a 0.903 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8482740-p2",
