@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T22:42:21+00:00",
+"updated": "2026-12-18T23:06:34+00:00",
 "slate": "2026-12-18",
 "players": [
 {
@@ -148,7 +148,7 @@
 "team_stats": "2026-12-18T22:01:45+00:00"
 },
 "why": "Jack Eichel has two or more points in 34% of 35 games this season and 30% of his last 10 (37% last season). He reached 1+ point (one short of the line or better) in 73% of his last 40, on 22.4 minutes a night over the last 10 and 3.0 shots a game, with a spot on power-play unit 1. NYI allows 2.53 goals a game to forwards (#19 of 32, 1 = most). Projected goalie Ilya Sorokin is at a 0.908 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8480800-p2",
