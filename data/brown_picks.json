@@ -8063,7 +8063,13 @@
      "side": "over",
      "line": 0.5,
      "odds": 270,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "LAC": 21.0,
+      "SF": 31.0
+     }
     },
     {
      "desc": "DJ Moore Anytime TD (CHI @ BUF)",
@@ -8095,10 +8101,13 @@
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
+   "legs_graded": 1,
    "legs_hit": 0,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Keenan Allen Anytime TD (SF @ LAC)"
+   ],
+   "result": "loss"
   },
   {
    "week": 15,
@@ -8602,24 +8611,30 @@
    "source_url": "https://x.com/CodyBrownBets/status/2133663751425736914",
    "posted_at": "2026-12-17T20:40:54Z",
    "ticket": "XMASL8",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 4.0,
+   "result": "win",
+   "final": {
+    "LAC": 21.0,
+    "SF": 31.0
+   }
   }
  ],
  "record": {
   "straight": {
    "overall": {
-    "w": 17,
+    "w": 18,
     "l": 5,
     "p": 1,
-    "units": 4.04,
-    "units_n": 23
+    "units": 4.25,
+    "units_n": 24
    },
    "nfl": {
-    "w": 6,
+    "w": 7,
     "l": 4,
     "p": 0,
-    "units": -0.44,
-    "units_n": 10
+    "units": -0.23,
+    "units_n": 11
    },
    "mlb": {
     "w": 0,
@@ -8646,17 +8661,17 @@
   "parlay": {
    "overall": {
     "w": 11,
-    "l": 49,
+    "l": 50,
     "p": 0,
-    "units": -26.53,
-    "units_n": 60
+    "units": -27.53,
+    "units_n": 61
    },
    "nfl": {
     "w": 8,
-    "l": 31,
+    "l": 32,
     "p": 0,
-    "units": -13.3,
-    "units_n": 39
+    "units": -14.3,
+    "units_n": 40
    },
    "mlb": {
     "w": 0,
@@ -8681,18 +8696,18 @@
    }
   },
   "overall": {
-   "w": 17,
+   "w": 18,
    "l": 5,
    "p": 1,
-   "units": 4.04,
-   "units_n": 23
+   "units": 4.25,
+   "units_n": 24
   },
   "nfl": {
-   "w": 6,
+   "w": 7,
    "l": 4,
    "p": 0,
-   "units": -0.44,
-   "units_n": 10
+   "units": -0.23,
+   "units_n": 11
   },
   "mlb": {
    "w": 0,
@@ -8716,36 +8731,36 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 28,
-   "l": 54,
+   "w": 29,
+   "l": 55,
    "p": 1,
-   "units": -22.49,
-   "units_n": 83
+   "units": -23.28,
+   "units_n": 85
   },
   "categories": {
    "best": {
-    "w": 17,
+    "w": 18,
     "l": 5,
     "p": 1,
-    "units": 4.04,
-    "units_n": 23
+    "units": 4.25,
+    "units_n": 24
    },
    "parlays": {
     "w": 11,
-    "l": 49,
+    "l": 50,
     "p": 0,
-    "units": -26.53,
-    "units_n": 60
+    "units": -27.53,
+    "units_n": 61
    }
   },
   "parlay_legs": {
    "w": 185,
-   "l": 79,
+   "l": 80,
    "p": 1,
-   "units": 1.77,
-   "units_n": 265
+   "units": 0.77,
+   "units_n": 266
   },
-  "pending": 4,
+  "pending": 2,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
