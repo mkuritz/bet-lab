@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T22:42:42+00:00",
+"updated": "2026-12-19T23:06:17+00:00",
 "slate": "2026-12-19",
 "players": [
 {
@@ -740,7 +740,7 @@
 "team_stats": "2026-12-19T22:01:44+00:00"
 },
 "why": "Kirill Kaprizov has two or more points in 44% of 34 games this season and 20% of his last 10 (31% last season). Listed status: {'status': 'Injured Reserve', 'note': \"Kaprizov (lower body) will skate Saturday morning, and a determination on his status for that night's game versus the Canadiens will be made afterward, Dylan Loucks of The Hockey News reports.\", 'date': '2026-12-19'}. He reached 1+ point (one short of the line or better) in 78% of his last 40, on 22.0 minutes a night over the last 10 and 2.8 shots a game. MTL allows 2.64 goals a game to forwards (#15 of 32, 1 = most). Projected goalie Jacob Fowler is at a 0.891 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8479314-p2",
