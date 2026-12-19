@@ -8670,7 +8670,13 @@
      "side": "over",
      "line": 19.5,
      "odds": -492,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 25.0,
+     "result": "win",
+     "final": {
+      "TOR": 115.0,
+      "GS": 112.0
+     }
     },
     {
      "desc": "Giannis Antetokounmpo 10+ Rebounds (LAC @ MIA)",
@@ -8684,7 +8690,13 @@
      "side": "over",
      "line": 9.5,
      "odds": -354,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 14.0,
+     "result": "win",
+     "final": {
+      "MIA": 117.0,
+      "LAC": 106.0
+     }
     },
     {
      "desc": "Shai Gilgeous-Alexander 25+ Points (OKC @ CHA)",
@@ -8698,7 +8710,13 @@
      "side": "over",
      "line": 24.5,
      "odds": -376,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 20.0,
+     "result": "loss",
+     "final": {
+      "CHA": 121.0,
+      "OKC": 109.0
+     }
     },
     {
      "desc": "Jayson Tatum 6+ Rebounds (UTAH @ BOS)",
@@ -8712,7 +8730,13 @@
      "side": "over",
      "line": 5.5,
      "odds": -406,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 6.0,
+     "result": "win",
+     "final": {
+      "BOS": 144.0,
+      "UTAH": 129.0
+     }
     },
     {
      "desc": "Ausar Thompson 4+ Assists (CLE @ DET)",
@@ -8726,7 +8750,13 @@
      "side": "over",
      "line": 3.5,
      "odds": -421,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 4.0,
+     "result": "win",
+     "final": {
+      "DET": 118.0,
+      "CLE": 109.0
+     }
     },
     {
      "desc": "Mikel Brown Jr. 15+ Pts+Ast (ORL @ BKN)",
@@ -8740,7 +8770,13 @@
      "side": "over",
      "line": 14.5,
      "odds": -421,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 24.0,
+     "result": "win",
+     "final": {
+      "BKN": 97.0,
+      "ORL": 101.0
+     }
     },
     {
      "desc": "Walker Kessler 10+ Reb+Ast (LAL @ MIN)",
@@ -8754,7 +8790,13 @@
      "side": "over",
      "line": 9.5,
      "odds": -435,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 11.0,
+     "result": "win",
+     "final": {
+      "MIN": 116.0,
+      "LAL": 131.0
+     }
     },
     {
      "desc": "Zion Williamson 25+ Pts+Reb (SAC @ NO)",
@@ -8768,7 +8810,13 @@
      "side": "over",
      "line": 24.5,
      "odds": -291,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 26.0,
+     "result": "win",
+     "final": {
+      "NO": 112.0,
+      "SAC": 123.0
+     }
     },
     {
      "desc": "Jabari Smith Jr. 15+ Pts+Reb (HOU @ MEM)",
@@ -8782,7 +8830,13 @@
      "side": "over",
      "line": 14.5,
      "odds": -391,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 19.0,
+     "result": "win",
+     "final": {
+      "MEM": 104.0,
+      "HOU": 131.0
+     }
     },
     {
      "desc": "Stephon Castle 6+ Assists (CHI @ SA)",
@@ -8796,7 +8850,13 @@
      "side": "over",
      "line": 5.5,
      "odds": -338,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 10.0,
+     "result": "win",
+     "final": {
+      "SA": 107.0,
+      "CHI": 111.0
+     }
     },
     {
      "desc": "Ryan Rollins 10+ Points (PHX @ MIL)",
@@ -8810,14 +8870,23 @@
      "side": "over",
      "line": 9.5,
      "odds": -485,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 19.0,
+     "result": "win",
+     "final": {
+      "MIL": 113.0,
+      "PHX": 119.0
+     }
     }
    ],
    "legs_total": 12,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 11,
+   "legs_hit": 10,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Shai Gilgeous-Alexander 25+ Points (OKC @ CHA)"
+   ],
+   "result": "loss"
   },
   {
    "week": 15,
@@ -8842,7 +8911,13 @@
    "source_url": "https://x.com/CodyBrownBets/status/2133941398432776365",
    "posted_at": "2026-12-18T15:04:10Z",
    "ticket": "XMASL9",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 28.0,
+   "result": "win",
+   "final": {
+    "SA": 107.0,
+    "CHI": 111.0
+   }
   },
   {
    "week": 15,
@@ -8929,11 +9004,11 @@
  "record": {
   "straight": {
    "overall": {
-    "w": 18,
+    "w": 19,
     "l": 5,
     "p": 1,
-    "units": 4.25,
-    "units_n": 24
+    "units": 4.45,
+    "units_n": 25
    },
    "nfl": {
     "w": 7,
@@ -8950,11 +9025,11 @@
     "units_n": 0
    },
    "nba": {
-    "w": 11,
+    "w": 12,
     "l": 1,
     "p": 1,
-    "units": 4.48,
-    "units_n": 13
+    "units": 4.68,
+    "units_n": 14
    },
    "ncaaf": {
     "w": 0,
@@ -8967,10 +9042,10 @@
   "parlay": {
    "overall": {
     "w": 11,
-    "l": 50,
+    "l": 51,
     "p": 0,
-    "units": -27.53,
-    "units_n": 61
+    "units": -28.53,
+    "units_n": 62
    },
    "nfl": {
     "w": 8,
@@ -8988,10 +9063,10 @@
    },
    "nba": {
     "w": 3,
-    "l": 17,
+    "l": 18,
     "p": 0,
-    "units": -12.23,
-    "units_n": 20
+    "units": -13.23,
+    "units_n": 21
    },
    "ncaaf": {
     "w": 0,
@@ -9002,11 +9077,11 @@
    }
   },
   "overall": {
-   "w": 18,
+   "w": 19,
    "l": 5,
    "p": 1,
-   "units": 4.25,
-   "units_n": 24
+   "units": 4.45,
+   "units_n": 25
   },
   "nfl": {
    "w": 7,
@@ -9023,11 +9098,11 @@
    "units_n": 0
   },
   "nba": {
-   "w": 11,
+   "w": 12,
    "l": 1,
    "p": 1,
-   "units": 4.48,
-   "units_n": 13
+   "units": 4.68,
+   "units_n": 14
   },
   "ncaaf": {
    "w": 0,
@@ -9037,36 +9112,36 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 29,
-   "l": 55,
+   "w": 30,
+   "l": 56,
    "p": 1,
-   "units": -23.28,
-   "units_n": 85
+   "units": -24.08,
+   "units_n": 87
   },
   "categories": {
    "best": {
-    "w": 18,
+    "w": 19,
     "l": 5,
     "p": 1,
-    "units": 4.25,
-    "units_n": 24
+    "units": 4.45,
+    "units_n": 25
    },
    "parlays": {
     "w": 11,
-    "l": 50,
+    "l": 51,
     "p": 0,
-    "units": -27.53,
-    "units_n": 61
+    "units": -28.53,
+    "units_n": 62
    }
   },
   "parlay_legs": {
-   "w": 185,
-   "l": 80,
+   "w": 195,
+   "l": 81,
    "p": 1,
-   "units": 0.77,
-   "units_n": 266
+   "units": 2.3,
+   "units_n": 277
   },
-  "pending": 5,
+  "pending": 3,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
