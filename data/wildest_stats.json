@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-19T08:01:46-05:00",
- "asof": "2026-12-19",
+ "generated_at": "2026-12-20T08:02:12-05:00",
+ "asof": "2026-12-20",
  "window": {
-  "from": "2026-12-12",
-  "to": "2026-12-18",
+  "from": "2026-12-13",
+  "to": "2026-12-19",
   "tz": "America/New_York"
  },
  "min_wildness": 95.0,
@@ -13,44 +13,44 @@
  },
  "coverage": {
   "nba": {
-   "games_in_window": 55,
-   "games_with_box_or_events": 55,
-   "season_games_loaded": 411,
-   "cards": 5,
-   "candidates_over_threshold": 18
+   "games_in_window": 51,
+   "games_with_box_or_events": 51,
+   "season_games_loaded": 415,
+   "cards": 6,
+   "candidates_over_threshold": 20
   },
   "nfl": {
-   "games_in_window": 15,
-   "games_with_box_or_events": 15,
-   "season_games_loaded": 209,
-   "cards": 2,
-   "candidates_over_threshold": 17
+   "games_in_window": 17,
+   "games_with_box_or_events": 17,
+   "season_games_loaded": 211,
+   "cards": 3,
+   "candidates_over_threshold": 19
   },
   "nhl": {
-   "games_in_window": 53,
-   "games_with_box_or_events": 53,
-   "season_games_loaded": 566,
-   "cards": 5,
+   "games_in_window": 49,
+   "games_with_box_or_events": 49,
+   "season_games_loaded": 575,
+   "cards": 4,
    "candidates_over_threshold": 21
   },
   "cfb": {
-   "games_in_window": 1,
-   "games_with_box_or_events": 1,
+   "games_in_window": 0,
+   "games_with_box_or_events": 0,
    "season_games_loaded": 902,
    "cards": 0,
    "candidates_over_threshold": 0
   },
   "cbb": {
-   "games_in_window": 311,
-   "games_with_box_or_events": 311,
-   "season_games_loaded": 2470,
+   "games_in_window": 298,
+   "games_with_box_or_events": 298,
+   "season_games_loaded": 2559,
    "cards": 2,
-   "candidates_over_threshold": 48
+   "candidates_over_threshold": 43
   },
   "soccer": {
-   "games_in_window": 141,
-   "games_with_box_or_events": 141,
-   "season_games_loaded": 152,
+   "games_in_window": 133,
+   "games_with_box_or_events": 133,
+   "season_games_loaded": 182,
    "cards": 1,
    "candidates_over_threshold": 1
   }
@@ -100,11 +100,11 @@
      "26"
     ]
    },
-   "rare": "Only 2 times a player outscored the other team in a quarter with 31+ points in our data since Oct 2023; the one before was Tue Mar 10, 2026 (199,722 player-periods)",
+   "rare": "Only 2 times a player outscored the other team in a quarter with 31+ points in our data since Oct 2023; the one before was Tue Mar 10, 2026 (199,912 player-periods)",
    "scope": "history",
    "wildness": 99.99,
    "k": 2,
-   "n": 199722,
+   "n": 199912,
    "id": "ws-nba-contrast-401910129-1"
   },
   {
@@ -153,11 +153,11 @@
      "9"
     ]
    },
-   "rare": "Only 11 games with 45+ points and 15+ rebounds in our data since Oct 2023; the one before was Sat Nov 21, 2026 (88,275 player-games)",
+   "rare": "Only 11 games with 45+ points and 15+ rebounds in our data since Oct 2023; the one before was Sat Nov 21, 2026 (88,354 player-games)",
    "scope": "history",
    "wildness": 99.99,
    "k": 11,
-   "n": 88275,
+   "n": 88354,
    "id": "ws-nba-rare_line-401910102-2"
   },
   {
@@ -208,67 +208,124 @@
      "19"
     ]
    },
-   "rare": "Only 16 8+ block games in our data since Oct 2023; the one before was Mon Nov 9, 2026 (88,275 player-games)",
+   "rare": "Only 16 8+ block games in our data since Oct 2023; the one before was Mon Nov 9, 2026 (88,354 player-games)",
    "scope": "history",
    "wildness": 99.98,
    "k": 16,
-   "n": 88275,
+   "n": 88354,
    "id": "ws-nba-defense-401910123-3"
   },
   {
    "sport": "nba",
    "type": "rare_line",
    "tag": "RARE LINE",
-   "hook": "Jalen Suggs erupts for 45 against BKN",
+   "hook": "Cooper Flagg erupts for 48 against CHI",
    "lines": [
     {
-     "k": "45",
-     "t": "points (17-of-28 from the field)"
+     "k": "48",
+     "t": "points (18-of-24 from the field)"
     },
     {
-     "k": "3",
+     "k": "2",
      "t": "three-pointers made"
     },
     {
      "k": "7",
-     "t": "rebounds and 7 assists"
+     "t": "rebounds and 8 assists"
     },
     {
-     "k": "36",
+     "k": "33",
      "t": "minutes played"
     }
    ],
    "game": {
-    "eid": "401910137",
+    "eid": "401910147",
     "sport": "nba",
-    "date_et": "2026-12-18",
-    "date_label": "Fri Dec 18, 2026",
-    "score": "ORL 101, BKN 97",
-    "home": "BKN",
-    "away": "ORL",
-    "home_score": 97,
-    "away_score": 101,
+    "date_et": "2026-12-19",
+    "date_label": "Sat Dec 19, 2026",
+    "score": "DAL 128, CHI 107",
+    "home": "DAL",
+    "away": "CHI",
+    "home_score": 128,
+    "away_score": 107,
     "ot": 0,
     "so": false,
     "home_lines": [
+     "33",
      "27",
-     "29",
-     "17",
-     "24"
+     "30",
+     "38"
     ],
     "away_lines": [
-     "18",
-     "35",
-     "22",
-     "26"
+     "19",
+     "26",
+     "31",
+     "31"
     ]
    },
-   "rare": "Top 0.2% of 88,275 player-games since Oct 2023 in our data (45+ point game)",
+   "rare": "Top 0.1% of 88,354 player-games since Oct 2023 in our data (48+ point game)",
    "scope": "history",
-   "wildness": 99.84,
-   "k": 145,
-   "n": 88275,
-   "id": "ws-nba-rare_line-401910137-4"
+   "wildness": 99.91,
+   "k": 81,
+   "n": 88354,
+   "id": "ws-nba-rare_line-401910147-4"
+  },
+  {
+   "sport": "nba",
+   "type": "defense",
+   "tag": "DEFENSE",
+   "hook": "Grayson Allen steals 6 on defense",
+   "lines": [
+    {
+     "k": "6",
+     "t": "steals"
+    },
+    {
+     "k": "8",
+     "t": "points"
+    },
+    {
+     "k": "4",
+     "t": "rebounds"
+    },
+    {
+     "k": "39",
+     "t": "minutes"
+    }
+   ],
+   "game": {
+    "eid": "401910145",
+    "sport": "nba",
+    "date_et": "2026-12-19",
+    "date_label": "Sat Dec 19, 2026",
+    "score": "POR 119, CHA 108 (OT)",
+    "home": "CHA",
+    "away": "POR",
+    "home_score": 108,
+    "away_score": 119,
+    "ot": 1,
+    "so": false,
+    "home_lines": [
+     "20",
+     "36",
+     "27",
+     "23",
+     "2"
+    ],
+    "away_lines": [
+     "26",
+     "23",
+     "32",
+     "25",
+     "13"
+    ]
+   },
+   "rare": "Top 0.1% of 88,354 player-games since Oct 2023 in our data (6+ steal game)",
+   "scope": "history",
+   "wildness": 99.9,
+   "k": 92,
+   "n": 88354,
+   "id": "ws-nba-defense-401910145-5"
   },
   {
    "sport": "nhl",
@@ -312,12 +369,65 @@
      "2"
     ]
    },
-   "rare": "Top 0.19% of the 92,042 tracked player-games since Mar 2021 in our data (3-goal game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.19% of the 92,529 tracked player-games since Mar 2021 in our data (3-goal game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.81,
-   "k": 174,
-   "n": 92042,
-   "id": "ws-nhl-rare_line-401892943-5"
+   "k": 176,
+   "n": 92529,
+   "id": "ws-nhl-rare_line-401892943-6"
+  },
+  {
+   "sport": "nhl",
+   "type": "rare_line",
+   "tag": "RARE LINE",
+   "hook": "Alex Laferriere nets a hat trick against CBJ",
+   "lines": [
+    {
+     "k": "3",
+     "t": "goals on 3 shots"
+    },
+    {
+     "k": "0",
+     "t": "assists"
+    },
+    {
+     "k": "3",
+     "t": "points"
+    }
+   ],
+   "game": {
+    "eid": "401892966",
+    "sport": "nhl",
+    "date_et": "2026-12-19",
+    "date_label": "Sat Dec 19, 2026",
+    "score": "CBJ 6, LA 5 (SO)",
+    "home": "CBJ",
+    "away": "LA",
+    "home_score": 6,
+    "away_score": 5,
+    "ot": 0,
+    "so": true,
+    "home_lines": [
+     "1",
+     "0",
+     "4",
+     "0",
+     "1"
+    ],
+    "away_lines": [
+     "2",
+     "1",
+     "2",
+     "0",
+     "0"
+    ]
+   },
+   "rare": "Top 0.19% of the 92,529 tracked player-games since Mar 2021 in our data (3-goal game). Tracked players only, so this is a share, not a league-wide count.",
+   "scope": "history",
+   "wildness": 99.81,
+   "k": 176,
+   "n": 92529,
+   "id": "ws-nhl-rare_line-401892966-7"
   },
   {
    "sport": "nfl",
@@ -359,12 +469,12 @@
      "0"
     ]
    },
-   "rare": "Top 0.21% of the 13,121 tracked player-games since Dec 2016 in our data (5-touchdown game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.20% of the 13,183 tracked player-games since Dec 2016 in our data (5-touchdown game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.8,
    "k": 27,
-   "n": 13121,
-   "id": "ws-nfl-rare_line-401873121-6"
+   "n": 13183,
+   "id": "ws-nfl-rare_line-401873121-8"
   },
   {
    "sport": "nfl",
@@ -410,61 +520,12 @@
      "13"
     ]
    },
-   "rare": "Top 0.21% of the 13,121 tracked player-games since Dec 2016 in our data (5-touchdown game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.20% of the 13,183 tracked player-games since Dec 2016 in our data (5-touchdown game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.8,
    "k": 27,
-   "n": 13121,
-   "id": "ws-nfl-rare_line-401873122-7"
-  },
-  {
-   "sport": "nhl",
-   "type": "rare_line",
-   "tag": "RARE LINE",
-   "hook": "Brayden Point piles up 4 points",
-   "lines": [
-    {
-     "k": "4",
-     "t": "points"
-    },
-    {
-     "k": "2",
-     "t": "goals"
-    },
-    {
-     "k": "2",
-     "t": "assists"
-    }
-   ],
-   "game": {
-    "eid": "401892925",
-    "sport": "nhl",
-    "date_et": "2026-12-13",
-    "date_label": "Sun Dec 13, 2026",
-    "score": "TB 7, STL 2",
-    "home": "STL",
-    "away": "TB",
-    "home_score": 2,
-    "away_score": 7,
-    "ot": 0,
-    "so": false,
-    "home_lines": [
-     "2",
-     "0",
-     "0"
-    ],
-    "away_lines": [
-     "1",
-     "4",
-     "2"
-    ]
-   },
-   "rare": "Top 0.33% of the 92,042 tracked player-games since Mar 2021 in our data (4-point game). Tracked players only, so this is a share, not a league-wide count.",
-   "scope": "history",
-   "wildness": 99.67,
-   "k": 306,
-   "n": 92042,
-   "id": "ws-nhl-rare_line-401892925-8"
+   "n": 13183,
+   "id": "ws-nfl-rare_line-401873122-9"
   },
   {
    "sport": "nhl",
@@ -506,22 +567,22 @@
      "1"
     ]
    },
-   "rare": "Top 0.85% of the 6,237 tracked player-games since Oct 2023 in our data (42+ save game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.86% of the 6,273 tracked player-games since Oct 2023 in our data (42+ save game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
-   "wildness": 99.16,
-   "k": 53,
-   "n": 6237,
-   "id": "ws-nhl-goalie-401892949-9"
+   "wildness": 99.15,
+   "k": 54,
+   "n": 6273,
+   "id": "ws-nhl-goalie-401892949-10"
   },
   {
    "sport": "nhl",
    "type": "goalie",
    "tag": "GOALIE",
-   "hook": "Anthony Stolarz stands on his head: 41 saves",
+   "hook": "Jacob Fowler stands on his head: 42 saves",
    "lines": [
     {
-     "k": "41",
-     "t": "saves on 44 shots"
+     "k": "42",
+     "t": "saves on 45 shots"
     },
     {
      "k": "3",
@@ -529,36 +590,36 @@
     }
    ],
    "game": {
-    "eid": "401892939",
+    "eid": "401892967",
     "sport": "nhl",
-    "date_et": "2026-12-15",
-    "date_label": "Tue Dec 15, 2026",
-    "score": "MIN 3, TOR 2 (OT)",
+    "date_et": "2026-12-19",
+    "date_label": "Sat Dec 19, 2026",
+    "score": "MTL 4, MIN 3 (OT)",
     "home": "MIN",
-    "away": "TOR",
+    "away": "MTL",
     "home_score": 3,
-    "away_score": 2,
+    "away_score": 4,
     "ot": 1,
     "so": false,
     "home_lines": [
-     "1",
      "0",
      "1",
-     "1"
+     "2",
+     "0"
     ],
     "away_lines": [
      "2",
      "0",
-     "0",
-     "0"
+     "1",
+     "1"
     ]
    },
-   "rare": "Top 1.15% of the 6,237 tracked player-games since Oct 2023 in our data (41+ save game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.86% of the 6,273 tracked player-games since Oct 2023 in our data (42+ save game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
-   "wildness": 98.85,
-   "k": 72,
-   "n": 6237,
-   "id": "ws-nhl-goalie-401892939-10"
+   "wildness": 99.15,
+   "k": 54,
+   "n": 6273,
+   "id": "ws-nhl-goalie-401892967-11"
   },
   {
    "sport": "cbb",
@@ -600,12 +661,12 @@
      "28"
     ]
    },
-   "rare": "First 14+ assist game of the 2026-27 season so far (6,781 player-games compared since Dec 12, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First 14+ assist game of the 2026-27 season so far (6,481 player-games compared since Dec 13, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 6781,
-   "id": "ws-cbb-rare_line-401909713-11"
+   "n": 6481,
+   "id": "ws-cbb-rare_line-401909713-12"
   },
   {
    "sport": "cbb",
@@ -647,12 +708,12 @@
      "27"
     ]
    },
-   "rare": "First time a player outscored the other team in a half with 22+ points of the 2026-27 season so far (8,381 player-periods compared since Dec 12, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First time a player outscored the other team in a half with 22+ points of the 2026-27 season so far (8,028 player-periods compared since Dec 13, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 8381,
-   "id": "ws-cbb-contrast-401920927-12"
+   "n": 8028,
+   "id": "ws-cbb-contrast-401920927-13"
   },
   {
    "sport": "soccer",
@@ -689,61 +750,12 @@
     "away_lines": [],
     "league": "Copa del Rey"
    },
-   "rare": "First 4-goal match of the 2026-27 season so far (396 player-matches with a goal compared since Dec 11, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First 4-goal match of the 2026-27 season so far (478 player-matches with a goal compared since Dec 12, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 396,
-   "id": "ws-soccer-hat_trick-401938081-13"
-  },
-  {
-   "sport": "nhl",
-   "type": "win_streak",
-   "tag": "TEAM RUN",
-   "hook": "New Jersey Devils ran off 10 straight wins",
-   "lines": [
-    {
-     "k": "10",
-     "t": "straight wins"
-    },
-    {
-     "k": "1-7",
-     "t": "range of winning margins in the run"
-    },
-    {
-     "k": "10",
-     "t": "games, Nov 23 to Dec 12 (ET)"
-    }
-   ],
-   "game": {
-    "eid": "401892909",
-    "sport": "nhl",
-    "date_et": "2026-12-12",
-    "date_label": "Sat Dec 12, 2026",
-    "score": "NJ 5, BOS 3",
-    "home": "BOS",
-    "away": "NJ",
-    "home_score": 3,
-    "away_score": 5,
-    "ot": 0,
-    "so": false,
-    "home_lines": [
-     "1",
-     "1",
-     "1"
-    ],
-    "away_lines": [
-     "2",
-     "3",
-     "0"
-    ]
-   },
-   "rare": "First win streak of 10+ of the 2026-27 season so far (283 win streaks compared since Sep 2026). Earlier seasons are not in this comparison, so this is not a record.",
-   "scope": "season",
-   "wildness": null,
-   "k": 1,
-   "n": 283,
-   "id": "ws-nhl-win_streak-401892909-14"
+   "n": 478,
+   "id": "ws-soccer-hat_trick-401938081-14"
   },
   {
    "sport": "nba",
@@ -793,12 +805,63 @@
      "28"
     ]
    },
-   "rare": "First streak of 6+ straight games with 30+ points of the 2026-27 season so far (212 streaks compared since Oct 20, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First streak of 6+ straight games with 30+ points of the 2026-27 season so far (215 streaks compared since Oct 20, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 212,
+   "n": 215,
    "id": "ws-nba-streak-401910115-15"
+  },
+  {
+   "sport": "nfl",
+   "type": "win_streak",
+   "tag": "TEAM RUN",
+   "hook": "Chicago Bears ran off 8 straight wins",
+   "lines": [
+    {
+     "k": "8",
+     "t": "straight wins"
+    },
+    {
+     "k": "3-18",
+     "t": "range of winning margins in the run"
+    },
+    {
+     "k": "8",
+     "t": "games, Oct 18 to Dec 13 (ET)"
+    }
+   ],
+   "game": {
+    "eid": "401873111",
+    "sport": "nfl",
+    "date_et": "2026-12-13",
+    "date_label": "Sun Dec 13, 2026",
+    "score": "CHI 29, MIA 23",
+    "home": "MIA",
+    "away": "CHI",
+    "home_score": 23,
+    "away_score": 29,
+    "ot": 0,
+    "so": false,
+    "home_lines": [
+     "3",
+     "10",
+     "7",
+     "3"
+    ],
+    "away_lines": [
+     "10",
+     "9",
+     "7",
+     "3"
+    ]
+   },
+   "rare": "First win streak of 8+ of the 2026-27 season so far (104 win streaks compared since Sep 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "scope": "season",
+   "wildness": null,
+   "k": 1,
+   "n": 104,
+   "id": "ws-nfl-win_streak-401873111-16"
   }
  ]
 }
