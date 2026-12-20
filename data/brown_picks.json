@@ -172,6 +172,13 @@
    "desc": "NFL Week 15 100% Hit-Rate Lotto (25 legs)",
    "reason": "the post is a hit-rate menu of props, not a highlighted pick; one leg (Javonte Williams 5+ 1st Q rushing yards) also settles on a first-quarter stat not in the official box score",
    "source_url": "https://x.com/CodyBrownBets/status/2134027646186963201"
+  },
+  {
+   "date": "2026-12-19",
+   "ticket": "CHIBUF1Q",
+   "desc": "Bears @ Bills First Quarter SGP (3 legs)",
+   "reason": "settles on first-quarter stats (1st Q alt passing, receiving and rushing yards), which are not in the official box score",
+   "source_url": "https://x.com/CodyBrownBets/status/2134359080504643863"
   }
  ],
  "picks": [
@@ -8949,7 +8956,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -130,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "win",
+     "final": {
+      "PHI": 17.0,
+      "SEA": 25.0
+     }
     },
     {
      "desc": "Zach Charbonnet Anytime TD (SEA @ PHI)",
@@ -8963,7 +8976,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -135,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "PHI": 17.0,
+      "SEA": 25.0
+     }
     },
     {
      "desc": "James Cook Anytime TD (CHI @ BUF)",
@@ -8995,6 +9014,311 @@
     }
    ],
    "legs_total": 4,
+   "legs_graded": 2,
+   "legs_hit": 1,
+   "legs_push": 0,
+   "sunk_by": [
+    "Zach Charbonnet Anytime TD (SEA @ PHI)"
+   ],
+   "result": "loss"
+  },
+  {
+   "week": 15,
+   "book": "Book B",
+   "source_label": "X post",
+   "odds_source": "stated",
+   "id": "cb-w15-xmas10-1219",
+   "date": "2026-12-19",
+   "sport": "nfl",
+   "category": "best",
+   "kind": "straight",
+   "desc": "Christmas Ladder Bet 10 \u00b7 Caleb Williams 200+ Passing Yards (CHI @ BUF)",
+   "espn_event_id": "401873126",
+   "team": "CHI",
+   "type": "prop",
+   "player": "Caleb Williams",
+   "stat_cat": "passing",
+   "stat_key": "YDS",
+   "side": "over",
+   "line": 199.5,
+   "odds": -420,
+   "source_url": "https://x.com/CodyBrownBets/status/2134296074898858129",
+   "posted_at": "2026-12-19T14:33:32Z",
+   "ticket": "XMASL10",
+   "odds_note": "Price shown on his posted ticket at release"
+  },
+  {
+   "id": "cb-w15-seaphisgp-1219",
+   "date": "2026-12-19",
+   "week": 15,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "Seahawks @ Eagles SGP (3 legs)",
+   "odds": 235,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2134314201866809699",
+   "source_label": "X post",
+   "posted_at": "2026-12-19T15:45:34Z",
+   "ticket": "SEAPHIW15",
+   "legs": [
+    {
+     "desc": "Jaxon Smith-Njigba 80+ Receiving Yards (SEA @ PHI)",
+     "sport": "nfl",
+     "espn_event_id": "401873125",
+     "team": "SEA",
+     "type": "prop",
+     "player": "Jaxon Smith-Njigba",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 79.5,
+     "odds": -274,
+     "odds_source": "stated",
+     "actual": 65.0,
+     "result": "loss",
+     "final": {
+      "PHI": 17.0,
+      "SEA": 25.0
+     }
+    },
+    {
+     "desc": "Emanuel Wilson 20+ Rushing Yards (SEA @ PHI)",
+     "sport": "nfl",
+     "espn_event_id": "401873125",
+     "team": "SEA",
+     "type": "prop",
+     "player": "Emanuel Wilson",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 19.5,
+     "odds": -392,
+     "odds_source": "stated",
+     "actual": 49.0,
+     "result": "win",
+     "final": {
+      "PHI": 17.0,
+      "SEA": 25.0
+     }
+    },
+    {
+     "desc": "Zach Ertz Over 1.5 Receptions (SEA @ PHI)",
+     "sport": "nfl",
+     "espn_event_id": "401873125",
+     "team": "PHI",
+     "type": "prop",
+     "player": "Zach Ertz",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 1.5,
+     "odds": -102,
+     "odds_source": "stated",
+     "actual": 2.0,
+     "result": "win",
+     "final": {
+      "PHI": 17.0,
+      "SEA": 25.0
+     }
+    }
+   ],
+   "result": "loss",
+   "legs_total": 3,
+   "legs_graded": 3,
+   "legs_hit": 2,
+   "legs_push": 0,
+   "sunk_by": [
+    "Jaxon Smith-Njigba 80+ Receiving Yards (SEA @ PHI)"
+   ]
+  },
+  {
+   "id": "cb-w15-chibuf-1219",
+   "date": "2026-12-19",
+   "week": 15,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "Bears @ Bills Flyer (5 legs)",
+   "odds": 904,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2134333967864074336",
+   "source_label": "X post",
+   "posted_at": "2026-12-19T17:04:06Z",
+   "ticket": "CHIBUFW15",
+   "boosted_odds": 1175,
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to +1175 not used for units",
+   "legs": [
+    {
+     "desc": "Josh Allen 225+ Passing Yards (CHI @ BUF)",
+     "sport": "nfl",
+     "espn_event_id": "401873126",
+     "team": "BUF",
+     "type": "prop",
+     "player": "Josh Allen",
+     "stat_cat": "passing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 224.5,
+     "odds": -243,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "James Cook 80+ Rushing Yards (CHI @ BUF)",
+     "sport": "nfl",
+     "espn_event_id": "401873126",
+     "team": "BUF",
+     "type": "prop",
+     "player": "James Cook",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 79.5,
+     "odds": -184,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "DJ Moore 4+ Receptions (CHI @ BUF)",
+     "sport": "nfl",
+     "espn_event_id": "401873126",
+     "team": "BUF",
+     "type": "prop",
+     "player": "DJ Moore",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 3.5,
+     "odds": -214,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Josh Allen Anytime TD (CHI @ BUF)",
+     "sport": "nfl",
+     "espn_event_id": "401873126",
+     "team": "BUF",
+     "type": "prop",
+     "player": "Josh Allen",
+     "stat_cat": "td",
+     "stat_key": "TD",
+     "side": "over",
+     "line": 0.5,
+     "odds": -195,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Rome Odunze Anytime TD (CHI @ BUF)",
+     "sport": "nfl",
+     "espn_event_id": "401873126",
+     "team": "CHI",
+     "type": "prop",
+     "player": "Rome Odunze",
+     "stat_cat": "td",
+     "stat_key": "TD",
+     "side": "over",
+     "line": 0.5,
+     "odds": 120,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 5,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
+  },
+  {
+   "week": 15,
+   "book": "Book B",
+   "source_label": "X post",
+   "odds_source": "stated",
+   "id": "cb-w15-mismatch-1220",
+   "date": "2026-12-20",
+   "sport": "nfl",
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "desc": "NFL Mismatch Algorithm Parlay (5 legs)",
+   "odds": 309,
+   "source_url": "https://x.com/CodyBrownBets/status/2134384556904202572",
+   "posted_at": "2026-12-19T20:25:07Z",
+   "ticket": "W15MM",
+   "legs": [
+    {
+     "desc": "Nico Collins 50+ Receiving Yards (JAX @ HOU)",
+     "sport": "nfl",
+     "espn_event_id": "401873132",
+     "team": "HOU",
+     "type": "prop",
+     "player": "Nico Collins",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 49.5,
+     "odds": -250,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Zay Flowers 5+ Receptions (BAL @ PIT)",
+     "sport": "nfl",
+     "espn_event_id": "401873128",
+     "team": "BAL",
+     "type": "prop",
+     "player": "Zay Flowers",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 4.5,
+     "odds": -245,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Ja'Marr Chase 6+ Receptions (CIN @ CAR)",
+     "sport": "nfl",
+     "espn_event_id": "401873129",
+     "team": "CIN",
+     "type": "prop",
+     "player": "Ja'Marr Chase",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 5.5,
+     "odds": -340,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Laquon Treadwell 15+ Receiving Yards (IND @ TEN)",
+     "sport": "nfl",
+     "espn_event_id": "401873131",
+     "team": "IND",
+     "type": "prop",
+     "player": "Laquon Treadwell",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 14.5,
+     "odds": -390,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Brock Bowers 40+ Receiving Yards (DEN @ LV)",
+     "sport": "nfl",
+     "espn_event_id": "401873137",
+     "team": "LV",
+     "type": "prop",
+     "player": "Brock Bowers",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 39.5,
+     "odds": -360,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 5,
    "legs_graded": 0,
    "legs_hit": 0,
    "legs_push": 0,
@@ -9042,17 +9366,17 @@
   "parlay": {
    "overall": {
     "w": 11,
-    "l": 51,
+    "l": 53,
     "p": 0,
-    "units": -28.53,
-    "units_n": 62
+    "units": -30.53,
+    "units_n": 64
    },
    "nfl": {
     "w": 8,
-    "l": 32,
+    "l": 34,
     "p": 0,
-    "units": -14.3,
-    "units_n": 40
+    "units": -16.3,
+    "units_n": 42
    },
    "mlb": {
     "w": 0,
@@ -9113,10 +9437,10 @@
   },
   "full_season": {
    "w": 30,
-   "l": 56,
+   "l": 58,
    "p": 1,
-   "units": -24.08,
-   "units_n": 87
+   "units": -26.08,
+   "units_n": 89
   },
   "categories": {
    "best": {
@@ -9128,20 +9452,20 @@
    },
    "parlays": {
     "w": 11,
-    "l": 51,
+    "l": 53,
     "p": 0,
-    "units": -28.53,
-    "units_n": 62
+    "units": -30.53,
+    "units_n": 64
    }
   },
   "parlay_legs": {
-   "w": 195,
-   "l": 81,
+   "w": 198,
+   "l": 83,
    "p": 1,
-   "units": 2.3,
-   "units_n": 277
+   "units": 2.31,
+   "units_n": 282
   },
-  "pending": 3,
+  "pending": 5,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
