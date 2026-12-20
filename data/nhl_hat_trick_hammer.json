@@ -1,1 +1,19 @@
-{"feature":"Hat-Trick Hammer","sport":"NHL","preview":false,"updated":"2026-12-19T15:42:02+00:00","slate":"2026-12-19","hurdle":"3+ goals in the game (regulation and overtime; shootout goals do not count)","probability_label":"Research estimate - not calibrated, no graded record","record":"0-36 graded 3+ goal picks","assumptions":"Goals per game = shots/game (half last 10, half since 2025-26) x shooting % regressed to 9.5% over 60 shots, x opponent shots-allowed factor (0.88-1.12) x goalie save % factor (0.85-1.20); P(3+) = Poisson tail, which ignores game-to-game variance in ice time and score effects. Not fitted to 3+ outcomes.","market":"No 3+ goals price in our feed; likelihood only, not value","candidate":{"id":"8477934","name":"Leon Draisaitl","pos":"C","team":"EDM","opp":"UTA","home":true,"game":"2026020569","start":"2026-12-19T20:30:00Z","start_et":"Sat Dec 19, 3:30 PM ET","profile":"./#player/8477934","status":"Active roster, no injury listed","qualified":true,"est_lambda":0.612,"est_p3":0.0243,"evidence":{"games":102,"season_goals":31,"season_gp":37,"shots_pg_blend":3.26,"dup_rows_dropped":0,"shooting_pct_regressed":0.1892,"toi_l10":23.2,"shots_l10":34,"hat_tricks_since_2025_26":1,"pp":{"unit":1,"conf":"High","asof":"2026-12-17"},"opp_shots_allowed_pg":null,"opp_factor":1.0,"goalie":{"name":"Karel Vejmelka","sv":0.8925,"l10_sv":0.903,"status":"projected starter (confirmation unknown)","tandem":true},"goalie_factor":0.993,"last5":[{"game_id":"2026020557","d":"2026-12-17","o":"DAL","g":2,"s":6},{"game_id":"2026020533","d":"2026-12-14","o":"MTL","g":0,"s":0},{"game_id":"2026020520","d":"2026-12-12","o":"OTT","g":0,"s":3},{"game_id":"2026020499","d":"2026-12-10","o":"BUF","g":1,"s":5},{"game_id":"2026020494","d":"2026-12-08","o":"MIN","g":0,"s":2}]},"narrative":[],"fit":"3.26 shots a game (recent and since last season blended) with 23.2 minutes a night and a spot on power-play unit 1 and projected starter Karel Vejmelka is at 0.903 over his last 10.","downside":"A hat trick is rare even for top scorers: the estimate is about 2.4%, so the most likely result is not a hat trick. The goalie is projected starter (confirmation unknown), and his team has two goalies splitting starts.","tiebreak":null,"narrative_note":"No verified narrative for this player today"},"runners_up":[{"name":"Wyatt Johnston","team":"DAL","est_p3":0.0199},{"name":"Nikita Kucherov","team":"TB","est_p3":0.0198},{"name":"Jason Robertson","team":"DAL","est_p3":0.0195},{"name":"Macklin Celebrini","team":"SJ","est_p3":0.0181}],"n_checked":408,"record_stats":{"graded":36,"hits":0,"misses":36,"pending":1,"text":"0-36","label":"0-36 graded 3+ goal picks"}}
+{
+ "feature": "Hat-Trick Hammer",
+ "sport": "NHL",
+ "preview": false,
+ "updated": "2026-12-20T06:31:42+00:00",
+ "slate": null,
+ "candidate": null,
+ "reason": "Today's pick posts at about 10 AM ET on game days.",
+ "probability_label": "Research estimate - not calibrated, no graded record",
+ "record_stats": {
+  "graded": 37,
+  "hits": 0,
+  "misses": 37,
+  "pending": 0,
+  "text": "0-37",
+  "label": "0-37 graded 3+ goal picks"
+ },
+ "record": "0-37 graded 3+ goal picks"
+}
