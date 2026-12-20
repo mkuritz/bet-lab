@@ -9045,7 +9045,13 @@
    "source_url": "https://x.com/CodyBrownBets/status/2134296074898858129",
    "posted_at": "2026-12-19T14:33:32Z",
    "ticket": "XMASL10",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 391.0,
+   "result": "win",
+   "final": {
+    "BUF": 34.0,
+    "CHI": 28.0
+   }
   },
   {
    "id": "cb-w15-seaphisgp-1219",
@@ -9165,7 +9171,13 @@
      "side": "over",
      "line": 224.5,
      "odds": -243,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 296.0,
+     "result": "win",
+     "final": {
+      "BUF": 34.0,
+      "CHI": 28.0
+     }
     },
     {
      "desc": "James Cook 80+ Rushing Yards (CHI @ BUF)",
@@ -9179,7 +9191,13 @@
      "side": "over",
      "line": 79.5,
      "odds": -184,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 115.0,
+     "result": "win",
+     "final": {
+      "BUF": 34.0,
+      "CHI": 28.0
+     }
     },
     {
      "desc": "DJ Moore 4+ Receptions (CHI @ BUF)",
@@ -9193,7 +9211,13 @@
      "side": "over",
      "line": 3.5,
      "odds": -214,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 6.0,
+     "result": "win",
+     "final": {
+      "BUF": 34.0,
+      "CHI": 28.0
+     }
     },
     {
      "desc": "Josh Allen Anytime TD (CHI @ BUF)",
@@ -9207,7 +9231,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -195,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "BUF": 34.0,
+      "CHI": 28.0
+     }
     },
     {
      "desc": "Rome Odunze Anytime TD (CHI @ BUF)",
@@ -9221,14 +9251,24 @@
      "side": "over",
      "line": 0.5,
      "odds": 120,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "BUF": 34.0,
+      "CHI": 28.0
+     }
     }
    ],
    "legs_total": 5,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 5,
+   "legs_hit": 3,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Josh Allen Anytime TD (CHI @ BUF)",
+    "Rome Odunze Anytime TD (CHI @ BUF)"
+   ],
+   "result": "loss"
   },
   {
    "week": 15,
@@ -9328,18 +9368,18 @@
  "record": {
   "straight": {
    "overall": {
-    "w": 19,
+    "w": 20,
     "l": 5,
     "p": 1,
-    "units": 4.45,
-    "units_n": 25
+    "units": 4.69,
+    "units_n": 26
    },
    "nfl": {
-    "w": 7,
+    "w": 8,
     "l": 4,
     "p": 0,
-    "units": -0.23,
-    "units_n": 11
+    "units": 0.01,
+    "units_n": 12
    },
    "mlb": {
     "w": 0,
@@ -9366,17 +9406,17 @@
   "parlay": {
    "overall": {
     "w": 11,
-    "l": 53,
+    "l": 54,
     "p": 0,
-    "units": -30.53,
-    "units_n": 64
+    "units": -31.53,
+    "units_n": 65
    },
    "nfl": {
     "w": 8,
-    "l": 34,
+    "l": 35,
     "p": 0,
-    "units": -16.3,
-    "units_n": 42
+    "units": -17.3,
+    "units_n": 43
    },
    "mlb": {
     "w": 0,
@@ -9401,18 +9441,18 @@
    }
   },
   "overall": {
-   "w": 19,
+   "w": 20,
    "l": 5,
    "p": 1,
-   "units": 4.45,
-   "units_n": 25
+   "units": 4.69,
+   "units_n": 26
   },
   "nfl": {
-   "w": 7,
+   "w": 8,
    "l": 4,
    "p": 0,
-   "units": -0.23,
-   "units_n": 11
+   "units": 0.01,
+   "units_n": 12
   },
   "mlb": {
    "w": 0,
@@ -9436,36 +9476,36 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 30,
-   "l": 58,
+   "w": 31,
+   "l": 59,
    "p": 1,
-   "units": -26.08,
-   "units_n": 89
+   "units": -26.84,
+   "units_n": 91
   },
   "categories": {
    "best": {
-    "w": 19,
+    "w": 20,
     "l": 5,
     "p": 1,
-    "units": 4.45,
-    "units_n": 25
+    "units": 4.69,
+    "units_n": 26
    },
    "parlays": {
     "w": 11,
-    "l": 53,
+    "l": 54,
     "p": 0,
-    "units": -30.53,
-    "units_n": 64
+    "units": -31.53,
+    "units_n": 65
    }
   },
   "parlay_legs": {
-   "w": 198,
-   "l": 83,
+   "w": 201,
+   "l": 85,
    "p": 1,
-   "units": 2.31,
-   "units_n": 282
+   "units": 1.73,
+   "units_n": 287
   },
-  "pending": 5,
+  "pending": 3,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
