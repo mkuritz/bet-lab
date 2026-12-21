@@ -179,6 +179,20 @@
    "desc": "Bears @ Bills First Quarter SGP (3 legs)",
    "reason": "settles on first-quarter stats (1st Q alt passing, receiving and rushing yards), which are not in the official box score",
    "source_url": "https://x.com/CodyBrownBets/status/2134359080504643863"
+  },
+  {
+   "date": "2026-12-20",
+   "ticket": "100HRSNF",
+   "desc": "SNF 100% Hit Rate Parlay (6 legs)",
+   "reason": "the post is a hit-rate menu of props (six Lions @ Vikings props that cashed in five straight games), not a highlighted pick",
+   "source_url": "https://x.com/CodyBrownBets/status/2134769902112407627"
+  },
+  {
+   "date": "2026-12-20",
+   "ticket": "MINDET1Q",
+   "desc": "Lions @ Vikings First Quarter Parlay (3 legs)",
+   "reason": "settles on first-quarter stats (1st Q passing, receiving and rushing yards), which are not in the official box score",
+   "source_url": "https://x.com/CodyBrownBets/status/2134714627887862258"
   }
  ],
  "picks": [
@@ -8467,7 +8481,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -146,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "WSH": 21.0,
+      "ATL": 22.0
+     }
     },
     {
      "desc": "Jaylen Warren Anytime TD (BAL @ PIT)",
@@ -8481,7 +8501,13 @@
      "side": "over",
      "line": 0.5,
      "odds": 115,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "PIT": 13.0,
+      "BAL": 13.0
+     }
     },
     {
      "desc": "Josh Jacobs Anytime TD (MIA @ GB)",
@@ -8495,7 +8521,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -177,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "win",
+     "final": {
+      "GB": 28.0,
+      "MIA": 7.0
+     }
     },
     {
      "desc": "Bhayshul Tuten Anytime TD (JAX @ HOU)",
@@ -8509,7 +8541,13 @@
      "side": "over",
      "line": 0.5,
      "odds": 120,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "win",
+     "final": {
+      "HOU": 10.0,
+      "JAX": 16.0
+     }
     },
     {
      "desc": "Ja'Marr Chase Anytime TD (CIN @ CAR)",
@@ -8523,7 +8561,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -159,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "win",
+     "final": {
+      "CAR": 45.0,
+      "CIN": 20.0
+     }
     },
     {
      "desc": "Isaiah Likely Anytime TD (CLE @ NYG)",
@@ -8537,7 +8581,13 @@
      "side": "over",
      "line": 0.5,
      "odds": 202,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "NYG": 21.0,
+      "CLE": 13.0
+     }
     },
     {
      "desc": "Jonathan Taylor Anytime TD (IND @ TEN)",
@@ -8551,7 +8601,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -203,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "TEN": 20.0,
+      "IND": 14.0
+     }
     },
     {
      "desc": "Blake Corum Anytime TD (DAL @ LAR)",
@@ -8565,7 +8621,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -246,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "win",
+     "final": {
+      "LAR": 30.0,
+      "DAL": 23.0
+     }
     },
     {
      "desc": "Jonah Coleman Anytime TD (DEN @ LV)",
@@ -8579,7 +8641,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -132,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "win",
+     "final": {
+      "LV": 30.0,
+      "DEN": 31.0
+     }
     },
     {
      "desc": "Justin Jefferson Anytime TD (DET @ MIN)",
@@ -8597,10 +8665,16 @@
     }
    ],
    "legs_total": 10,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 9,
+   "legs_hit": 5,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Bijan Robinson Anytime TD (ATL @ WSH)",
+    "Jaylen Warren Anytime TD (BAL @ PIT)",
+    "Isaiah Likely Anytime TD (CLE @ NYG)",
+    "Jonathan Taylor Anytime TD (IND @ TEN)"
+   ],
+   "result": "loss"
   },
   {
    "week": 15,
@@ -9299,7 +9373,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -250,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 37.0,
+     "result": "loss",
+     "final": {
+      "HOU": 10.0,
+      "JAX": 16.0
+     }
     },
     {
      "desc": "Zay Flowers 5+ Receptions (BAL @ PIT)",
@@ -9313,7 +9393,13 @@
      "side": "over",
      "line": 4.5,
      "odds": -245,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 6.0,
+     "result": "win",
+     "final": {
+      "PIT": 13.0,
+      "BAL": 13.0
+     }
     },
     {
      "desc": "Ja'Marr Chase 6+ Receptions (CIN @ CAR)",
@@ -9327,7 +9413,13 @@
      "side": "over",
      "line": 5.5,
      "odds": -340,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 9.0,
+     "result": "win",
+     "final": {
+      "CAR": 45.0,
+      "CIN": 20.0
+     }
     },
     {
      "desc": "Laquon Treadwell 15+ Receiving Yards (IND @ TEN)",
@@ -9341,7 +9433,13 @@
      "side": "over",
      "line": 14.5,
      "odds": -390,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 12.0,
+     "result": "loss",
+     "final": {
+      "TEN": 20.0,
+      "IND": 14.0
+     }
     },
     {
      "desc": "Brock Bowers 40+ Receiving Yards (DEN @ LV)",
@@ -9355,14 +9453,24 @@
      "side": "over",
      "line": 39.5,
      "odds": -360,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 110.0,
+     "result": "win",
+     "final": {
+      "LV": 30.0,
+      "DEN": 31.0
+     }
     }
    ],
    "legs_total": 5,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 5,
+   "legs_hit": 3,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Nico Collins 50+ Receiving Yards (JAX @ HOU)",
+    "Laquon Treadwell 15+ Receiving Yards (IND @ TEN)"
+   ],
+   "result": "loss"
   },
   {
    "week": 15,
@@ -9395,7 +9503,13 @@
      "side": "over",
      "line": 49.5,
      "odds": 109,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 46.0,
+     "result": "loss",
+     "final": {
+      "TEN": 20.0,
+      "IND": 14.0
+     }
     },
     {
      "desc": "Chase Brown 50+ Rushing Yards (CIN @ CAR)",
@@ -9409,7 +9523,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -141,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 88.0,
+     "result": "win",
+     "final": {
+      "CAR": 45.0,
+      "CIN": 20.0
+     }
     },
     {
      "desc": "Josh Jacobs 60+ Rushing Yards (MIA @ GB)",
@@ -9423,7 +9543,13 @@
      "side": "over",
      "line": 59.5,
      "odds": -141,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 82.0,
+     "result": "win",
+     "final": {
+      "GB": 28.0,
+      "MIA": 7.0
+     }
     },
     {
      "desc": "Drake London 60+ Receiving Yards (ATL @ WAS)",
@@ -9437,14 +9563,24 @@
      "side": "over",
      "line": 59.5,
      "odds": -222,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "WSH": 21.0,
+      "ATL": 22.0
+     }
     }
    ],
    "legs_total": 4,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 4,
+   "legs_hit": 2,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Anthony Richardson 50+ Rushing Yards (IND @ TEN)",
+    "Drake London 60+ Receiving Yards (ATL @ WAS)"
+   ],
+   "result": "loss"
   },
   {
    "week": 15,
@@ -9476,7 +9612,13 @@
      "side": "over",
      "line": 2.5,
      "odds": -258,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 3.0,
+     "result": "win",
+     "final": {
+      "WSH": 21.0,
+      "ATL": 22.0
+     }
     },
     {
      "desc": "Jordan Love 2+ Passing TDs (MIA @ GB)",
@@ -9490,7 +9632,13 @@
      "side": "over",
      "line": 1.5,
      "odds": -258,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 2.0,
+     "result": "win",
+     "final": {
+      "GB": 28.0,
+      "MIA": 7.0
+     }
     },
     {
      "desc": "Jaylen Warren 2+ Receptions (BAL @ PIT)",
@@ -9504,7 +9652,13 @@
      "side": "over",
      "line": 1.5,
      "odds": -427,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 2.0,
+     "result": "win",
+     "final": {
+      "PIT": 13.0,
+      "BAL": 13.0
+     }
     },
     {
      "desc": "Isaiah Likely 3+ Receptions (CLE @ NYG)",
@@ -9518,7 +9672,13 @@
      "side": "over",
      "line": 2.5,
      "odds": -493,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 2.0,
+     "result": "loss",
+     "final": {
+      "NYG": 21.0,
+      "CLE": 13.0
+     }
     },
     {
      "desc": "Tee Higgins 40+ Receiving Yards (CIN @ CAR)",
@@ -9532,7 +9692,13 @@
      "side": "over",
      "line": 39.5,
      "odds": -493,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 96.0,
+     "result": "win",
+     "final": {
+      "CAR": 45.0,
+      "CIN": 20.0
+     }
     },
     {
      "desc": "Ted Hurst 20+ Receiving Yards (NO @ TB)",
@@ -9546,7 +9712,13 @@
      "side": "over",
      "line": 19.5,
      "odds": -427,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 29.0,
+     "result": "win",
+     "final": {
+      "TB": 20.0,
+      "NO": 32.0
+     }
     },
     {
      "desc": "Jonathan Taylor 50+ Rushing Yards (IND @ TEN)",
@@ -9560,7 +9732,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -351,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 16.0,
+     "result": "loss",
+     "final": {
+      "TEN": 20.0,
+      "IND": 14.0
+     }
     },
     {
      "desc": "Marvin Harrison Jr. 2+ Receptions (JAX @ HOU)",
@@ -9574,7 +9752,13 @@
      "side": "over",
      "line": 1.5,
      "odds": -359,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 4.0,
+     "result": "win",
+     "final": {
+      "HOU": 10.0,
+      "JAX": 16.0
+     }
     },
     {
      "desc": "Harrison Wallace III 3+ Receptions (NYJ @ ARI)",
@@ -9588,7 +9772,13 @@
      "side": "over",
      "line": 2.5,
      "odds": -351,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 5.0,
+     "result": "win",
+     "final": {
+      "ARI": 14.0,
+      "NYJ": 35.0
+     }
     },
     {
      "desc": "Blake Corum Anytime TD (DAL @ LAR)",
@@ -9602,7 +9792,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -254,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "win",
+     "final": {
+      "LAR": 30.0,
+      "DAL": 23.0
+     }
     },
     {
      "desc": "Brock Bowers 4+ Receptions (DEN @ LV)",
@@ -9616,7 +9812,13 @@
      "side": "over",
      "line": 3.5,
      "odds": -444,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 9.0,
+     "result": "win",
+     "final": {
+      "LV": 30.0,
+      "DEN": 31.0
+     }
     },
     {
      "desc": "Jahmyr Gibbs 3+ Receptions (DET @ MIN)",
@@ -9634,10 +9836,14 @@
     }
    ],
    "legs_total": 12,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 11,
+   "legs_hit": 9,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Isaiah Likely 3+ Receptions (CLE @ NYG)",
+    "Jonathan Taylor 50+ Rushing Yards (IND @ TEN)"
+   ],
+   "result": "loss"
   },
   {
    "week": 15,
@@ -9669,7 +9875,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -185,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "TEN": 20.0,
+      "IND": 14.0
+     }
     },
     {
      "desc": "Josh Jacobs Anytime TD (MIA @ GB)",
@@ -9683,7 +9895,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -190,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "win",
+     "final": {
+      "GB": 28.0,
+      "MIA": 7.0
+     }
     },
     {
      "desc": "Jonah Coleman Anytime TD (DEN @ LV)",
@@ -9697,14 +9915,23 @@
      "side": "over",
      "line": 0.5,
      "odds": -145,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "win",
+     "final": {
+      "LV": 30.0,
+      "DEN": 31.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 2,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Jonathan Taylor Anytime TD (IND @ TEN)"
+   ],
+   "result": "loss"
   },
   {
    "week": 15,
@@ -9736,7 +9963,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -245,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 171.0,
+     "result": "win",
+     "final": {
+      "CAR": 45.0,
+      "CIN": 20.0
+     }
     },
     {
      "desc": "Sean Tucker 50+ Rushing Yards (NO @ TB)",
@@ -9750,7 +9983,13 @@
      "side": "over",
      "line": 49.5,
      "odds": -245,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 93.0,
+     "result": "win",
+     "final": {
+      "TB": 20.0,
+      "NO": 32.0
+     }
     },
     {
      "desc": "George Pickens 50+ Receiving Yards (DAL @ LAR)",
@@ -9764,14 +10003,21 @@
      "side": "over",
      "line": 49.5,
      "odds": -240,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 90.0,
+     "result": "win",
+     "final": {
+      "LAR": 30.0,
+      "DAL": 23.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 3,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [],
+   "result": "win"
   },
   {
    "week": 15,
@@ -9796,24 +10042,61 @@
    "source_url": "https://x.com/CodyBrownBets/status/2134687539047149585",
    "posted_at": "2026-12-20T16:29:04Z",
    "ticket": "XMASL11",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 121.0,
+   "result": "win",
+   "final": {
+    "CAR": 45.0,
+    "CIN": 20.0
+   }
+  },
+  {
+   "week": 15,
+   "book": "Book B",
+   "source_label": "X post",
+   "odds_source": "stated",
+   "id": "cb-w15-bb-1220",
+   "date": "2026-12-20",
+   "sport": "nfl",
+   "category": "best",
+   "kind": "straight",
+   "desc": "NFL Top Play \u00b7 RJ Harvey Over 24.5 Receiving Yards (DEN @ LV)",
+   "espn_event_id": "401873137",
+   "team": "DEN",
+   "type": "prop",
+   "player": "RJ Harvey",
+   "stat_cat": "receiving",
+   "stat_key": "YDS",
+   "side": "over",
+   "line": 24.5,
+   "odds": -139,
+   "source_url": "https://x.com/CodyBrownBets/status/2134639329183961554",
+   "posted_at": "2026-12-20T13:17:30Z",
+   "ticket": "W15BB",
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 39.0,
+   "result": "win",
+   "final": {
+    "LV": 30.0,
+    "DEN": 31.0
+   }
   }
  ],
  "record": {
   "straight": {
    "overall": {
-    "w": 20,
+    "w": 22,
     "l": 5,
     "p": 1,
-    "units": 4.69,
-    "units_n": 26
+    "units": 5.61,
+    "units_n": 28
    },
    "nfl": {
-    "w": 8,
+    "w": 10,
     "l": 4,
     "p": 0,
-    "units": 0.01,
-    "units_n": 12
+    "units": 0.93,
+    "units_n": 14
    },
    "mlb": {
     "w": 0,
@@ -9839,18 +10122,18 @@
   },
   "parlay": {
    "overall": {
-    "w": 11,
-    "l": 54,
+    "w": 12,
+    "l": 59,
     "p": 0,
-    "units": -31.53,
-    "units_n": 65
+    "units": -34.73,
+    "units_n": 71
    },
    "nfl": {
-    "w": 8,
-    "l": 35,
+    "w": 9,
+    "l": 40,
     "p": 0,
-    "units": -17.3,
-    "units_n": 43
+    "units": -20.5,
+    "units_n": 49
    },
    "mlb": {
     "w": 0,
@@ -9875,18 +10158,18 @@
    }
   },
   "overall": {
-   "w": 20,
+   "w": 22,
    "l": 5,
    "p": 1,
-   "units": 4.69,
-   "units_n": 26
+   "units": 5.61,
+   "units_n": 28
   },
   "nfl": {
-   "w": 8,
+   "w": 10,
    "l": 4,
    "p": 0,
-   "units": 0.01,
-   "units_n": 12
+   "units": 0.93,
+   "units_n": 14
   },
   "mlb": {
    "w": 0,
@@ -9910,36 +10193,36 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 31,
-   "l": 59,
+   "w": 34,
+   "l": 64,
    "p": 1,
-   "units": -26.84,
-   "units_n": 91
+   "units": -29.12,
+   "units_n": 99
   },
   "categories": {
    "best": {
-    "w": 20,
+    "w": 22,
     "l": 5,
     "p": 1,
-    "units": 4.69,
-    "units_n": 26
+    "units": 5.61,
+    "units_n": 28
    },
    "parlays": {
-    "w": 11,
-    "l": 54,
+    "w": 12,
+    "l": 59,
     "p": 0,
-    "units": -31.53,
-    "units_n": 65
+    "units": -34.73,
+    "units_n": 71
    }
   },
   "parlay_legs": {
-   "w": 201,
-   "l": 85,
+   "w": 225,
+   "l": 96,
    "p": 1,
-   "units": 1.73,
-   "units_n": 287
+   "units": 1.77,
+   "units_n": 322
   },
-  "pending": 8,
+  "pending": 1,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
