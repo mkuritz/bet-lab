@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:28Z",
+ "updated": "2026-12-21T00:36Z",
  "rows": [
   {
    "rank": 1,
@@ -51,7 +51,7 @@
   },
   {
    "rank": 13,
-   "player": "Justin Jefferson"
+   "player": "Amon-Ra St. Brown"
   },
   {
    "rank": 14,
@@ -171,7 +171,7 @@
   },
   {
    "rank": 43,
-   "player": "Amon-Ra St. Brown"
+   "player": "Justin Jefferson"
   },
   {
    "rank": 44,
@@ -208,6 +208,22 @@
   {
    "rank": 52,
    "player": "Harrison Wallace III"
+  },
+  {
+   "rank": 53,
+   "player": "T.J. Hockenson"
+  },
+  {
+   "rank": 54,
+   "player": "Aaron Jones Sr."
+  },
+  {
+   "rank": 55,
+   "player": "Jordan Addison"
+  },
+  {
+   "rank": 56,
+   "player": "Jordan Mason"
   }
  ]
 }
