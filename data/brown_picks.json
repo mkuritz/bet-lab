@@ -193,6 +193,20 @@
    "desc": "Lions @ Vikings First Quarter Parlay (3 legs)",
    "reason": "settles on first-quarter stats (1st Q passing, receiving and rushing yards), which are not in the official box score",
    "source_url": "https://x.com/CodyBrownBets/status/2134714627887862258"
+  },
+  {
+   "date": "2026-12-21",
+   "ticket": "FirstQPoints",
+   "desc": "NBA 2+ First Quarter Points Flyer",
+   "reason": "settles on first-quarter player points, a stat not in the official box score; the legs aren't shown on the public ticket either",
+   "source_url": "https://x.com/CodyBrownBets/status/2135081947407712291"
+  },
+  {
+   "date": "2026-12-21",
+   "ticket": "NEKCQ1",
+   "desc": "Patriots @ Chiefs First Quarter SGP",
+   "reason": "settles on first-quarter stats, which are not in the official box score; the legs aren't shown on the public ticket either",
+   "source_url": "https://x.com/CodyBrownBets/status/2135107609388892197"
   }
  ],
  "picks": [
@@ -10080,6 +10094,99 @@
     "LV": 30.0,
     "DEN": 31.0
    }
+  },
+  {
+   "week": 15,
+   "book": "Book B",
+   "source_label": "X post",
+   "odds_source": "stated",
+   "id": "cb-w15-xmas12-1221",
+   "date": "2026-12-21",
+   "sport": "nfl",
+   "category": "best",
+   "kind": "straight",
+   "desc": "Christmas Ladder Bet 12 \u00b7 Patrick Mahomes 175+ Passing Yards (NE @ KC)",
+   "espn_event_id": "401873139",
+   "team": "KC",
+   "type": "prop",
+   "player": "Patrick Mahomes",
+   "stat_cat": "passing",
+   "stat_key": "YDS",
+   "side": "over",
+   "line": 174.5,
+   "odds": -118,
+   "source_url": "https://x.com/CodyBrownBets/status/2135043027240681657",
+   "posted_at": "2026-12-21T16:01:39Z",
+   "ticket": "XMASL12",
+   "odds_note": "Price shown on his posted ticket at release"
+  },
+  {
+   "id": "cb-w15-nekcsgp-1221",
+   "date": "2026-12-21",
+   "week": 15,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "Patriots @ Chiefs MNF SGP (3 legs)",
+   "odds": 190,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2135130431863325005",
+   "source_label": "X post",
+   "posted_at": "2026-12-21T21:48:58Z",
+   "ticket": "NEKCSGP",
+   "boosted_odds": 238,
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to +238 not used for units",
+   "legs": [
+    {
+     "desc": "Kenneth Walker III 10+ Receiving Yards (NE @ KC)",
+     "sport": "nfl",
+     "espn_event_id": "401873139",
+     "team": "KC",
+     "type": "prop",
+     "player": "Kenneth Walker III",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 9.5,
+     "odds": 111,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Hunter Henry 20+ Receiving Yards (NE @ KC)",
+     "sport": "nfl",
+     "espn_event_id": "401873139",
+     "team": "NE",
+     "type": "prop",
+     "player": "Hunter Henry",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 19.5,
+     "odds": -217,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Josh Downs 30+ Receiving Yards (NE @ KC)",
+     "sport": "nfl",
+     "espn_event_id": "401873139",
+     "team": "KC",
+     "type": "prop",
+     "player": "Josh Downs",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 29.5,
+     "odds": 160,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 3,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
   }
  ],
  "record": {
@@ -10222,7 +10329,7 @@
    "units": 1.77,
    "units_n": 322
   },
-  "pending": 1,
+  "pending": 3,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
