@@ -207,6 +207,20 @@
    "desc": "Patriots @ Chiefs First Quarter SGP",
    "reason": "settles on first-quarter stats, which are not in the official box score; the legs aren't shown on the public ticket either",
    "source_url": "https://x.com/CodyBrownBets/status/2135107609388892197"
+  },
+  {
+   "date": "2026-12-22",
+   "ticket": "1Q2Points",
+   "desc": "NBA 2+ First Quarter Points Flyer (12 legs)",
+   "reason": "settles on first-quarter player points, a stat not in the official box score",
+   "source_url": "https://x.com/CodyBrownBets/status/2135398290489303199"
+  },
+  {
+   "date": "2026-12-22",
+   "ticket": "XMASFirstTD",
+   "desc": "Christmas Day Either Or First TD Lotto",
+   "reason": "settles on first touchdown scorer, a stat not in the official box score; the public ticket shows one either-or first-TD lotto line and does not list the individual legs",
+   "source_url": "https://x.com/CodyBrownBets/status/2135473112754049300"
   }
  ],
  "picks": [
@@ -10118,7 +10132,13 @@
    "source_url": "https://x.com/CodyBrownBets/status/2135043027240681657",
    "posted_at": "2026-12-21T16:01:39Z",
    "ticket": "XMASL12",
-   "odds_note": "Price shown on his posted ticket at release"
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 109.0,
+   "result": "loss",
+   "final": {
+    "KC": 20.0,
+    "NE": 23.0
+   }
   },
   {
    "id": "cb-w15-nekcsgp-1221",
@@ -10151,7 +10171,13 @@
      "side": "over",
      "line": 9.5,
      "odds": 111,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 5.0,
+     "result": "loss",
+     "final": {
+      "KC": 20.0,
+      "NE": 23.0
+     }
     },
     {
      "desc": "Hunter Henry 20+ Receiving Yards (NE @ KC)",
@@ -10165,7 +10191,13 @@
      "side": "over",
      "line": 19.5,
      "odds": -217,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 40.0,
+     "result": "win",
+     "final": {
+      "KC": 20.0,
+      "NE": 23.0
+     }
     },
     {
      "desc": "Josh Downs 30+ Receiving Yards (NE @ KC)",
@@ -10179,31 +10211,41 @@
      "side": "over",
      "line": 29.5,
      "odds": 160,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 6.0,
+     "result": "loss",
+     "final": {
+      "KC": 20.0,
+      "NE": 23.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 1,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Kenneth Walker III 10+ Receiving Yards (NE @ KC)",
+    "Josh Downs 30+ Receiving Yards (NE @ KC)"
+   ],
+   "result": "loss"
   }
  ],
  "record": {
   "straight": {
    "overall": {
     "w": 22,
-    "l": 5,
+    "l": 6,
     "p": 1,
-    "units": 5.61,
-    "units_n": 28
+    "units": 4.61,
+    "units_n": 29
    },
    "nfl": {
     "w": 10,
-    "l": 4,
+    "l": 5,
     "p": 0,
-    "units": 0.93,
-    "units_n": 14
+    "units": -0.07,
+    "units_n": 15
    },
    "mlb": {
     "w": 0,
@@ -10230,17 +10272,17 @@
   "parlay": {
    "overall": {
     "w": 12,
-    "l": 59,
+    "l": 60,
     "p": 0,
-    "units": -34.73,
-    "units_n": 71
+    "units": -35.73,
+    "units_n": 72
    },
    "nfl": {
     "w": 9,
-    "l": 40,
+    "l": 41,
     "p": 0,
-    "units": -20.5,
-    "units_n": 49
+    "units": -21.5,
+    "units_n": 50
    },
    "mlb": {
     "w": 0,
@@ -10266,17 +10308,17 @@
   },
   "overall": {
    "w": 22,
-   "l": 5,
+   "l": 6,
    "p": 1,
-   "units": 5.61,
-   "units_n": 28
+   "units": 4.61,
+   "units_n": 29
   },
   "nfl": {
    "w": 10,
-   "l": 4,
+   "l": 5,
    "p": 0,
-   "units": 0.93,
-   "units_n": 14
+   "units": -0.07,
+   "units_n": 15
   },
   "mlb": {
    "w": 0,
@@ -10301,35 +10343,35 @@
   },
   "full_season": {
    "w": 34,
-   "l": 64,
+   "l": 66,
    "p": 1,
-   "units": -29.12,
-   "units_n": 99
+   "units": -31.12,
+   "units_n": 101
   },
   "categories": {
    "best": {
     "w": 22,
-    "l": 5,
+    "l": 6,
     "p": 1,
-    "units": 5.61,
-    "units_n": 28
+    "units": 4.61,
+    "units_n": 29
    },
    "parlays": {
     "w": 12,
-    "l": 59,
+    "l": 60,
     "p": 0,
-    "units": -34.73,
-    "units_n": 71
+    "units": -35.73,
+    "units_n": 72
    }
   },
   "parlay_legs": {
-   "w": 225,
-   "l": 96,
+   "w": 226,
+   "l": 98,
    "p": 1,
-   "units": 1.77,
-   "units_n": 322
+   "units": 0.23,
+   "units_n": 325
   },
-  "pending": 3,
+  "pending": 1,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
