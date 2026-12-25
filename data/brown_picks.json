@@ -221,6 +221,13 @@
    "desc": "Christmas Day Either Or First TD Lotto",
    "reason": "settles on first touchdown scorer, a stat not in the official box score; the public ticket shows one either-or first-TD lotto line and does not list the individual legs",
    "source_url": "https://x.com/CodyBrownBets/status/2135473112754049300"
+  },
+  {
+   "date": "2026-12-25",
+   "ticket": "XMmasNFL",
+   "desc": "All Day Christmas NFL Flyer (9 legs)",
+   "reason": "one leg is an either-player anytime touchdown (Kyren Williams or Blake Corum) that can't be graded from a single player's box-score line",
+   "source_url": "https://x.com/CodyBrownBets/status/2136160585855176750"
   }
  ],
  "picks": [
@@ -10229,16 +10236,845 @@
     "Josh Downs 30+ Receiving Yards (NE @ KC)"
    ],
    "result": "loss"
+  },
+  {
+   "id": "cb-w16-olpg-1223",
+   "date": "2026-12-23",
+   "week": 16,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nba",
+   "desc": "NBA One Leg Per Game Flyer (15 legs)",
+   "odds": 2848,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2135752895681212896",
+   "source_label": "X post",
+   "posted_at": "2026-12-23T15:02:25Z",
+   "ticket": "1LPG1223",
+   "odds_note": "Price shown on his posted ticket at release",
+   "legs": [
+    {
+     "desc": "Wendell Carter Jr. 6+ Rebounds (CHA @ ORL)",
+     "sport": "nba",
+     "espn_event_id": "401910173",
+     "team": "ORL",
+     "type": "prop",
+     "player": "Wendell Carter Jr.",
+     "stat_cat": "",
+     "stat_key": "REB",
+     "side": "over",
+     "line": 5.5,
+     "odds": -378,
+     "odds_source": "stated",
+     "actual": 3.0,
+     "result": "loss",
+     "final": {
+      "ORL": 114.0,
+      "CHA": 129.0
+     }
+    },
+    {
+     "desc": "Trae Young 20+ Pts+Ast (CLE @ WSH)",
+     "sport": "nba",
+     "espn_event_id": "401910174",
+     "team": "WSH",
+     "type": "prop",
+     "player": "Trae Young",
+     "stat_cat": "",
+     "stat_key": "PTS+AST",
+     "side": "over",
+     "line": 19.5,
+     "odds": -496,
+     "odds_source": "stated",
+     "actual": 25.0,
+     "result": "win",
+     "final": {
+      "WSH": 112.0,
+      "CLE": 125.0
+     }
+    },
+    {
+     "desc": "Nickeil Alexander-Walker 20+ Pts+Ast (DET @ ATL)",
+     "sport": "nba",
+     "espn_event_id": "401910172",
+     "team": "ATL",
+     "type": "prop",
+     "player": "Nickeil Alexander-Walker",
+     "stat_cat": "",
+     "stat_key": "PTS+AST",
+     "side": "over",
+     "line": 19.5,
+     "odds": -496,
+     "odds_source": "stated",
+     "actual": 24.0,
+     "result": "win",
+     "final": {
+      "ATL": 129.0,
+      "DET": 102.0
+     }
+    },
+    {
+     "desc": "Giannis Antetokounmpo 35+ Pts+Reb (CHI @ MIA)",
+     "sport": "nba",
+     "espn_event_id": "401910177",
+     "team": "MIA",
+     "type": "prop",
+     "player": "Giannis Antetokounmpo",
+     "stat_cat": "",
+     "stat_key": "PTS+REB",
+     "side": "over",
+     "line": 34.5,
+     "odds": -317,
+     "odds_source": "stated",
+     "actual": 37.0,
+     "result": "win",
+     "final": {
+      "MIA": 110.0,
+      "CHI": 143.0
+     }
+    },
+    {
+     "desc": "Donovan Clingan 8+ Rebounds (POR @ BOS)",
+     "sport": "nba",
+     "espn_event_id": "401910175",
+     "team": "POR",
+     "type": "prop",
+     "player": "Donovan Clingan",
+     "stat_cat": "",
+     "stat_key": "REB",
+     "side": "over",
+     "line": 7.5,
+     "odds": -420,
+     "odds_source": "stated",
+     "actual": 6.0,
+     "result": "loss",
+     "final": {
+      "BOS": 107.0,
+      "POR": 104.0
+     }
+    },
+    {
+     "desc": "Karl-Anthony Towns 15+ Reb+Ast (UTAH @ NY)",
+     "sport": "nba",
+     "espn_event_id": "401910178",
+     "team": "NY",
+     "type": "prop",
+     "player": "Karl-Anthony Towns",
+     "stat_cat": "",
+     "stat_key": "REB+AST",
+     "side": "over",
+     "line": 14.5,
+     "odds": -264,
+     "odds_source": "stated",
+     "actual": 18.0,
+     "result": "win",
+     "final": {
+      "NY": 114.0,
+      "UTAH": 127.0
+     }
+    },
+    {
+     "desc": "Amen Thompson 20+ Pts+Reb (HOU @ PHI)",
+     "sport": "nba",
+     "espn_event_id": "401910179",
+     "team": "HOU",
+     "type": "prop",
+     "player": "Amen Thompson",
+     "stat_cat": "",
+     "stat_key": "PTS+REB",
+     "side": "over",
+     "line": 19.5,
+     "odds": -395,
+     "odds_source": "stated",
+     "actual": 24.0,
+     "result": "win",
+     "final": {
+      "PHI": 97.0,
+      "HOU": 124.0
+     }
+    },
+    {
+     "desc": "Dylan Harper 20+ Pts+Ast (SA @ BKN)",
+     "sport": "nba",
+     "espn_event_id": "401910176",
+     "team": "SA",
+     "type": "prop",
+     "player": "Dylan Harper",
+     "stat_cat": "",
+     "stat_key": "PTS+AST",
+     "side": "over",
+     "line": 19.5,
+     "odds": -352,
+     "odds_source": "stated",
+     "actual": 23.0,
+     "result": "win",
+     "final": {
+      "BKN": 90.0,
+      "SA": 94.0
+     }
+    },
+    {
+     "desc": "Immanuel Quickley 20+ Pts+Ast (TOR @ MEM)",
+     "sport": "nba",
+     "espn_event_id": "401910180",
+     "team": "TOR",
+     "type": "prop",
+     "player": "Immanuel Quickley",
+     "stat_cat": "",
+     "stat_key": "PTS+AST",
+     "side": "over",
+     "line": 19.5,
+     "odds": -433,
+     "odds_source": "stated",
+     "actual": 16.0,
+     "result": "loss",
+     "final": {
+      "MEM": 141.0,
+      "TOR": 104.0
+     }
+    },
+    {
+     "desc": "Rudy Gobert 8+ Rebounds (MIN @ MIL)",
+     "sport": "nba",
+     "espn_event_id": "401910181",
+     "team": "MIN",
+     "type": "prop",
+     "player": "Rudy Gobert",
+     "stat_cat": "",
+     "stat_key": "REB",
+     "side": "over",
+     "line": 7.5,
+     "odds": -632,
+     "odds_source": "stated",
+     "actual": 18.0,
+     "result": "win",
+     "final": {
+      "MIL": 96.0,
+      "MIN": 104.0
+     }
+    },
+    {
+     "desc": "Shai Gilgeous-Alexander 4+ Assists (OKC @ NO)",
+     "sport": "nba",
+     "espn_event_id": "401910182",
+     "team": "OKC",
+     "type": "prop",
+     "player": "Shai Gilgeous-Alexander",
+     "stat_cat": "",
+     "stat_key": "AST",
+     "side": "over",
+     "line": 3.5,
+     "odds": -420,
+     "odds_source": "stated",
+     "actual": 4.0,
+     "result": "win",
+     "final": {
+      "NO": 98.0,
+      "OKC": 108.0
+     }
+    },
+    {
+     "desc": "Devin Booker 30+ Pts+Reb+Ast (IND @ PHX)",
+     "sport": "nba",
+     "espn_event_id": "401910183",
+     "team": "PHX",
+     "type": "prop",
+     "player": "Devin Booker",
+     "stat_cat": "",
+     "stat_key": "PTS+REB+AST",
+     "side": "over",
+     "line": 29.5,
+     "odds": -479,
+     "odds_source": "stated",
+     "actual": 29.0,
+     "result": "loss",
+     "final": {
+      "PHX": 82.0,
+      "IND": 111.0
+     }
+    },
+    {
+     "desc": "Cooper Flagg 30+ Pts+Reb (DAL @ SAC)",
+     "sport": "nba",
+     "espn_event_id": "401910185",
+     "team": "DAL",
+     "type": "prop",
+     "player": "Cooper Flagg",
+     "stat_cat": "",
+     "stat_key": "PTS+REB",
+     "side": "over",
+     "line": 29.5,
+     "odds": -369,
+     "odds_source": "stated",
+     "actual": 46.0,
+     "result": "win",
+     "final": {
+      "SAC": 111.0,
+      "DAL": 117.0
+     }
+    },
+    {
+     "desc": "Luka Doncic 35+ Pts+Reb (DEN @ LAL)",
+     "sport": "nba",
+     "espn_event_id": "401910184",
+     "team": "LAL",
+     "type": "prop",
+     "player": "Luka Doncic",
+     "stat_cat": "",
+     "stat_key": "PTS+REB",
+     "side": "over",
+     "line": 34.5,
+     "odds": -343,
+     "odds_source": "stated",
+     "actual": 26.0,
+     "result": "loss",
+     "final": {
+      "LAL": 110.0,
+      "DEN": 132.0
+     }
+    },
+    {
+     "desc": "Stephen Curry 20+ Points (GS @ LAC)",
+     "sport": "nba",
+     "espn_event_id": "401910186",
+     "team": "GS",
+     "type": "prop",
+     "player": "Stephen Curry",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 19.5,
+     "odds": -369,
+     "odds_source": "stated",
+     "actual": 32.0,
+     "result": "win",
+     "final": {
+      "LAC": 114.0,
+      "GS": 109.0
+     }
+    }
+   ],
+   "result": "loss",
+   "legs_total": 15,
+   "legs_graded": 15,
+   "legs_hit": 10,
+   "legs_push": 0,
+   "sunk_by": [
+    "Wendell Carter Jr. 6+ Rebounds (CHA @ ORL)",
+    "Donovan Clingan 8+ Rebounds (POR @ BOS)",
+    "Immanuel Quickley 20+ Pts+Ast (TOR @ MEM)",
+    "Devin Booker 30+ Pts+Reb+Ast (IND @ PHX)",
+    "Luka Doncic 35+ Pts+Reb (DEN @ LAL)"
+   ]
+  },
+  {
+   "id": "cb-w16-par-1223",
+   "date": "2026-12-23",
+   "week": 16,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nba",
+   "desc": "NBA Parlay (4 legs)",
+   "odds": 256,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2135783213767491931",
+   "source_label": "X post",
+   "posted_at": "2026-12-23T17:02:53Z",
+   "ticket": "NBA1223",
+   "odds_note": "Price shown on his posted ticket at release",
+   "legs": [
+    {
+     "desc": "Jarrett Allen 20+ Pts+Reb+Ast (CLE @ WSH)",
+     "sport": "nba",
+     "espn_event_id": "401910174",
+     "team": "CLE",
+     "type": "prop",
+     "player": "Jarrett Allen",
+     "stat_cat": "",
+     "stat_key": "PTS+REB+AST",
+     "side": "over",
+     "line": 19.5,
+     "odds": -260,
+     "odds_source": "stated",
+     "actual": 32.0,
+     "result": "win",
+     "final": {
+      "WSH": 112.0,
+      "CLE": 125.0
+     }
+    },
+    {
+     "desc": "Giannis Antetokounmpo 25+ Points (CHI @ MIA)",
+     "sport": "nba",
+     "espn_event_id": "401910177",
+     "team": "MIA",
+     "type": "prop",
+     "player": "Giannis Antetokounmpo",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 24.5,
+     "odds": -240,
+     "odds_source": "stated",
+     "actual": 28.0,
+     "result": "win",
+     "final": {
+      "MIA": 110.0,
+      "CHI": 143.0
+     }
+    },
+    {
+     "desc": "Devin Vassell 15+ Pts+Reb+Ast (SA @ BKN)",
+     "sport": "nba",
+     "espn_event_id": "401910176",
+     "team": "SA",
+     "type": "prop",
+     "player": "Devin Vassell",
+     "stat_cat": "",
+     "stat_key": "PTS+REB+AST",
+     "side": "over",
+     "line": 14.5,
+     "odds": -295,
+     "odds_source": "stated",
+     "actual": 10.0,
+     "result": "loss",
+     "final": {
+      "BKN": 90.0,
+      "SA": 94.0
+     }
+    },
+    {
+     "desc": "Darius Garland 6+ Assists (GS @ LAC)",
+     "sport": "nba",
+     "espn_event_id": "401910186",
+     "team": "LAC",
+     "type": "prop",
+     "player": "Darius Garland",
+     "stat_cat": "",
+     "stat_key": "AST",
+     "side": "over",
+     "line": 5.5,
+     "odds": -280,
+     "odds_source": "stated",
+     "actual": 2.0,
+     "result": "loss",
+     "final": {
+      "LAC": 114.0,
+      "GS": 109.0
+     }
+    }
+   ],
+   "result": "loss",
+   "legs_total": 4,
+   "legs_graded": 4,
+   "legs_hit": 2,
+   "legs_push": 0,
+   "sunk_by": [
+    "Devin Vassell 15+ Pts+Reb+Ast (SA @ BKN)",
+    "Darius Garland 6+ Assists (GS @ LAC)"
+   ]
+  },
+  {
+   "id": "cb-w16-bb-1223",
+   "date": "2026-12-23",
+   "week": 16,
+   "category": "best",
+   "kind": "straight",
+   "type": "prop",
+   "sport": "nba",
+   "desc": "NBA Top Play \u00b7 Dyson Daniels Over 14.5 Reb+Ast (DET @ ATL)",
+   "espn_event_id": "401910172",
+   "team": "ATL",
+   "player": "Dyson Daniels",
+   "stat_cat": "",
+   "stat_key": "REB+AST",
+   "side": "over",
+   "line": 14.5,
+   "odds": -140,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2135804364719595713",
+   "source_label": "X post",
+   "posted_at": "2026-12-23T18:26:56Z",
+   "ticket": "NBABB1223",
+   "odds_note": "Price shown on his posted ticket at release",
+   "actual": 12.0,
+   "result": "loss",
+   "final": {
+    "ATL": 129.0,
+    "DET": 102.0
+   }
+  },
+  {
+   "id": "cb-w16-housgp-1224",
+   "date": "2026-12-24",
+   "week": 16,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "Texans @ Eagles Christmas Eve SGP (3 legs)",
+   "odds": 171,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2136130528604811297",
+   "source_label": "X post",
+   "posted_at": "2026-12-24T16:03:00Z",
+   "ticket": "HOUPHISGP",
+   "boosted_odds": 214,
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to +214 not used for units",
+   "legs": [
+    {
+     "desc": "DeVonta Smith 4+ Receptions (HOU @ PHI)",
+     "sport": "nfl",
+     "espn_event_id": "401873140",
+     "team": "PHI",
+     "type": "prop",
+     "player": "DeVonta Smith",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 3.5,
+     "odds": -331,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Woody Marks 30+ Rushing Yards (HOU @ PHI)",
+     "sport": "nfl",
+     "espn_event_id": "401873140",
+     "team": "HOU",
+     "type": "prop",
+     "player": "Woody Marks",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -233,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Tank Bigsby 40+ Rushing Yards (HOU @ PHI)",
+     "sport": "nfl",
+     "espn_event_id": "401873140",
+     "team": "PHI",
+     "type": "prop",
+     "player": "Tank Bigsby",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 39.5,
+     "odds": -313,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 3,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
+  },
+  {
+   "id": "cb-w16-nbaxmas-1225",
+   "date": "2026-12-25",
+   "week": 16,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nba",
+   "desc": "NBA Christmas All Day Flyer (10 legs)",
+   "odds": 820,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2136190310174572961",
+   "source_label": "X post",
+   "posted_at": "2026-12-24T20:00:33Z",
+   "ticket": "NBAXmas",
+   "odds_note": "Price shown on his posted ticket at release",
+   "legs": [
+    {
+     "desc": "Victor Wembanyama 35+ Pts+Reb (SA @ NY)",
+     "sport": "nba",
+     "espn_event_id": "401909097",
+     "team": "SA",
+     "type": "prop",
+     "player": "Victor Wembanyama",
+     "stat_cat": "",
+     "stat_key": "PTS+REB",
+     "side": "over",
+     "line": 34.5,
+     "odds": -462,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "OG Anunoby 10+ Points (SA @ NY)",
+     "sport": "nba",
+     "espn_event_id": "401909097",
+     "team": "NY",
+     "type": "prop",
+     "player": "OG Anunoby",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 9.5,
+     "odds": -593,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Davion Mitchell 6+ Assists (MIA @ BOS)",
+     "sport": "nba",
+     "espn_event_id": "401909098",
+     "team": "MIA",
+     "type": "prop",
+     "player": "Davion Mitchell",
+     "stat_cat": "",
+     "stat_key": "AST",
+     "side": "over",
+     "line": 5.5,
+     "odds": -501,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Jayson Tatum 6+ Rebounds (MIA @ BOS)",
+     "sport": "nba",
+     "espn_event_id": "401909098",
+     "team": "BOS",
+     "type": "prop",
+     "player": "Jayson Tatum",
+     "stat_cat": "",
+     "stat_key": "REB",
+     "side": "over",
+     "line": 5.5,
+     "odds": -563,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "LeBron James 15+ Points (PHI @ LAL)",
+     "sport": "nba",
+     "espn_event_id": "401909099",
+     "team": "PHI",
+     "type": "prop",
+     "player": "LeBron James",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 14.5,
+     "odds": -392,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Jaylen Brown 4+ Rebounds (PHI @ LAL)",
+     "sport": "nba",
+     "espn_event_id": "401909099",
+     "team": "PHI",
+     "type": "prop",
+     "player": "Jaylen Brown",
+     "stat_cat": "",
+     "stat_key": "REB",
+     "side": "over",
+     "line": 3.5,
+     "odds": -533,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "LaMelo Ball 6+ Assists (OKC @ MIN)",
+     "sport": "nba",
+     "espn_event_id": "401909100",
+     "team": "MIN",
+     "type": "prop",
+     "player": "LaMelo Ball",
+     "stat_cat": "",
+     "stat_key": "AST",
+     "side": "over",
+     "line": 5.5,
+     "odds": -371,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Jared McCain 15+ Pts+Reb (OKC @ MIN)",
+     "sport": "nba",
+     "espn_event_id": "401909100",
+     "team": "OKC",
+     "type": "prop",
+     "player": "Jared McCain",
+     "stat_cat": "",
+     "stat_key": "PTS+REB",
+     "side": "over",
+     "line": 14.5,
+     "odds": -321,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Yaxel Lendeborg 15+ Points (DEN @ GS)",
+     "sport": "nba",
+     "espn_event_id": "401909101",
+     "team": "GS",
+     "type": "prop",
+     "player": "Yaxel Lendeborg",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 14.5,
+     "odds": -391,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Rui Hachimura 4+ Rebounds (DEN @ GS)",
+     "sport": "nba",
+     "espn_event_id": "401909101",
+     "team": "DEN",
+     "type": "prop",
+     "player": "Rui Hachimura",
+     "stat_cat": "",
+     "stat_key": "REB",
+     "side": "over",
+     "line": 3.5,
+     "odds": -484,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 10,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
+  },
+  {
+   "id": "cb-w16-csxmas-1225",
+   "date": "2026-12-25",
+   "week": 16,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "multi",
+   "desc": "Christmas Cross Sport Lotto (7 legs)",
+   "odds": 12922,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2136212796186780035",
+   "source_label": "X post",
+   "posted_at": "2026-12-24T21:29:54Z",
+   "ticket": "CSXMAS",
+   "boosted_odds": 19383,
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to +19383 not used for units",
+   "legs": [
+    {
+     "desc": "Victor Wembanyama Over 29.5 Points (SA @ NY)",
+     "sport": "nba",
+     "espn_event_id": "401909097",
+     "team": "SA",
+     "type": "prop",
+     "player": "Victor Wembanyama",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -135,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Kyle Monangai Anytime TD (GB @ CHI)",
+     "sport": "nfl",
+     "espn_event_id": "401873141",
+     "team": "CHI",
+     "type": "prop",
+     "player": "Kyle Monangai",
+     "stat_cat": "td",
+     "stat_key": "TD",
+     "side": "over",
+     "line": 0.5,
+     "odds": 125,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Giannis Antetokounmpo 30+ Points (MIA @ BOS)",
+     "sport": "nba",
+     "espn_event_id": "401909098",
+     "team": "MIA",
+     "type": "prop",
+     "player": "Giannis Antetokounmpo",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 29.5,
+     "odds": 177,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Josh Allen Anytime TD (BUF @ DEN)",
+     "sport": "nfl",
+     "espn_event_id": "401873142",
+     "team": "BUF",
+     "type": "prop",
+     "player": "Josh Allen",
+     "stat_cat": "td",
+     "stat_key": "TD",
+     "side": "over",
+     "line": 0.5,
+     "odds": -140,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Shai Gilgeous-Alexander 30+ Points (OKC @ MIN)",
+     "sport": "nba",
+     "espn_event_id": "401909100",
+     "team": "OKC",
+     "type": "prop",
+     "player": "Shai Gilgeous-Alexander",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -181,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Jaxon Smith-Njigba Anytime TD (LAR @ SEA)",
+     "sport": "nfl",
+     "espn_event_id": "401873143",
+     "team": "SEA",
+     "type": "prop",
+     "player": "Jaxon Smith-Njigba",
+     "stat_cat": "td",
+     "stat_key": "TD",
+     "side": "over",
+     "line": 0.5,
+     "odds": -105,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Stephen Curry 30+ Points (DEN @ GS)",
+     "sport": "nba",
+     "espn_event_id": "401909101",
+     "team": "GS",
+     "type": "prop",
+     "player": "Stephen Curry",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 29.5,
+     "odds": 131,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 7,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
   }
  ],
  "record": {
   "straight": {
    "overall": {
     "w": 22,
-    "l": 6,
+    "l": 7,
     "p": 1,
-    "units": 4.61,
-    "units_n": 29
+    "units": 3.61,
+    "units_n": 30
    },
    "nfl": {
     "w": 10,
@@ -10256,10 +11092,10 @@
    },
    "nba": {
     "w": 12,
-    "l": 1,
+    "l": 2,
     "p": 1,
-    "units": 4.68,
-    "units_n": 14
+    "units": 3.68,
+    "units_n": 15
    },
    "ncaaf": {
     "w": 0,
@@ -10272,10 +11108,10 @@
   "parlay": {
    "overall": {
     "w": 12,
-    "l": 60,
+    "l": 62,
     "p": 0,
-    "units": -35.73,
-    "units_n": 72
+    "units": -37.73,
+    "units_n": 74
    },
    "nfl": {
     "w": 9,
@@ -10293,10 +11129,10 @@
    },
    "nba": {
     "w": 3,
-    "l": 18,
+    "l": 20,
     "p": 0,
-    "units": -13.23,
-    "units_n": 21
+    "units": -15.23,
+    "units_n": 23
    },
    "ncaaf": {
     "w": 0,
@@ -10308,10 +11144,10 @@
   },
   "overall": {
    "w": 22,
-   "l": 6,
+   "l": 7,
    "p": 1,
-   "units": 4.61,
-   "units_n": 29
+   "units": 3.61,
+   "units_n": 30
   },
   "nfl": {
    "w": 10,
@@ -10329,10 +11165,10 @@
   },
   "nba": {
    "w": 12,
-   "l": 1,
+   "l": 2,
    "p": 1,
-   "units": 4.68,
-   "units_n": 14
+   "units": 3.68,
+   "units_n": 15
   },
   "ncaaf": {
    "w": 0,
@@ -10343,35 +11179,35 @@
   },
   "full_season": {
    "w": 34,
-   "l": 66,
+   "l": 69,
    "p": 1,
-   "units": -31.12,
-   "units_n": 101
+   "units": -34.12,
+   "units_n": 104
   },
   "categories": {
    "best": {
     "w": 22,
-    "l": 6,
+    "l": 7,
     "p": 1,
-    "units": 4.61,
-    "units_n": 29
+    "units": 3.61,
+    "units_n": 30
    },
    "parlays": {
     "w": 12,
-    "l": 60,
+    "l": 62,
     "p": 0,
-    "units": -35.73,
-    "units_n": 72
+    "units": -37.73,
+    "units_n": 74
    }
   },
   "parlay_legs": {
-   "w": 226,
-   "l": 98,
+   "w": 238,
+   "l": 105,
    "p": 1,
-   "units": 0.23,
-   "units_n": 325
+   "units": -3.4,
+   "units_n": 344
   },
-  "pending": 1,
+  "pending": 4,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
