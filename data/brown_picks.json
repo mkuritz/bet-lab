@@ -228,6 +228,27 @@
    "desc": "All Day Christmas NFL Flyer (9 legs)",
    "reason": "one leg is an either-player anytime touchdown (Kyren Williams or Blake Corum) that can't be graded from a single player's box-score line",
    "source_url": "https://x.com/CodyBrownBets/status/2136160585855176750"
+  },
+  {
+   "date": "2026-12-25",
+   "ticket": "GBCHISGP",
+   "desc": "Packers @ Bears SGP (4 legs)",
+   "reason": "one leg is an either-player anytime touchdown (Luther Burden III or Christian Watson) that can't be graded from a single player's box-score line",
+   "source_url": "https://x.com/CodyBrownBets/status/2136478459119514016"
+  },
+  {
+   "date": "2026-12-25",
+   "ticket": "BUFDEN1QTR",
+   "desc": "Bills @ Broncos First Quarter Parlay (2 legs)",
+   "reason": "settles on first-quarter stats (1st Qtr receiving yards), which are not in the official box score",
+   "source_url": "https://x.com/CodyBrownBets/status/2136539585035502047"
+  },
+  {
+   "date": "2026-12-25",
+   "ticket": "LASEASGP",
+   "desc": "Rams @ Seahawks SGP (3 legs)",
+   "reason": "one leg is an either-player anytime touchdown (Jaxon Smith-Njigba or Blake Corum) that can't be graded from a single player's box-score line",
+   "source_url": "https://x.com/CodyBrownBets/status/2136570041696915521"
   }
  ],
  "picks": [
@@ -10740,7 +10761,13 @@
      "side": "over",
      "line": 3.5,
      "odds": -331,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 3.0,
+     "result": "loss",
+     "final": {
+      "PHI": 13.0,
+      "HOU": 17.0
+     }
     },
     {
      "desc": "Woody Marks 30+ Rushing Yards (HOU @ PHI)",
@@ -10754,7 +10781,13 @@
      "side": "over",
      "line": 29.5,
      "odds": -233,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 68.0,
+     "result": "win",
+     "final": {
+      "PHI": 13.0,
+      "HOU": 17.0
+     }
     },
     {
      "desc": "Tank Bigsby 40+ Rushing Yards (HOU @ PHI)",
@@ -10768,14 +10801,23 @@
      "side": "over",
      "line": 39.5,
      "odds": -313,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 69.0,
+     "result": "win",
+     "final": {
+      "PHI": 13.0,
+      "HOU": 17.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 2,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "DeVonta Smith 4+ Receptions (HOU @ PHI)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w16-nbaxmas-1225",
@@ -10807,7 +10849,13 @@
      "side": "over",
      "line": 34.5,
      "odds": -462,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 54.0,
+     "result": "win",
+     "final": {
+      "NY": 91.0,
+      "SA": 93.0
+     }
     },
     {
      "desc": "OG Anunoby 10+ Points (SA @ NY)",
@@ -10821,7 +10869,13 @@
      "side": "over",
      "line": 9.5,
      "odds": -593,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 8.0,
+     "result": "loss",
+     "final": {
+      "NY": 91.0,
+      "SA": 93.0
+     }
     },
     {
      "desc": "Davion Mitchell 6+ Assists (MIA @ BOS)",
@@ -10835,7 +10889,13 @@
      "side": "over",
      "line": 5.5,
      "odds": -501,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 2.0,
+     "result": "loss",
+     "final": {
+      "BOS": 131.0,
+      "MIA": 85.0
+     }
     },
     {
      "desc": "Jayson Tatum 6+ Rebounds (MIA @ BOS)",
@@ -10849,7 +10909,13 @@
      "side": "over",
      "line": 5.5,
      "odds": -563,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 4.0,
+     "result": "loss",
+     "final": {
+      "BOS": 131.0,
+      "MIA": 85.0
+     }
     },
     {
      "desc": "LeBron James 15+ Points (PHI @ LAL)",
@@ -10863,7 +10929,13 @@
      "side": "over",
      "line": 14.5,
      "odds": -392,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 24.0,
+     "result": "win",
+     "final": {
+      "LAL": 104.0,
+      "PHI": 126.0
+     }
     },
     {
      "desc": "Jaylen Brown 4+ Rebounds (PHI @ LAL)",
@@ -10877,7 +10949,13 @@
      "side": "over",
      "line": 3.5,
      "odds": -533,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 3.0,
+     "result": "loss",
+     "final": {
+      "LAL": 104.0,
+      "PHI": 126.0
+     }
     },
     {
      "desc": "LaMelo Ball 6+ Assists (OKC @ MIN)",
@@ -10937,10 +11015,16 @@
     }
    ],
    "legs_total": 10,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 6,
+   "legs_hit": 2,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "OG Anunoby 10+ Points (SA @ NY)",
+    "Davion Mitchell 6+ Assists (MIA @ BOS)",
+    "Jayson Tatum 6+ Rebounds (MIA @ BOS)",
+    "Jaylen Brown 4+ Rebounds (PHI @ LAL)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w16-csxmas-1225",
@@ -10973,7 +11057,13 @@
      "side": "over",
      "line": 29.5,
      "odds": -135,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 41.0,
+     "result": "win",
+     "final": {
+      "NY": 91.0,
+      "SA": 93.0
+     }
     },
     {
      "desc": "Kyle Monangai Anytime TD (GB @ CHI)",
@@ -10987,7 +11077,13 @@
      "side": "over",
      "line": 0.5,
      "odds": 125,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "CHI": 21.0,
+      "GB": 19.0
+     }
     },
     {
      "desc": "Giannis Antetokounmpo 30+ Points (MIA @ BOS)",
@@ -11001,7 +11097,13 @@
      "side": "over",
      "line": 29.5,
      "odds": 177,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 21.0,
+     "result": "loss",
+     "final": {
+      "BOS": 131.0,
+      "MIA": 85.0
+     }
     },
     {
      "desc": "Josh Allen Anytime TD (BUF @ DEN)",
@@ -11015,7 +11117,13 @@
      "side": "over",
      "line": 0.5,
      "odds": -140,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "DEN": 20.0,
+      "BUF": 24.0
+     }
     },
     {
      "desc": "Shai Gilgeous-Alexander 30+ Points (OKC @ MIN)",
@@ -11061,10 +11169,105 @@
     }
    ],
    "legs_total": 7,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 4,
+   "legs_hit": 1,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Kyle Monangai Anytime TD (GB @ CHI)",
+    "Giannis Antetokounmpo 30+ Points (MIA @ BOS)",
+    "Josh Allen Anytime TD (BUF @ DEN)"
+   ],
+   "result": "loss"
+  },
+  {
+   "id": "cb-w16-miabossgp-1225",
+   "date": "2026-12-25",
+   "week": 16,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nba",
+   "desc": "Heat @ Celtics SGP (3 legs)",
+   "odds": 192,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2136508626307260897",
+   "source_label": "X post",
+   "posted_at": "2026-12-25T17:05:25Z",
+   "ticket": "MIABOSSGP",
+   "boosted_odds": 250,
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to +250 not used for units",
+   "legs": [
+    {
+     "desc": "Paul George 17+ Points (MIA @ BOS)",
+     "sport": "nba",
+     "espn_event_id": "401909098",
+     "team": "BOS",
+     "type": "prop",
+     "player": "Paul George",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 16.5,
+     "odds": -251,
+     "odds_source": "stated",
+     "actual": 6.0,
+     "result": "loss",
+     "final": {
+      "BOS": 131.0,
+      "MIA": 85.0
+     }
+    },
+    {
+     "desc": "Jayson Tatum 41+ Pts+Reb+Ast (MIA @ BOS)",
+     "sport": "nba",
+     "espn_event_id": "401909098",
+     "team": "BOS",
+     "type": "prop",
+     "player": "Jayson Tatum",
+     "stat_cat": "",
+     "stat_key": "PTS+REB+AST",
+     "side": "over",
+     "line": 40.5,
+     "odds": -213,
+     "odds_source": "stated",
+     "actual": 43.0,
+     "result": "win",
+     "final": {
+      "BOS": 131.0,
+      "MIA": 85.0
+     }
+    },
+    {
+     "desc": "Klay Thompson 3+ 3PTM (MIA @ BOS)",
+     "sport": "nba",
+     "espn_event_id": "401909098",
+     "team": "MIA",
+     "type": "prop",
+     "player": "Klay Thompson",
+     "stat_cat": "",
+     "stat_key": "3PT",
+     "side": "over",
+     "line": 2.5,
+     "odds": -253,
+     "odds_source": "stated",
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "BOS": 131.0,
+      "MIA": 85.0
+     }
+    }
+   ],
+   "legs_total": 3,
+   "legs_graded": 3,
+   "legs_hit": 1,
+   "legs_push": 0,
+   "sunk_by": [
+    "Paul George 17+ Points (MIA @ BOS)",
+    "Klay Thompson 3+ 3PTM (MIA @ BOS)"
+   ],
+   "result": "loss"
   }
  ],
  "record": {
@@ -11108,17 +11311,17 @@
   "parlay": {
    "overall": {
     "w": 12,
-    "l": 62,
+    "l": 66,
     "p": 0,
-    "units": -37.73,
-    "units_n": 74
+    "units": -41.73,
+    "units_n": 78
    },
    "nfl": {
     "w": 9,
-    "l": 41,
+    "l": 42,
     "p": 0,
-    "units": -21.5,
-    "units_n": 50
+    "units": -22.5,
+    "units_n": 51
    },
    "mlb": {
     "w": 0,
@@ -11129,10 +11332,10 @@
    },
    "nba": {
     "w": 3,
-    "l": 20,
+    "l": 22,
     "p": 0,
-    "units": -15.23,
-    "units_n": 23
+    "units": -17.23,
+    "units_n": 25
    },
    "ncaaf": {
     "w": 0,
@@ -11179,10 +11382,10 @@
   },
   "full_season": {
    "w": 34,
-   "l": 69,
+   "l": 73,
    "p": 1,
-   "units": -34.12,
-   "units_n": 104
+   "units": -38.12,
+   "units_n": 108
   },
   "categories": {
    "best": {
@@ -11194,20 +11397,20 @@
    },
    "parlays": {
     "w": 12,
-    "l": 62,
+    "l": 66,
     "p": 0,
-    "units": -37.73,
-    "units_n": 74
+    "units": -41.73,
+    "units_n": 78
    }
   },
   "parlay_legs": {
-   "w": 238,
-   "l": 105,
+   "w": 244,
+   "l": 115,
    "p": 1,
-   "units": -3.4,
-   "units_n": 344
+   "units": -10.97,
+   "units_n": 360
   },
-  "pending": 4,
+  "pending": 1,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }

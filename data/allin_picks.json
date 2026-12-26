@@ -4991,7 +4991,12 @@
    "episode_date": "2026-12-23",
    "id": "aic-w16-190",
    "team": "GB",
-   "line": 3.5
+   "line": 3.5,
+   "result": "win",
+   "final": {
+    "CHI": 21.0,
+    "GB": 19.0
+   }
   },
   {
    "sport": "nfl",
@@ -5008,7 +5013,12 @@
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-16-the-christmas-slate/",
    "episode_date": "2026-12-23",
    "id": "aic-w16-191",
-   "team": "GB"
+   "team": "GB",
+   "result": "loss",
+   "final": {
+    "CHI": 21.0,
+    "GB": 19.0
+   }
   },
   {
    "sport": "nfl",
@@ -5025,7 +5035,12 @@
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-16-the-christmas-slate/",
    "episode_date": "2026-12-23",
    "id": "aic-w16-192",
-   "team": "CHI"
+   "team": "CHI",
+   "result": "win",
+   "final": {
+    "CHI": 21.0,
+    "GB": 19.0
+   }
   },
   {
    "sport": "nfl",
@@ -5043,7 +5058,12 @@
    "episode_date": "2026-12-23",
    "id": "aic-w16-193",
    "team": "DEN",
-   "line": 3
+   "line": 3,
+   "result": "loss",
+   "final": {
+    "DEN": 20.0,
+    "BUF": 24.0
+   }
   },
   {
    "sport": "nfl",
@@ -5061,7 +5081,12 @@
    "episode_date": "2026-12-23",
    "id": "aic-w16-194",
    "side": "under",
-   "line": 53
+   "line": 53,
+   "result": "win",
+   "final": {
+    "DEN": 20.0,
+    "BUF": 24.0
+   }
   },
   {
    "sport": "nfl",
@@ -5283,18 +5308,18 @@
  "record": {
   "straight": {
    "overall": {
-    "w": 92,
-    "l": 92,
+    "w": 95,
+    "l": 94,
     "p": 5,
-    "units": -5.87,
-    "units_n": 184
+    "units": -5.51,
+    "units_n": 189
    },
    "nfl": {
-    "w": 85,
-    "l": 86,
+    "w": 88,
+    "l": 88,
     "p": 5,
-    "units": -6.02,
-    "units_n": 171
+    "units": -5.67,
+    "units_n": 176
    },
    "mlb": {
     "w": 2,
@@ -5356,18 +5381,18 @@
    }
   },
   "overall": {
-   "w": 92,
-   "l": 92,
+   "w": 95,
+   "l": 94,
    "p": 5,
-   "units": -5.87,
-   "units_n": 184
+   "units": -5.51,
+   "units_n": 189
   },
   "nfl": {
-   "w": 85,
-   "l": 86,
+   "w": 88,
+   "l": 88,
    "p": 5,
-   "units": -6.02,
-   "units_n": 171
+   "units": -5.67,
+   "units_n": 176
   },
   "mlb": {
    "w": 2,
@@ -5397,7 +5422,7 @@
    "units": 4.2,
    "units_n": 29
   },
-  "pending": 17,
+  "pending": 12,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
