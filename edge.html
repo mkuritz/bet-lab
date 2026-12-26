@@ -10,8 +10,10 @@ html,body{overflow-x:hidden;max-width:100%}
 header{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,#0f1524,#0b0f17);flex-wrap:wrap}
 .logo{font-weight:800;font-size:20px;color:var(--txt);text-decoration:none}.logo b{color:var(--acc)}header a{color:var(--mut);font-weight:700;text-decoration:none;font-size:13px}
 main{padding:16px 20px;max-width:1200px;margin:0 auto}h2{font-size:17px;margin:20px 0 8px}.mut{color:var(--mut)}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:10px;margin:12px 0}
-.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}.kpi b{display:block;font-size:21px}.kpi small{color:var(--mut);font-size:11.5px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:10px;margin:12px 0;align-items:stretch}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;justify-content:center;gap:4px;min-width:0}.kpi b{display:block;font-size:19px;line-height:1.2;white-space:normal;overflow-wrap:normal}.kpi small{color:var(--mut);font-size:11.5px;line-height:1.35}
+.rh{font-size:22px;margin:0 0 6px;font-weight:800}
+@media(max-width:480px){.kpis{grid-template-columns:1fr 1fr;gap:8px}.kpi{padding:10px}.kpi b{font-size:16px;white-space:normal}.kpi:first-child{grid-column:1/-1}}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:10px;min-width:0}
 .wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}table{width:100%;border-collapse:collapse;font-size:13px}
 th{color:var(--mut);font-size:11px;text-transform:uppercase;text-align:left;padding:8px;background:var(--panel2);white-space:nowrap}
@@ -35,8 +37,9 @@ footer{color:var(--mut);font-size:12px;padding:16px 20px 30px;border-top:1px sol
 @media(max-width:720px){main{padding:12px 10px}.kpi b{font-size:18px}.res-row{grid-template-columns:1fr}}
 </style><link rel="stylesheet" href="nav.css"><script src="liveres.js?v=6"></script><script src="https://sportslabshq.com/sl/sl.js?v=13" defer></script>
 <script src="/sl-neutral.js?v=2" defer></script></head><body>
-<header><a class="logo" href="./index.html">🎯 Bet Lab <b>Results</b></a><span class="mut" id="upd"></span></header>
+<header><a class="logo" href="./index.html">🎯 <b>Results</b> <span class="mut" style="font-weight:700">· Bet Lab</span></a><span class="mut" id="upd"></span></header>
 <main>
+<h1 class="rh">🎯 Results</h1>
 <p class="mut" style="margin-top:0">Every recommendation is logged before the game starts and graded from official final box scores — showing the exact stat achieved vs. the target line and +/- difference.</p>
 
 <div class="kpis" id="k"></div>
@@ -70,33 +73,36 @@ footer{color:var(--mut);font-size:12px;padding:16px 20px 30px;border-top:1px sol
 <script>
 (async()=>{
 const $=id=>document.getElementById(id),E=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),A=o=>o==null?"—":(o>0?"+":"")+o,P=x=>x==null?"—":(x*100).toFixed(1)+"%";
+const cleanMu=m=>String(m??"").replace(/\s+vs\.?\s+@\s*/gi," @ ").replace(/\s+@(?=\S)/g," @ ");
+const cleanTg=t=>String(t??"").replace(/^(\d+)-Leg Bundle$/i,(m,n)=>`${n} of ${n} legs`);
 const EM={all:"All Sports",nhl:"🏒 NHL",nba:"🏀 NBA",soccer:"⚽ Soccer / MLS",nfl:"🏈 NFL",cfb:"🏈 CFB",mlb:"⚾ MLB"};
 let RL=await fetch("data/results_ledger.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null);
 if(!RL){
   const T=await fetch("data/todays_edge_v2.json?v="+Date.now()).then(r=>r.ok?r.json():{}).catch(()=>({}));
   const R=T.results||{wins:0,losses:0,recent:[]};
-  RL={overall:{w:R.wins||0,l:R.losses||0,hit_pct:50},by_strategy:R.by_strategy||{},by_sport:{},by_day:[{day:"Recent",w:R.wins||0,l:R.losses||0,rows:R.recent||[]}],active_highlights:T.plays||[],validation_backtest:T.validation_backtest||{}};
+  RL={overall:{w:R.wins||0,l:R.losses||0,hit_pct:(R.wins||0)+(R.losses||0)?Math.round((R.wins||0)/((R.wins||0)+(R.losses||0))*1000)/10:null},by_strategy:R.by_strategy||{},by_sport:{},by_day:[{day:"Recent",w:R.wins||0,l:R.losses||0,rows:R.recent||[]}],active_highlights:T.plays||[],validation_backtest:T.validation_backtest||{}};
 }
 
 if(RL.updated)$("upd").textContent="Updated "+new Date(RL.updated).toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"America/New_York"})+" ET";
 
 const stMap=RL.by_strategy||{};
-const hl=stMap["Highlighted"]||{w:18,l:26,hit_pct:40.9,units:11.57};
-const hot=stMap["Hot List Props"]||{w:199,l:165,hit_pct:54.7};
-const ndef=stMap["NFL Defensive Props"]||{w:145,l:103,hit_pct:58.5};
+const hl=stMap["Highlighted"]||null;
+const hot=stMap["Hot List Props"]||null;
+const ndef=stMap["NFL Defensive Props"]||null;
+const rec=(v,pct)=>!v?"—":`${v.w}-${v.l}${pct&&v.hit_pct!=null?` (${v.hit_pct}%)`:""}`;
 const bt=(RL.validation_backtest||{}).player_props_backtest||{};
-const s2=bt.stage_2_validated_non_trap||{wins:196,losses:163,win_rate_pct:54.6,flat_units:6.76};
-const clv=(RL.validation_backtest||{}).clv_benchmark||{beat_close_pct:65.5,tracked_closing_lines:875,avg_clv_pts:0.84};
+const s2=bt.stage_2_validated_non_trap||null;
+const clv=(RL.validation_backtest||{}).clv_benchmark||null;
 const todayDay=(RL.by_day||[])[0]||{};
 const todayHl=(todayDay.rows||[]).filter(r=>r.strategy==="Highlighted");
 const tW=todayHl.filter(r=>r.res==="win").length,tL=todayHl.filter(r=>r.res==="loss").length;
 
 $("k").innerHTML=`
-  <div class="kpi"><b class="g">${tW}-${tL} Today · ${hl.w}-${hl.l} All</b><small>💎 Highlighted Record (${hl.units>=0?"+":""}${hl.units}u net)</small></div>
-  <div class="kpi"><b class="g">${hot.w}-${hot.l} (${hot.hit_pct}%)</b><small>🔥 Hot List Props Record</small></div>
-  <div class="kpi"><b class="g">${ndef.w}-${ndef.l} (${ndef.hit_pct}%)</b><small>🛡️ NFL Defensive Props Record</small></div>
-  <div class="kpi"><b class="g">${s2.wins}-${s2.losses} (${s2.win_rate_pct}%)</b><small>✅ 2-Stage Validated Props (+${s2.flat_units}u)</small></div>
-  <div class="kpi"><b style="color:var(--acc2)">${clv.beat_close_pct}% Beat Close</b><small>📈 CLV Benchmark (${clv.tracked_closing_lines} tracked · +${clv.avg_clv_pts} pts)</small></div>
+  <div class="kpi"><b class="g">${hl?`${tW}-${tL} Today<br>${hl.w}-${hl.l} All`:"—"}</b><small>💎 Highlighted Record${hl&&hl.units!=null?` (${hl.units>=0?"+":""}${hl.units}u net)`:""}</small></div>
+  <div class="kpi"><b class="g">${rec(hot,true)}</b><small>🔥 Hot List Props Record</small></div>
+  <div class="kpi"><b class="g">${rec(ndef,true)}</b><small>🛡️ NFL Defensive Props Record</small></div>
+  <div class="kpi"><b class="g">${s2?`${s2.wins}-${s2.losses} (${s2.win_rate_pct}%)`:"—"}</b><small>✅ 2-Stage Validated Props${s2&&s2.flat_units!=null?` (${s2.flat_units>=0?"+":""}${s2.flat_units}u)`:""}</small></div>
+  <div class="kpi"><b style="color:var(--acc2)">${clv&&clv.beat_close_pct!=null?`${clv.beat_close_pct}% Beat Close`:"—"}</b><small>📈 CLV Benchmark${clv?` (${clv.tracked_closing_lines??"—"} tracked · ${clv.avg_clv_pts>=0?"+":""}${clv.avg_clv_pts??"—"} pts)`:""}</small></div>
 `;
 
 let curStrat="all",curSport="all",curRes="all",curQ="";
@@ -175,13 +181,13 @@ function drawLedger(){
         const isWin=r.res==="win";
         const diffOk=r.diff!=null?r.diff>0:isWin;
         const diffHtml=r.target_str&&r.actual_str
-          ?`<span class="diff-badge ${diffOk?"pos":"neg"}">Target: ${E(r.target_str)} · Actual: <b>${E(r.actual_str)}</b> (${E(r.diff_str||"")})</span>`
+          ?`<span class="diff-badge ${diffOk?"pos":"neg"}">Target: ${E(cleanTg(r.target_str))} · Actual: <b>${E(r.actual_str)}</b> (${E(r.diff_str||"")})</span>`
           :`<span class="diff-badge ${isWin?"pos":"neg"}">${isWin?"Won ✓":"Lost ✗"}</span>`;
         return `<div class="res-row">
           <div>
             <span class="pill ${isWin?"p-win":"p-loss"}">${isWin?"✅ WON":"❌ LOST"}</span>
             <b>${E(r.title)}</b>
-            ${r.matchup?`<span class="mut"> · ${E(r.matchup)}</span>`:""}
+            ${r.matchup?`<span class="mut"> · ${E(cleanMu(r.matchup))}</span>`:""}
           </div>
           <div>
             <span class="pill p-strat">${E(r.strategy||"Highlighted")}</span>

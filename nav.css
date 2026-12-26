@@ -43,3 +43,14 @@ body.bl-acct .sl-menu a:hover,body.bl-acct .sl-menu button:hover{background:#1a2
 @media (min-width:768px){.sl-open .sl-tog.sl-float{left:242px}}
 @media (max-width:767px){.sl-open .sl-tog.sl-float{opacity:0;pointer-events:none}}
 .bl-hd.bl-so{padding-right:112px!important}
+
+/* Mobile (<=480px): keep the Free Member Access bar compact so it and the Ask / Script pill stop covering the cards. */
+@media (max-width:480px){
+.sl-bar{flex-wrap:wrap!important;gap:6px 8px!important;padding:8px 10px calc(8px + env(safe-area-inset-bottom))!important;align-items:center!important;justify-content:center!important}
+.sl-bar>div:first-child{flex:1 1 100%;min-width:0;text-align:center}
+.sl-bar b{font-size:12.5px!important;line-height:1.3}
+.sl-bar small{display:none!important}
+.sl-bar .sl-acts{gap:6px!important;flex-shrink:0}
+.sl-bar .sl-btn{padding:8px 10px!important;font-size:12px!important;min-height:36px;white-space:nowrap;border-radius:999px}
+body.bl-mbar{padding-bottom:calc(var(--bl-mbar,150px) + env(safe-area-inset-bottom))!important}
+}

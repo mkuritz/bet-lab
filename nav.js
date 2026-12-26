@@ -52,6 +52,9 @@
     var tg=hd&&hd.querySelector('.sl-tog');if(tg&&tg.offsetHeight){top.style.top=tg.offsetTop+'px';top.style.transform='none'}
     var bar=[].slice.call(document.querySelectorAll('.sl-bar')).reduce(function(h,e){return h+e.offsetHeight},0);
     document.body.style.setProperty('--bl-bar',bar+'px');
+    /* <=480px: reserve room under the page for the compact sign-up bar plus the floating Ask / Script pill */
+    if(innerWidth<=480){var bars=[].slice.call(document.querySelectorAll('.sl-bar')).filter(function(e){return e.offsetHeight});var bh=bars.reduce(function(h,e){return h+e.offsetHeight},0);var pill=document.querySelector('.sl-intel-pill');var ph=pill&&pill.offsetHeight?pill.offsetHeight+10:0;if(bh){document.body.style.setProperty('--bl-mbar',(bh+ph+14)+'px');document.body.classList.add('bl-mbar')}else document.body.classList.remove('bl-mbar');if(pill&&bh){var want='calc('+(bh+8)+'px + env(safe-area-inset-bottom))';if(pill.style.bottom!==want)pill.style.bottom=want}}
+    else if(document.body.classList.contains('bl-mbar'))document.body.classList.remove('bl-mbar');
   }
   function fill(a){
     if(signed===false)return;var plan='',email='';
@@ -68,7 +71,7 @@
   var _gq=0;new MutationObserver(function(){if(_gq)return;_gq=1;requestAnimationFrame(function(){_gq=0;grab()})}).observe(document.body,{childList:true});
   document.addEventListener('click',function(e){var m=document.querySelector('.sl-menu');if(m&&!m.contains(e.target)&&!(btn()&&btn().contains(e.target))&&!box.contains(e.target))m.remove()});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.sl-menu');m&&m.remove()}});
-  addEventListener('resize',function(){var m=document.querySelector('.sl-menu');m&&m.remove()});
+  addEventListener('resize',function(){var m=document.querySelector('.sl-menu');m&&m.remove()});addEventListener('resize',function(){grab()});
   (async function(){
     for(var i=0;i<60&&!(window.SL&&SL.client);i++)await new Promise(function(r){setTimeout(r,250)});
     var s=null;try{s=window.SL&&SL.client?(await SL.client.auth.getSession()).data.session:null}catch(e){}
