@@ -3,6 +3,8 @@
    - the + / ★ / Track buttons show their new state right away, and say so (they used to change nothing on screen);
    - the star also saves the player to the shared watchlist (the one every lab shows), and is available when no line is posted today;
    - Track can no longer log the same prop twice by double-tapping;
+   - Track toggles: a second tap (even after re-opening the card or switching props) removes that pending entry instead of adding a duplicate,
+     and the button keeps its "✓ Tracked" state from the saved My Bets list;
    - links from the other labs ("?sport=..&addleg=aid|market") add the leg and open the slip. They used to be dropped silently.
    Uses only Bet Lab's own data. No odds or lines are created here. */
 (function () {
@@ -34,9 +36,48 @@
     d.querySelectorAll(".bld-star[data-bld-watch]").forEach(function (b) {
       var p = b.dataset.bldWatch.split("|"), on = wl().some(function (x) { return x.s === p[0] && x.k === p.slice(1).join("|"); }); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
     });
+    d.querySelectorAll("[data-bld-trk]").forEach(function (b) {                       // Track shows "✓ Tracked" whenever this prop is already in My Bets
+      stampKey(b);
+      var on = trackedMatches(b).length > 0; b.classList.toggle("done", on); b.textContent = on ? "✓ Tracked" : "📊 Track"; b.setAttribute("aria-pressed", on); b.title = on ? "Tracked in My Bets. Tap to remove" : "1-tap log this prop to your personal Bet Tracker";
+    });
     d.querySelectorAll(".bld-star[data-pa-watch]").forEach(function (b) {
       var id = drawerId(), on = id && playerWatched(id.sp, id.aid); b.classList.toggle("on", !!on); b.textContent = on ? "★ Watching" : "☆ Watch"; b.setAttribute("aria-pressed", !!on);
     });
+  }
+
+
+  /* 2b. Track toggle: one pending entry per prop, keyed by sport|aid|market|line|game. */
+  var TK = "betlab:v1:taken";
+  function taken() { try { var t = JSON.parse(localStorage.getItem(TK) || "[]"); return Array.isArray(t) ? t : []; } catch (e) { return []; } }
+  function trkInfo(b) {
+    var p = String(b.dataset.bldTrk || "").split("|"), sp = p[0], k = p.slice(1).join("|");
+    var r = null; try { r = (typeof DATA !== "undefined" && DATA[sp] || []).find(function (x) { return String(x.aid) + "|" + x.market === k; }) || null; } catch (e) {}
+    return { sp: sp, aid: String(p[1] == null ? "" : p[1]), market: p.slice(2).join("|"), r: r };
+  }
+  function samePick(info, bet) {
+    if (!bet || !Array.isArray(bet.legs) || bet.legs.length !== 1) return false;          // multi-leg slips are never toggled from a player card
+    if (bet.result === "win" || bet.result === "loss" || bet.result === "void" || bet.result === "push") return false;   // graded history stays
+    var l = bet.legs[0] || {};
+    if (String(l.sport || "nfl") !== info.sp || String(l.aid) !== info.aid || String(l.market) !== info.market) return false;
+    if (info.r) {
+      if (l.line != null && info.r.line != null && String(l.line) !== String(info.r.line)) return false;
+      if (l.game != null && info.r.game != null && String(l.game) !== String(info.r.game)) return false;
+    }
+    return true;
+  }
+  function pickKey(info) { var r = info.r || {}; return [info.sp, info.aid, info.market, r.line == null ? "" : String(r.line), r.game == null ? "" : String(r.game)].join("|"); }
+  function trackedMatches(b) { var info = trkInfo(b); return taken().filter(function (x) { return samePick(info, x); }); }
+  function untrack(b) {
+    var info = trkInfo(b), all = taken(), keep = all.filter(function (x) { return !samePick(info, x); });
+    if (keep.length !== all.length) { try { localStorage.setItem(TK, JSON.stringify(keep)); } catch (e) {} }
+    sync();
+    T("Removed from My Bets");
+  }
+  function stampKey(b) {                                                                     // deterministic pick key on a tracked entry that has none yet
+    var info = trkInfo(b); if (!info.r) return;
+    var T = taken(), key = pickKey(info), changed = false;
+    T.forEach(function (x) { if (x && x.pk == null && samePick(info, x)) { x.pk = key; changed = true; } });
+    if (changed) { try { localStorage.setItem(TK, JSON.stringify(T)); } catch (e) {} }
   }
 
   /* 3. A player-level Watch button for profiles that have no posted line today (they got no ★ at all) */
@@ -51,9 +92,9 @@
   /* 4. Click wiring (window capture runs before the page's own handlers) */
   window.addEventListener("click", function (e) {
     var t = e.target;
-    var trk = t.closest && t.closest("[data-bld-trk].done");
-    if (trk) {                                                                    // already logged: do not log it again
-      e.stopImmediatePropagation(); e.preventDefault(); T("Already in My Bets. Open the Tracker tab to see it"); return;
+    var trk = t.closest && t.closest("[data-bld-trk]");
+    if (trk && trackedMatches(trk).length) {                                      // already tracked: second tap removes it (toggle), never logs it twice
+      e.stopImmediatePropagation(); e.preventDefault(); untrack(trk); return;     // stopped here, so the free sign-up gate is not re-triggered
     }
     var pw = t.closest && t.closest("[data-pa-watch]");
     if (pw) {
@@ -80,7 +121,7 @@
         } else T(on2 ? "★ Saved to your watchlist" : "Removed from your watchlist");
         sync();
       }
-      if (tr && tr.classList.contains("done")) T("✓ Logged in My Bets (Tracker tab)");
+      if (tr) { sync(); if (tr.classList.contains("done")) T("✓ Tracked in My Bets (Tracker tab)"); }
     }, 60);
   }, false);
   document.addEventListener("sl:watch", sync);
