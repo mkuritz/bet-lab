@@ -5104,7 +5104,12 @@
    "episode_date": "2026-12-23",
    "id": "aic-w16-195",
    "team": "LAR",
-   "line": 3.5
+   "line": 3.5,
+   "result": "loss",
+   "final": {
+    "SEA": 20.0,
+    "LAR": 13.0
+   }
   },
   {
    "sport": "nfl",
@@ -5121,7 +5126,12 @@
    "source_url": "https://CousinsAllIn.podbean.com/e/nfl-week-16-the-christmas-slate/",
    "episode_date": "2026-12-23",
    "id": "aic-w16-196",
-   "team": "LAR"
+   "team": "LAR",
+   "result": "loss",
+   "final": {
+    "SEA": 20.0,
+    "LAR": 13.0
+   }
   },
   {
    "sport": "nfl",
@@ -5309,17 +5319,17 @@
   "straight": {
    "overall": {
     "w": 95,
-    "l": 94,
+    "l": 96,
     "p": 5,
-    "units": -5.51,
-    "units_n": 189
+    "units": -7.51,
+    "units_n": 191
    },
    "nfl": {
     "w": 88,
-    "l": 88,
+    "l": 90,
     "p": 5,
-    "units": -5.67,
-    "units_n": 176
+    "units": -7.67,
+    "units_n": 178
    },
    "mlb": {
     "w": 2,
@@ -5382,17 +5392,17 @@
   },
   "overall": {
    "w": 95,
-   "l": 94,
+   "l": 96,
    "p": 5,
-   "units": -5.51,
-   "units_n": 189
+   "units": -7.51,
+   "units_n": 191
   },
   "nfl": {
    "w": 88,
-   "l": 88,
+   "l": 90,
    "p": 5,
-   "units": -5.67,
-   "units_n": 176
+   "units": -7.67,
+   "units_n": 178
   },
   "mlb": {
    "w": 2,
@@ -5422,7 +5432,7 @@
    "units": 4.2,
    "units_n": 29
   },
-  "pending": 12,
+  "pending": 10,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }

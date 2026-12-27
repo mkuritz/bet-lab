@@ -11268,6 +11268,243 @@
     "Klay Thompson 3+ 3PTM (MIA @ BOS)"
    ],
    "result": "loss"
+  },
+  {
+   "id": "cb-w16-cinindsgp-1226",
+   "date": "2026-12-26",
+   "week": 16,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "Bengals @ Colts SGP (3 legs)",
+   "odds": 117,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2136877643655983490",
+   "source_label": "X post",
+   "posted_at": "2026-12-26T17:31:46Z",
+   "ticket": "CININD26",
+   "odds_note": "Price shown on his posted ticket at release",
+   "legs": [
+    {
+     "desc": "Tee Higgins 4+ Receptions (CIN @ IND)",
+     "sport": "nfl",
+     "espn_event_id": "401873145",
+     "team": "CIN",
+     "type": "prop",
+     "player": "Tee Higgins",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 3.5,
+     "odds": -333,
+     "odds_source": "stated",
+     "actual": 1.0,
+     "result": "loss",
+     "final": {
+      "IND": 23.0,
+      "CIN": 41.0
+     }
+    },
+    {
+     "desc": "Tyler Warren 30+ Receiving Yards (CIN @ IND)",
+     "sport": "nfl",
+     "espn_event_id": "401873145",
+     "team": "IND",
+     "type": "prop",
+     "player": "Tyler Warren",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -322,
+     "odds_source": "stated",
+     "actual": 83.0,
+     "result": "win",
+     "final": {
+      "IND": 23.0,
+      "CIN": 41.0
+     }
+    },
+    {
+     "desc": "Anthony Richardson 30+ Rushing Yards (CIN @ IND)",
+     "sport": "nfl",
+     "espn_event_id": "401873145",
+     "team": "IND",
+     "type": "prop",
+     "player": "Anthony Richardson",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -452,
+     "odds_source": "stated",
+     "actual": 83.0,
+     "result": "win",
+     "final": {
+      "IND": 23.0,
+      "CIN": 41.0
+     }
+    }
+   ],
+   "result": "loss",
+   "legs_total": 3,
+   "legs_graded": 3,
+   "legs_hit": 2,
+   "legs_push": 0,
+   "sunk_by": [
+    "Tee Higgins 4+ Receptions (CIN @ IND)"
+   ]
+  },
+  {
+   "id": "cb-w16-wasminsgp-1226",
+   "date": "2026-12-26",
+   "week": 16,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "Commanders @ Vikings SGP (3 legs)",
+   "odds": 211,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2136907373679698009",
+   "source_label": "X post",
+   "posted_at": "2026-12-26T19:29:54Z",
+   "ticket": "WASMINSGP",
+   "boosted_odds": 263,
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to +263 not used for units",
+   "legs": [
+    {
+     "desc": "Stefon Diggs 30+ Receiving Yards (WAS @ MIN)",
+     "sport": "nfl",
+     "espn_event_id": "401873147",
+     "team": "WSH",
+     "type": "prop",
+     "player": "Stefon Diggs",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -118,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "T.J. Hockenson 4+ Receptions (WAS @ MIN)",
+     "sport": "nfl",
+     "espn_event_id": "401873147",
+     "team": "MIN",
+     "type": "prop",
+     "player": "T.J. Hockenson",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 3.5,
+     "odds": 319,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Kirk Cousins 2+ Passing TDs (WAS @ MIN)",
+     "sport": "nfl",
+     "espn_event_id": "401873147",
+     "team": "MIN",
+     "type": "prop",
+     "player": "Kirk Cousins",
+     "stat_cat": "passing",
+     "stat_key": "TD",
+     "side": "over",
+     "line": 1.5,
+     "odds": 406,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 3,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
+  },
+  {
+   "id": "cb-w16-sfly-1227",
+   "date": "2026-12-27",
+   "week": 16,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "Sunday Flyer (4 legs)",
+   "odds": 654,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2136941062459658406",
+   "source_label": "X post",
+   "posted_at": "2026-12-26T21:43:46Z",
+   "ticket": "SUNFLY",
+   "odds_note": "Price shown on his posted ticket at release",
+   "legs": [
+    {
+     "desc": "Zachariah Branch 30+ Receiving Yards (TB @ ATL)",
+     "sport": "nfl",
+     "espn_event_id": "401873146",
+     "team": "ATL",
+     "type": "prop",
+     "player": "Zachariah Branch",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -166,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Rhamondre Stevenson 3+ Receptions (NE @ NYJ)",
+     "sport": "nfl",
+     "espn_event_id": "401873151",
+     "team": "NE",
+     "type": "prop",
+     "player": "Rhamondre Stevenson",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 2.5,
+     "odds": -192,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Omarion Hampton 60+ Rushing Yards (LAC @ MIA)",
+     "sport": "nfl",
+     "espn_event_id": "401873150",
+     "team": "LAC",
+     "type": "prop",
+     "player": "Omarion Hampton",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 59.5,
+     "odds": -205,
+     "odds_source": "stated"
+    },
+    {
+     "desc": "Keenan Allen 5+ Receptions (SF @ KC)",
+     "sport": "nfl",
+     "espn_event_id": "401873153",
+     "team": "SF",
+     "type": "prop",
+     "player": "Keenan Allen",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 4.5,
+     "odds": 108,
+     "odds_source": "stated"
+    }
+   ],
+   "legs_total": 4,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
   }
  ],
  "record": {
@@ -11311,17 +11548,17 @@
   "parlay": {
    "overall": {
     "w": 12,
-    "l": 66,
+    "l": 67,
     "p": 0,
-    "units": -41.73,
-    "units_n": 78
+    "units": -42.73,
+    "units_n": 79
    },
    "nfl": {
     "w": 9,
-    "l": 42,
+    "l": 43,
     "p": 0,
-    "units": -22.5,
-    "units_n": 51
+    "units": -23.5,
+    "units_n": 52
    },
    "mlb": {
     "w": 0,
@@ -11382,10 +11619,10 @@
   },
   "full_season": {
    "w": 34,
-   "l": 73,
+   "l": 74,
    "p": 1,
-   "units": -38.12,
-   "units_n": 108
+   "units": -39.12,
+   "units_n": 109
   },
   "categories": {
    "best": {
@@ -11397,20 +11634,20 @@
    },
    "parlays": {
     "w": 12,
-    "l": 66,
+    "l": 67,
     "p": 0,
-    "units": -41.73,
-    "units_n": 78
+    "units": -42.73,
+    "units_n": 79
    }
   },
   "parlay_legs": {
-   "w": 244,
-   "l": 115,
+   "w": 246,
+   "l": 116,
    "p": 1,
-   "units": -10.97,
-   "units_n": 360
+   "units": -11.44,
+   "units_n": 363
   },
-  "pending": 1,
+  "pending": 3,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
