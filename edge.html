@@ -181,7 +181,7 @@ function drawLedger(){
         const isWin=r.res==="win";
         const diffOk=r.diff!=null?r.diff>0:isWin;
         const diffHtml=r.target_str&&r.actual_str
-          ?`<span class="diff-badge ${diffOk?"pos":"neg"}">Target: ${E(cleanTg(r.target_str))} · Actual: <b>${E(r.actual_str)}</b> (${E(r.diff_str||"")})</span>`
+          ?`<span class="diff-badge ${diffOk?"pos":"neg"}">Target: ${E(cleanTg(r.target_str))} · Actual: <b>${E(r.sport==="soccer"&&r.market==="Tackles"&&r.actual_str==="Did not play"?"Not graded":r.actual_str)}</b> (${E(r.diff_str||"")})</span>`
           :`<span class="diff-badge ${isWin?"pos":"neg"}">${isWin?"Won ✓":"Lost ✗"}</span>`;
         return `<div class="res-row">
           <div>

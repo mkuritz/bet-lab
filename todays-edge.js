@@ -113,7 +113,7 @@ window.teResults=function(T){
       const isWin=r.result==="win";
       const diffOk=r.diff!=null?r.diff>0:isWin;
       const diffBadge=r.target_str&&r.actual_str
-        ?`<span class="te-diff ${diffOk?"pos":"neg"}">Target: ${E(r.target_str)} · Actual: <b>${E(r.actual_str)}</b> (${E(r.diff_str||"")})</span>`
+        ?`<span class="te-diff ${diffOk?"pos":"neg"}">Target: ${E(r.target_str)} · Actual: <b>${E(r.sport==="soccer"&&r.market==="Tackles"&&r.actual_str==="Did not play"?"Not graded":r.actual_str)}</b> (${E(r.diff_str||"")})</span>`
         :"";
       return `<div style="padding:7px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;font-size:12.5px">
         <div>${isWin?"✅":"❌"} <b>${E(r.title)}</b> <span class="mut">${E((r.sport||"").toUpperCase())} · ${E(r.strategy||"Highlighted")} · ${E(r.day||"")}</span></div>
