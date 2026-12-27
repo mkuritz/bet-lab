@@ -5149,7 +5149,12 @@
    "episode_date": "2026-12-23",
    "id": "aic-w16-197",
    "team": "WSH",
-   "line": 7
+   "line": 7,
+   "result": "win",
+   "final": {
+    "MIN": 10.0,
+    "WSH": 17.0
+   }
   },
   {
    "sport": "nfl",
@@ -5171,7 +5176,13 @@
    "stat_cat": "receiving",
    "stat_key": "YDS",
    "side": "over",
-   "line": 70
+   "line": 70,
+   "actual": 59.0,
+   "result": "loss",
+   "final": {
+    "MIN": 10.0,
+    "WSH": 17.0
+   }
   },
   {
    "sport": "nfl",
@@ -5189,7 +5200,12 @@
    "episode_date": "2026-12-23",
    "id": "aic-w16-199",
    "team": "MIN",
-   "line": -6.5
+   "line": -6.5,
+   "result": "loss",
+   "final": {
+    "MIN": 10.0,
+    "WSH": 17.0
+   }
   },
   {
    "sport": "nfl",
@@ -5318,18 +5334,18 @@
  "record": {
   "straight": {
    "overall": {
-    "w": 95,
-    "l": 96,
+    "w": 96,
+    "l": 98,
     "p": 5,
-    "units": -7.51,
-    "units_n": 191
+    "units": -8.6,
+    "units_n": 194
    },
    "nfl": {
-    "w": 88,
-    "l": 90,
+    "w": 89,
+    "l": 92,
     "p": 5,
-    "units": -7.67,
-    "units_n": 178
+    "units": -8.76,
+    "units_n": 181
    },
    "mlb": {
     "w": 2,
@@ -5391,18 +5407,18 @@
    }
   },
   "overall": {
-   "w": 95,
-   "l": 96,
+   "w": 96,
+   "l": 98,
    "p": 5,
-   "units": -7.51,
-   "units_n": 191
+   "units": -8.6,
+   "units_n": 194
   },
   "nfl": {
-   "w": 88,
-   "l": 90,
+   "w": 89,
+   "l": 92,
    "p": 5,
-   "units": -7.67,
-   "units_n": 178
+   "units": -8.76,
+   "units_n": 181
   },
   "mlb": {
    "w": 2,
@@ -5432,7 +5448,7 @@
    "units": 4.2,
    "units_n": 29
   },
-  "pending": 10,
+  "pending": 7,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
