@@ -2,7 +2,7 @@
  "feature": "Hat-Trick Hammer",
  "sport": "NHL",
  "preview": false,
- "updated": "2026-12-28T15:42:30+00:00",
+ "updated": "2026-12-28T22:42:42+00:00",
  "slate": "2026-12-28",
  "hurdle": "3+ goals in the game (regulation and overtime; shootout goals do not count)",
  "probability_label": "Research estimate - not calibrated, no graded record",
@@ -137,7 +137,7 @@
    "est_p3": 0.0165
   }
  ],
- "n_checked": 309,
+ "n_checked": 267,
  "record_stats": {
   "graded": 40,
   "hits": 0,
