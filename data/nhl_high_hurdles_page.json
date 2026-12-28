@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T22:42:42+00:00",
+"updated": "2026-12-28T23:06:28+00:00",
 "slate": "2026-12-28",
 "players": [
 {
@@ -892,7 +892,7 @@
 "team_stats": "2026-12-28T22:01:54+00:00"
 },
 "why": "Evan Bouchard has two or more points in 38% of 40 games this season and 20% of his last 10 (29% last season). He reached 1+ point (one short of the line or better) in 88% of his last 40, on 24.9 minutes a night over the last 10 and 2.7 shots a game, with a spot on power-play unit 1. WSH allows 0.34 goals a game to defensemen (#28 of 32, 1 = most). Projected goalie Logan Thompson is at a 0.903 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8482155-p2",
@@ -1188,7 +1188,7 @@
 "team_stats": "2026-12-28T22:01:54+00:00"
 },
 "why": "Kyle Connor has five or more shots on goal in 30% of 40 games this season and 30% of his last 10 (26% last season). He reached 4+ shots on goal (one short of the line or better) in 55% of his last 40, on 22.1 minutes a night over the last 10 and 4.0 shots a game, with a spot on power-play unit 1. SJ allows 21.4 shots a game to forwards (#4 of 32, 1 = most).",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8479314-p2",
