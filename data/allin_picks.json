@@ -5291,7 +5291,12 @@
    "episode_date": "2026-12-23",
    "id": "aic-w16-203",
    "team": "KC",
-   "line": 3
+   "line": 3,
+   "result": "win",
+   "final": {
+    "KC": 20.0,
+    "SF": 9.0
+   }
   },
   {
    "sport": "nfl",
@@ -5349,18 +5354,18 @@
  "record": {
   "straight": {
    "overall": {
-    "w": 97,
+    "w": 98,
     "l": 100,
     "p": 5,
-    "units": -10.24,
-    "units_n": 197
+    "units": -9.26,
+    "units_n": 198
    },
    "nfl": {
-    "w": 90,
+    "w": 91,
     "l": 94,
     "p": 5,
-    "units": -10.39,
-    "units_n": 184
+    "units": -9.41,
+    "units_n": 185
    },
    "mlb": {
     "w": 2,
@@ -5422,18 +5427,18 @@
    }
   },
   "overall": {
-   "w": 97,
+   "w": 98,
    "l": 100,
    "p": 5,
-   "units": -10.24,
-   "units_n": 197
+   "units": -9.26,
+   "units_n": 198
   },
   "nfl": {
-   "w": 90,
+   "w": 91,
    "l": 94,
    "p": 5,
-   "units": -10.39,
-   "units_n": 184
+   "units": -9.41,
+   "units_n": 185
   },
   "mlb": {
    "w": 2,
@@ -5463,7 +5468,7 @@
    "units": 4.2,
    "units_n": 29
   },
-  "pending": 4,
+  "pending": 3,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }

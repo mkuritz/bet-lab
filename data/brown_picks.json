@@ -11544,14 +11544,21 @@
      "side": "over",
      "line": 4.5,
      "odds": 108,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 7.0,
+     "result": "win",
+     "final": {
+      "KC": 20.0,
+      "SF": 9.0
+     }
     }
    ],
    "legs_total": 4,
-   "legs_graded": 3,
-   "legs_hit": 3,
+   "legs_graded": 4,
+   "legs_hit": 4,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [],
+   "result": "win"
   },
   {
    "id": "cb-w16-olpg-1227",
@@ -11952,6 +11959,88 @@
     "BAL": 23.0,
     "CLE": 20.0
    }
+  },
+  {
+   "id": "cb-w16-snfsgp-1227",
+   "date": "2026-12-27",
+   "week": 16,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "Jaguars @ Cowboys SNF SGP (4 legs)",
+   "odds": 197,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2137312782584598929",
+   "source_label": "X post",
+   "posted_at": "2026-12-27T22:20:51Z",
+   "ticket": "SNFWk16",
+   "boosted_odds": 246,
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to +246 not used for units",
+   "legs": [
+    {
+     "desc": "Parker Washington 60+ Receiving Yards (JAX @ DAL)",
+     "sport": "nfl",
+     "espn_event_id": "401873154",
+     "team": "JAX",
+     "type": "prop",
+     "player": "Parker Washington",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 59.5,
+     "odds": -133,
+     "odds_source": "opening"
+    },
+    {
+     "desc": "CeeDee Lamb 60+ Receiving Yards (JAX @ DAL)",
+     "sport": "nfl",
+     "espn_event_id": "401873154",
+     "team": "DAL",
+     "type": "prop",
+     "player": "CeeDee Lamb",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 59.5,
+     "odds": -108,
+     "odds_source": "opening"
+    },
+    {
+     "desc": "Dak Prescott 225+ Passing Yards (JAX @ DAL)",
+     "sport": "nfl",
+     "espn_event_id": "401873154",
+     "team": "DAL",
+     "type": "prop",
+     "player": "Dak Prescott",
+     "stat_cat": "passing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 224.5,
+     "odds": 110,
+     "odds_source": "opening"
+    },
+    {
+     "desc": "Bhayshul Tuten 50+ Rushing Yards (JAX @ DAL)",
+     "sport": "nfl",
+     "espn_event_id": "401873154",
+     "team": "JAX",
+     "type": "prop",
+     "player": "Bhayshul Tuten",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 49.5,
+     "odds": -115,
+     "odds_source": "opening"
+    }
+   ],
+   "legs_total": 4,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
   }
  ],
  "record": {
@@ -11994,18 +12083,18 @@
   },
   "parlay": {
    "overall": {
-    "w": 14,
+    "w": 15,
     "l": 69,
     "p": 0,
-    "units": -40.72,
-    "units_n": 83
+    "units": -34.18,
+    "units_n": 84
    },
    "nfl": {
-    "w": 11,
+    "w": 12,
     "l": 45,
     "p": 0,
-    "units": -21.49,
-    "units_n": 56
+    "units": -14.95,
+    "units_n": 57
    },
    "mlb": {
     "w": 0,
@@ -12065,11 +12154,11 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 37,
+   "w": 38,
    "l": 76,
    "p": 1,
-   "units": -36.46,
-   "units_n": 114
+   "units": -29.92,
+   "units_n": 115
   },
   "categories": {
    "best": {
@@ -12080,19 +12169,19 @@
     "units_n": 31
    },
    "parlays": {
-    "w": 14,
+    "w": 15,
     "l": 69,
     "p": 0,
-    "units": -40.72,
-    "units_n": 83
+    "units": -34.18,
+    "units_n": 84
    }
   },
   "parlay_legs": {
-   "w": 262,
+   "w": 263,
    "l": 119,
    "p": 1,
-   "units": -4.01,
-   "units_n": 382
+   "units": -2.93,
+   "units_n": 383
   },
   "pending": 2,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
