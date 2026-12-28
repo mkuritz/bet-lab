@@ -5427,6 +5427,31 @@
    "source_url": "https://www.tiktok.com/@erik.kuselias/video/7717466769757162782",
    "source_label": "Video @ 0:44",
    "timestamp": "0:44"
+  },
+  {
+   "id": "ek-w12-lean-1",
+   "week": 12,
+   "date": "2026-11-26",
+   "episode_date": "2026-11-25",
+   "sport": "nfl",
+   "category": "leans",
+   "kind": "straight",
+   "type": "spread",
+   "team": "KC",
+   "line": 3,
+   "espn_event_id": "401873082",
+   "desc": "Chiefs +3 at Bills (Thanksgiving top play)",
+   "odds": -112,
+   "odds_source": "close",
+   "odds_book": "A",
+   "odds_note": "Closing market price at his stated +3 (-112). The opening line was +2.5 (-110).",
+   "source_url": "https://www.youtube.com/shorts/6f0TJWPv9B0",
+   "source_label": "Video",
+   "result": "push",
+   "final": {
+    "BUF": 13.0,
+    "KC": 10.0
+   }
   }
  ],
  "record": {
@@ -5434,16 +5459,16 @@
    "overall": {
     "w": 110,
     "l": 88,
-    "p": 2,
+    "p": 3,
     "units": 10.35,
-    "units_n": 200
+    "units_n": 201
    },
    "nfl": {
     "w": 102,
     "l": 84,
-    "p": 2,
+    "p": 3,
     "units": 7.12,
-    "units_n": 188
+    "units_n": 189
    },
    "mlb": {
     "w": 0,
@@ -5507,16 +5532,16 @@
   "overall": {
    "w": 110,
    "l": 88,
-   "p": 2,
+   "p": 3,
    "units": 10.35,
-   "units_n": 200
+   "units_n": 201
   },
   "nfl": {
    "w": 102,
    "l": 84,
-   "p": 2,
+   "p": 3,
    "units": 7.12,
-   "units_n": 188
+   "units_n": 189
   },
   "mlb": {
    "w": 0,
@@ -5542,9 +5567,9 @@
   "full_season": {
    "w": 110,
    "l": 91,
-   "p": 2,
+   "p": 3,
    "units": 7.35,
-   "units_n": 203
+   "units_n": 204
   },
   "categories": {
    "games": {
@@ -5564,9 +5589,9 @@
    "leans": {
     "w": 20,
     "l": 13,
-    "p": 0,
+    "p": 1,
     "units": 4.6,
-    "units_n": 33
+    "units_n": 34
    }
   },
   "parlay_legs": {

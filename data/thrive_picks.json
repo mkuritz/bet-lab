@@ -511,7 +511,12 @@
      "line": null,
      "odds": -1011,
      "odds_source": "stated",
-     "event_date": "2026-11-25"
+     "event_date": "2026-11-25",
+     "result": "win",
+     "final": {
+      "Sabah FK": 1.0,
+      "Barcelona": 4.0
+     }
     },
     {
      "desc": "Inter ML (STU @ INT)",
@@ -524,7 +529,12 @@
      "line": null,
      "odds": -223,
      "odds_source": "stated",
-     "event_date": "2026-11-25"
+     "event_date": "2026-11-25",
+     "result": "win",
+     "final": {
+      "Internazionale": 2.0,
+      "VfB Stuttgart": 0.0
+     }
     },
     {
      "desc": "Bayern Munich ML (BAY @ LIL)",
@@ -537,7 +547,12 @@
      "line": null,
      "odds": -144,
      "odds_source": "stated",
-     "event_date": "2026-11-25"
+     "event_date": "2026-11-25",
+     "result": "loss",
+     "final": {
+      "Lille": 2.0,
+      "Bayern Munich": 1.0
+     }
     },
     {
      "desc": "Texas Tech ML (TCU @ TTU)",
@@ -550,7 +565,12 @@
      "line": null,
      "odds": -614,
      "odds_source": "stated",
-     "event_date": "2026-11-26"
+     "event_date": "2026-11-26",
+     "result": "win",
+     "final": {
+      "TTU": 48.0,
+      "TCU": 27.0
+     }
     }
    ],
    "source_url": "https://www.instagram.com/sportsbettingeducation/",
@@ -560,10 +580,13 @@
    "odds_note": "Instagram story; ticket price shown: 1 unit to return 2.91x (+191). Leg prices shown as win percentages (91%, 69%, 59%, 86%) converted to American odds for display only. Posted before the first kickoff.",
    "pregame": true,
    "legs_total": 4,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 4,
+   "legs_hit": 3,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Bayern Munich ML (BAY @ LIL)"
+   ],
+   "result": "loss"
   },
   {
    "id": "ct-ml-1125",
@@ -589,7 +612,12 @@
      "line": null,
      "odds": -614,
      "odds_source": "stated",
-     "event_date": "2026-11-26"
+     "event_date": "2026-11-26",
+     "result": "win",
+     "final": {
+      "TTU": 48.0,
+      "TCU": 27.0
+     }
     }
    ],
    "source_url": "https://www.instagram.com/sportsbettingeducation/reel/DgLvctaAm8t/",
@@ -599,10 +627,15 @@
    "odds_note": "Stated 86% converted to American; ticket overlay showed a different multiple, unreliable. The same reel also showed a 6-market combo ticket whose other 5 legs are not shown, so it is not logged.",
    "pregame": true,
    "legs_total": 1,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 1,
+   "legs_hit": 1,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [],
+   "result": "win",
+   "final": {
+    "TTU": 48.0,
+    "TCU": 27.0
+   }
   },
   {
    "id": "ct-par-1126",
@@ -823,11 +856,11 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 2,
-   "l": 2,
+   "w": 3,
+   "l": 3,
    "p": 0,
-   "units": 1.82,
-   "units_n": 4
+   "units": 0.98,
+   "units_n": 6
   },
   "categories": {
    "futures": {
@@ -838,21 +871,21 @@
     "units_n": 1
    },
    "parlays": {
-    "w": 1,
-    "l": 2,
+    "w": 2,
+    "l": 3,
     "p": 0,
-    "units": 0.62,
-    "units_n": 3
+    "units": -0.22,
+    "units_n": 5
    }
   },
   "parlay_legs": {
-   "w": 11,
-   "l": 2,
+   "w": 14,
+   "l": 3,
    "p": 0,
-   "units": 2.55,
-   "units_n": 13
+   "units": 2.26,
+   "units_n": 17
   },
-  "pending": 3,
+  "pending": 1,
   "units_note": "1 unit per ticket at the price shown on his ticket; his stated stakes are not used.",
   "backtest": {
    "w": 1,
@@ -862,11 +895,11 @@
    "units_n": 2
   },
   "forward": {
-   "w": 0,
-   "l": 1,
+   "w": 1,
+   "l": 2,
    "p": 0,
-   "units": -1,
-   "units_n": 1
+   "units": -1.84,
+   "units_n": 3
   },
   "backtest_legs": {
    "w": 8,

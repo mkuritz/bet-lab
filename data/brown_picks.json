@@ -12041,23 +12041,116 @@
    "legs_hit": 0,
    "legs_push": 0,
    "sunk_by": []
+  },
+  {
+   "id": "cb-w16-coleman-1227",
+   "date": "2026-12-27",
+   "week": 16,
+   "category": "best",
+   "kind": "straight",
+   "type": "prop",
+   "sport": "nfl",
+   "desc": "NFL Straight \u00b7 Kevin Coleman Jr. Over 13.5 Receiving Yards (LAC @ MIA)",
+   "espn_event_id": "401873150",
+   "team": "MIA",
+   "player": "Kevin Coleman Jr.",
+   "stat_cat": "receiving",
+   "stat_key": "YDS",
+   "side": "over",
+   "line": 13.5,
+   "odds": -114,
+   "odds_source": "opening",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2137227233874088333",
+   "source_label": "X post",
+   "posted_at": "2026-12-27T16:40:54Z",
+   "ticket": "W16COL",
+   "odds_note": "No price was shown on his posted slide. Opening market price at 13.5 was -114; by kickoff the main line was 14.5 and the 13.5 alternate was about -120.",
+   "actual": 9.0,
+   "result": "loss",
+   "final": {
+    "MIA": 20.0,
+    "LAC": 22.0
+   }
+  },
+  {
+   "id": "cb-w16-lane-1227",
+   "date": "2026-12-27",
+   "week": 16,
+   "category": "best",
+   "kind": "straight",
+   "type": "prop",
+   "sport": "nfl",
+   "desc": "NFL Straight \u00b7 Ja'Kobi Lane Over 39.5 Receiving Yards (CLE @ BAL)",
+   "espn_event_id": "401873149",
+   "team": "BAL",
+   "player": "Ja'Kobi Lane",
+   "stat_cat": "receiving",
+   "stat_key": "YDS",
+   "side": "over",
+   "line": 39.5,
+   "odds": -113,
+   "odds_source": "close",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2137227233874088333",
+   "source_label": "X post",
+   "posted_at": "2026-12-27T16:40:54Z",
+   "ticket": "W16LANE",
+   "odds_note": "No price was shown on his posted slide. Closing market price at 39.5 was -113.",
+   "actual": 78.0,
+   "result": "win",
+   "final": {
+    "BAL": 23.0,
+    "CLE": 20.0
+   }
+  },
+  {
+   "id": "cb-w16-mendoza-1227",
+   "date": "2026-12-27",
+   "week": 16,
+   "category": "best",
+   "kind": "straight",
+   "type": "prop",
+   "sport": "nfl",
+   "desc": "NFL Straight \u00b7 Fernando Mendoza Over 19.5 Rushing Yards (TEN @ LV)",
+   "espn_event_id": "401873152",
+   "team": "LV",
+   "player": "Fernando Mendoza",
+   "stat_cat": "rushing",
+   "stat_key": "YDS",
+   "side": "over",
+   "line": 19.5,
+   "odds": -113,
+   "odds_source": "close",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2137227233874088333",
+   "source_label": "X post",
+   "posted_at": "2026-12-27T16:40:54Z",
+   "ticket": "W16MEN",
+   "odds_note": "No price was shown on his posted slide. Closing market price at 19.5 was -113.",
+   "actual": 16.0,
+   "result": "loss",
+   "final": {
+    "LV": 16.0,
+    "TEN": 10.0
+   }
   }
  ],
  "record": {
   "straight": {
    "overall": {
-    "w": 23,
-    "l": 7,
+    "w": 24,
+    "l": 9,
     "p": 1,
-    "units": 4.26,
-    "units_n": 31
+    "units": 3.14,
+    "units_n": 34
    },
    "nfl": {
-    "w": 11,
-    "l": 5,
+    "w": 12,
+    "l": 7,
     "p": 0,
-    "units": 0.58,
-    "units_n": 16
+    "units": -0.54,
+    "units_n": 19
    },
    "mlb": {
     "w": 0,
@@ -12119,18 +12212,18 @@
    }
   },
   "overall": {
-   "w": 23,
-   "l": 7,
+   "w": 24,
+   "l": 9,
    "p": 1,
-   "units": 4.26,
-   "units_n": 31
+   "units": 3.14,
+   "units_n": 34
   },
   "nfl": {
-   "w": 11,
-   "l": 5,
+   "w": 12,
+   "l": 7,
    "p": 0,
-   "units": 0.58,
-   "units_n": 16
+   "units": -0.54,
+   "units_n": 19
   },
   "mlb": {
    "w": 0,
@@ -12154,19 +12247,19 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 38,
-   "l": 76,
+   "w": 39,
+   "l": 78,
    "p": 1,
-   "units": -29.92,
-   "units_n": 115
+   "units": -31.04,
+   "units_n": 118
   },
   "categories": {
    "best": {
-    "w": 23,
-    "l": 7,
+    "w": 24,
+    "l": 9,
     "p": 1,
-    "units": 4.26,
-    "units_n": 31
+    "units": 3.14,
+    "units_n": 34
    },
    "parlays": {
     "w": 15,
