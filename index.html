@@ -659,18 +659,20 @@ $("slipbtn").onclick=()=>{renderSlip();$("slip").classList.toggle("open")};
 
 
 // ---- Live tab (client-side ESPN polling; CORS: access-control-allow-origin *) ----
+const LIVE_API_NFL=(window.SL_LIVE_API||(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?"https://sportslabs-api-preview.kuritzmike.workers.dev":"https://api.sportslabshq.com")).replace(/\/$/,"");
 const ESPN_SB="https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard",ESPN_SUM="https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=";
+async function jxNflLive(apiPath,fallbackUrl){try{const r=await fetch(LIVE_API_NFL+apiPath);if(r.ok)return await r.json()}catch(_){}return jx(fallbackUrl)}
 let LIVE={games:[],box:{},err:null,at:null,timer:null,hist:null,sim:/livesim/.test(location.hash)};
 const HIDX={rushingYards:[0],receivingYards:[1],passingYards:[2],receptions:[4],rushingAttempts:[5],passingTouchdowns:[6]};
 function histIdx(r){if(r.market=="Anytime TD")return[3];if(!r.stat)return null;const ix=r.stat.map(k=>HIDX[k]);return ix.every(x=>x)?ix.flat():null}
 async function jx(u){const r=await fetch(u+(u.includes("?")?"&":"?")+"_="+Math.floor(Date.now()/30000));if(!r.ok)throw new Error(r.status);return r.json()}
 async function livePoll(){clearTimeout(LIVE.timer);
  try{if(!LIVE.hist)LIVE.hist=await j("data/live_hist_nfl.json",{});
-  const sb=await jx(ESPN_SB);let ev=(sb.events||[]).map(e=>{const c=e.competitions[0],st=c.status;return{id:e.id,name:e.shortName,state:st.type.state,detail:st.type.shortDetail,period:st.period,clock:st.displayClock,
+  const sb=await jxNflLive("/live/scoreboard/nfl",ESPN_SB);let ev=(sb.events||[]).map(e=>{const c=e.competitions[0],st=c.status;return{id:e.id,name:e.shortName,state:st.type.state,detail:st.type.shortDetail,period:st.period,clock:st.displayClock,
    teams:c.competitors.map(t=>({ab:t.team.abbreviation,score:t.score,ha:t.homeAway})),sit:window.LiveEv?LiveEv.sbSit(c):null}});
   if(LIVE.sim&&!ev.some(e=>e.state=="in")){const ids=new Set((DATA.nfl||[]).map(r=>r.game));const g=ev.find(e=>e.state=="post"&&ids.has(e.id))||ev.find(e=>ids.has(e.id));if(g){Object.assign(g,{state:"in",period:3,clock:"9:12",detail:"3rd 9:12",sim:true})}}
   LIVE.games=ev;const live=ev.filter(e=>e.state=="in");
-  await Promise.all(live.map(async e=>{const d=await jx(ESPN_SUM+e.id),m={};
+  await Promise.all(live.map(async e=>{const d=await jxNflLive("/live/summary/nfl/"+e.id,ESPN_SUM+e.id),m={};
    for(const t of d.boxscore?.players||[])for(const c of t.statistics||[])for(const a of c.athletes||[]){const o=m[a.athlete.id]||(m[a.athlete.id]={});
     c.keys.forEach((k,i)=>{const v=a.stats[i];if(k.includes("/")){const[x,y]=k.split("/"),[p,q]=String(v).split("/");o[x]=+p;o[y]=+q}else if(!(k=="interceptions"&&c.name!="passing"))o[k]=+v||0})}
    if(e.sim)for(const a in m)for(const k in m[a])m[a][k]=Math.round(m[a][k]*0.6);  // simulation: ~60% of the final box score
@@ -698,11 +700,12 @@ function liveCalc(r,cur,e){const done=Math.min(1,((e.period-1)*900+(900-secLeft(
  return{done,rem,target,need,model,hist,cond,blend,mo,mean:m}}
 function liveDraw(){const el=$("live"),L=LIVE,P=x=>x==null?"—":Math.round(x*100)+"%";
  const live=L.games.filter(e=>e.state=="in"),nxt=L.games.filter(e=>e.state=="pre");
- let h=`<div class="an" style="padding:0 20px 20px"><div class="kick">NFL · Live tracker</div><h2>In-game prop tracker</h2><div class="sub mut" style="font-size:12px">Your browser polls the public scoreboard + box scores every 75 s while games are live (paused otherwise; 15-min kickoff check). ${L.at?"Last update "+L.at.toLocaleTimeString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit",second:"2-digit"})+" ET":""} ${L.err?`<b class="dn">Live data unreachable (${escA(L.err)}); retrying in 2 min.</b>`:""}<br>
+ let h=`<div class="an" style="padding:0 20px 20px"><div class="kick">NFL · Live tracker</div><h2>In-game prop tracker</h2><div class="sub mut" style="font-size:12px">Your browser polls the public scoreboard + box scores every 75 s while games are live (paused otherwise; 15-min kickoff check). ${L.at?"Last update "+L.at.toLocaleTimeString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit",second:"2-digit"})+" ET":""} ${L.err?`<span class="pill" style="background:rgba(248,113,113,.16);color:#f87171;border:1px solid rgba(248,113,113,.35);border-radius:999px;padding:2px 9px;font-weight:700">Scores unavailable</span> <span class="mut">Retrying in 2 min.</span>`:""}<br>
  <b>Live chance</b> = model estimate: player's per-game average (last ≤20 games) scaled to the time left — Poisson for counts/TDs, normal for yards — plus what he already has. Blended with his <b>conditional history</b> (2 seasons of play-by-play by quarter) when that sample is 4+ games. Estimates, not odds. <span class="st mo">MOMENTUM</span> = conditional history beats the model by 15+ pts on 5+ games.</div>
  ${L.sim?`<div class="olf"><b>SIMULATION MODE</b> (#livesim): a real game is replayed as if live at Q3 9:12 using ~60% of its final box score.</div>`:""}`;
  h+=liveSlips();
- if(!live.length)h+=`<div class="card empty">No NFL games in progress — polling paused.${nxt.length?`<br>Next: ${nxt.slice(0,4).map(e=>escA(e.name+" · "+e.detail)).join(" · ")}`:""}</div>`;
+ if(L.err&&!live.length)h+=`<div class="card empty"><span class="pill" style="background:rgba(248,113,113,.16);color:#f87171;border:1px solid rgba(248,113,113,.35);border-radius:999px;padding:4px 12px;font-weight:700">Scores unavailable</span><div class="mut" style="margin-top:8px;font-size:12.5px">Live NFL scores could not be loaded right now. Retrying automatically in 2 minutes.</div></div>`;
+ else if(!live.length)h+=`<div class="card empty">No NFL games in progress — polling paused.${nxt.length?`<br>Next: ${nxt.slice(0,4).map(e=>escA(e.name+" · "+e.detail)).join(" · ")}`:""}</div>`;
  for(const e of live){const box=L.box[e.id]||{},props=(DATA.nfl||[]).filter(r=>r.game==e.id&&r.grp=="off"&&r.stat);
   const rows=props.map(r=>{const st=box[r.aid];const cur=st?r.stat.reduce((a,k)=>a+(k[0]=="-"?-1:1)*(st[k.replace(/^-/,"").split("-")[0]]||0),0):0;return{r,cur,c:liveCalc(r,cur,e)}})
    .sort((a,b)=>{const H=x=>x.r.market=="Anytime TD"?x.cur>=x.c.target:x.cur>x.r.line;return H(a)-H(b)||(b.c.blend??0)-(a.c.blend??0)}).filter(x=>posOK(x.r)).filter(x=>x.cur>0||x.c.blend>=.15||x.r.market=="Anytime TD"&&(x.c.blend??0)>=.25).slice(0,40);

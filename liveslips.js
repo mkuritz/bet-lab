@@ -1,13 +1,15 @@
 // Bet Lab · Live slips: every taken slip + every Bet Lab highlighted slip/SGP, all sports, one view.
 // Browser-only: ESPN free public scoreboards + box scores (CORS open).
 (function(){
+const LIVE_API=(window.SL_LIVE_API||(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?"https://sportslabs-api-preview.kuritzmike.workers.dev":"https://api.sportslabshq.com")).replace(/\/$/,"");
 const PATH={nfl:"football/nfl",cfb:"football/college-football",nhl:"hockey/nhl",mlb:"baseball/mlb",nba:"basketball/nba",soccer:"soccer/"};
 const NAME={nfl:"NFL",cfb:"CFB",nhl:"NHL",mlb:"MLB",nba:"NBA",soccer:"Soccer"};
 const SOC={goals:["totalGoals"],assists:["goalAssists"],shots:["totalShots"],sot:["shotsOnTarget"],fouls:["foulsCommitted"],saves:["saves"],cards:["yellowCards","redCards"]};
 const E=s=>String(s??"").replace(/[<>&"]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;"}[c]));
-const S={box:{},gm:{},at:null,timer:null,busy:false,filter:"all"};
+const S={box:{},gm:{},at:null,err:false,timer:null,busy:false,filter:"all"};
 const etT=d=>d.toLocaleTimeString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit"})+" ET";
 async function jx(u){const r=await fetch(u+(u.includes("?")?"&":"?")+"_="+Math.floor(Date.now()/30000));if(!r.ok)throw new Error(r.status);return r.json()}
+async function jxLive(apiPath,fallbackUrl){try{const r=await fetch(LIVE_API+apiPath);if(r.ok)return await r.json()}catch(_){}return jx(fallbackUrl)}
 const findRow=(sp,aid,mk)=>(window.DATA&&DATA[sp]||[]).find(r=>String(r.aid)==String(aid)&&r.market==mk);
 function norm(sp,l){const r=l.aid?findRow(sp,l.aid,l.market):null;return{sport:sp,aid:String(l.aid||r?.aid||""),player:l.player||r?.player,market:l.market,line:l.line!=null?+l.line:(r?r.line:null),stat:l.stat||r?.stat,game:String(l.game||r?.game||""),lg:l.lg||r?.lg,time:r?.time}}
 async function collect(){const out=[];
@@ -39,12 +41,13 @@ function frac(sp,g){if(g.state=="post")return 1;if(g.state!="in")return 0;const 
 const val=(st,stat)=>!st?0:(stat||[]).reduce((a,k)=>a+(k[0]=="-"?-1:1)*(st[k.replace(/^-/,"")]||0),0);
 async function poll(){if(S.busy)return;S.busy=true;clearTimeout(S.timer);
  try{S.slips=await collect();const need={};S.slips.forEach(s=>s.legs.forEach(l=>{if(l.game&&l.sport)need[l.sport+"|"+l.game]=l}));
-  await Promise.all(Object.entries(need).map(async([k,l])=>{const old=S.gm[k];if(old&&old.state=="post"&&S.box[k])return;const sp=l.sport;
+  let okCnt=0,failCnt=0;
+  await Promise.all(Object.entries(need).map(async([k,l])=>{const old=S.gm[k];if(old&&old.state=="post"&&S.box[k]){okCnt++;return}const sp=l.sport;
    const path=sp=="soccer"?PATH.soccer+(l.lg||"eng.1"):PATH[sp];if(!path)return;
-   try{const d=await jx(`https://site.api.espn.com/apis/site/v2/sports/${path}/summary?event=${l.game}`);const c=d.header?.competitions?.[0],st=c?.status;
+   try{const sumPath=l.sport=="soccer"?`/live/summary/soccer/${l.game}?league=${encodeURIComponent(l.lg||"")}`:`/live/summary/${l.sport}/${l.game}`;const d=await jxLive(sumPath,`https://site.api.espn.com/apis/site/v2/sports/${path}/summary?event=${l.game}`);const c=d.header?.competitions?.[0],st=c?.status;
     S.gm[k]={state:st?.type?.state||"pre",detail:st?.type?.shortDetail||"",period:st?.period,clock:st?.displayClock,teams:(c?.competitors||[]).map(t=>({ab:t.team?.abbreviation,score:t.score,ha:t.homeAway})),start:c?.date};
-    if(S.gm[k].state!="pre"){S.box[k]=parseBox(sp,d);if(window.LiveEv)LiveEv.ingest("ls|"+k,sp,d)}}catch(e){}}));
-  S.at=new Date();S.err=null}catch(e){S.err=String(e.message||e)}
+    if(S.gm[k].state!="pre"){S.box[k]=parseBox(sp,d);if(window.LiveEv)LiveEv.ingest("ls|"+k,sp,d)}okCnt++}catch(e){failCnt++}}));
+  S.at=new Date();S.err=failCnt>0&&okCnt===0?"unavailable":null}catch(e){S.err=String(e.message||e)}
  S.busy=false;const live=Object.values(S.gm).some(g=>g.state=="in");S.timer=setTimeout(()=>{if(window.view=="lslips"||(typeof view!="undefined"&&view=="lslips"))poll()},live?30000:5*60000);draw()}
 function legState(l){const k=l.sport+"|"+l.game,g=S.gm[k];if(!g)return{st:"pre",html:`<span class="mut">${l.game?"waiting for box score":"no game id"}</span>`};
  if(g.state=="pre")return{st:"pre",html:`<span class="mut">${E(g.detail||"not started")}</span>`};
@@ -65,7 +68,7 @@ function draw(){const el=document.getElementById("lslips");if(!el||el.hidden)ret
  const tk=S.slips.filter(s=>s.kind=="taken"),rc=S.slips.filter(s=>s.kind=="rec");const th=tk.map(slipHtml),rh=rc.map(slipHtml);
  const tk2=tk.map((s,i)=>ok(s)?th[i]:"").join(""),rc2=rc.map((s,i)=>ok(s)?rh[i]:"").join("");
  el.innerHTML=`<div style="padding:0 20px 20px"><div class="kick">All sports · live slip feed</div><h2 style="margin:4px 0">🔴 Live</h2>
- <div class="mut" style="font-size:12px">Every slip you've taken plus today's Bet Lab highlighted slips, soccer SGPs and logged parlays, across NFL, CFB, NHL, MLB, NBA and soccer. Leg stats come from live box scores${S.at?` · updated ${etT(S.at)}`:""}; refreshes every 30s while games are live. Pace is straight-line, an estimate only.</div>
+ <div class="mut" style="font-size:12px">Every slip you've taken plus today's Bet Lab highlighted slips, soccer SGPs and logged parlays, across NFL, CFB, NHL, MLB, NBA and soccer. Leg stats come from live box scores${S.at?` · updated ${etT(S.at)}`:""}${S.err?` · <span class="pill" style="background:rgba(248,113,113,.16);color:#f87171;border:1px solid rgba(248,113,113,.35);border-radius:999px;padding:1px 8px;font-weight:700">Scores unavailable</span>`:""}; refreshes every 30s while games are live. Pace is straight-line, an estimate only.</div>
  <div class="chips" style="margin:10px 0">${[["all","All"],["live","Live"],["pre","Not started"],["done","Settled"]].map(([k,t])=>`<button data-lsf="${k}" class="${F==k?"on":""}">${t}</button>`).join("")}</div>
  <div class="card" data-sl-public style="margin-bottom:12px"><h3>My taken slips</h3>${tk2||`<div class="mut">${tk.length?"No taken slips in this filter.":"No open taken slips. Mark a slip as taken and it shows up here live."}</div>`}</div>
  <div class="card"><h3>Bet Lab highlighted slips · today</h3>${rc2||'<div class="mut">No highlighted slips in this filter.</div>'}<div class="mut" style="font-size:11px;margin-top:6px">Gaps: markets without a free box-score stat (pitcher strikeouts, outs, hits allowed, tackles) show the game status only. MLB doubles/triples aren't in the live box score. Not betting advice.</div></div></div>`;

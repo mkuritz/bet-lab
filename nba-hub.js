@@ -18,8 +18,48 @@ const rkCol=r=>{
   return `hsl(${Math.round(135-135*x)} 62% 24%)`;
 };
 
+const LIVE_API=(window.SL_LIVE_API||(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?"https://sportslabs-api-preview.kuritzmike.workers.dev":"https://api.sportslabshq.com")).replace(/\/$/,"");
+const NBA_ESPN_SB="https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard";
+const NBA_AB={GSW:"GS",SAS:"SA",NYK:"NY",NOP:"NO",UTA:"UTAH",WSH:"WAS",PHX:"PHX"};
+const normAb=x=>NBA_AB[x]||x;
 let D=null;
 let LH=null;
+let LIVE_SC={byId:{},byMatch:{},err:false,at:null,timer:null};
+function parseNbaBoard(d){
+  const byId={},byMatch={};
+  for(const ev of (d&&d.events)||[]){
+    const c=ev.competitions&&ev.competitions[0];if(!c)continue;
+    const st=c.status&&c.status.type||{};
+    const aw=(c.competitors||[]).find(t=>t.homeAway==="away");
+    const hm=(c.competitors||[]).find(t=>t.homeAway==="home");
+    if(!aw||!hm)continue;
+    const row={id:String(ev.id),state:st.state||"pre",detail:st.shortDetail||st.detail||"",away:normAb(aw.team&&aw.team.abbreviation||""),home:normAb(hm.team&&hm.team.abbreviation||""),awayScore:aw.score!=null?+aw.score:null,homeScore:hm.score!=null?+hm.score:null,date:ev.date?new Date(ev.date).toLocaleDateString("en-CA",{timeZone:"America/New_York"}):""};
+    byId[row.id]=row;
+    if(row.away&&row.home){byMatch[row.away+"@"+row.home]=row;if(row.date)byMatch[row.date+"|"+row.away+"@"+row.home]=row;}
+  }
+  return{byId,byMatch};
+}
+function getGameLive(g){
+  if(LIVE_SC.byId[String(g.id)])return LIVE_SC.byId[String(g.id)];
+  const a=normAb(g.away),h=normAb(g.home);
+  const dt=g.time?new Date(g.time).toLocaleDateString("en-CA",{timeZone:"America/New_York"}):"";
+  return (dt&&LIVE_SC.byMatch[dt+"|"+a+"@"+h])||LIVE_SC.byMatch[a+"@"+h]||null;
+}
+async function pollNbaScores(){
+  clearTimeout(LIVE_SC.timer);
+  let data=null;
+  try{const r=await fetch(LIVE_API+"/live/scoreboard/nba");if(r.ok)data=await r.json();}catch(_){}
+  if(!data){try{const r=await fetch(NBA_ESPN_SB+"?_="+Math.floor(Date.now()/30000));if(r.ok)data=await r.json();}catch(_){}}
+  if(data&&Array.isArray(data.events)){
+    const parsed=parseNbaBoard(data);
+    LIVE_SC.byId=parsed.byId;LIVE_SC.byMatch=parsed.byMatch;LIVE_SC.err=false;LIVE_SC.at=new Date();
+    const anyLive=Object.values(parsed.byId).some(x=>x.state==="in");
+    LIVE_SC.timer=setTimeout(pollNbaScores,anyLive?60000:5*60000);
+  }else{
+    LIVE_SC.err=true;LIVE_SC.timer=setTimeout(pollNbaScores,120000);
+  }
+  if(D&&TAB==="slate")render();
+}
 let TAB="slate";
 let F={
   q:"",team:"",game:"",mkt:"",spot:"all",
@@ -59,11 +99,21 @@ function renderKPIs(){
 function renderSlate(){
   const G=D.slate||[];
   if(!G.length)return `<div class="card"><div class="mut">No upcoming NBA slate games in the current window.</div></div>`;
+  const liveCnt=G.filter(g=>{const s=getGameLive(g);return s&&s.state==="in"}).length;
+  const finCnt=G.filter(g=>{const s=getGameLive(g);return s&&s.state==="post"}).length;
+  const scPill=LIVE_SC.err?`<span class="badge err-pill">Scores unavailable</span>`:liveCnt?`<span class="badge live-pill">${liveCnt} Live</span>`:finCnt?`<span class="badge final-pill">${finCnt} Final</span>`:"";
+  const scTime=LIVE_SC.at&&!LIVE_SC.err?`<span class="mut" style="font-size:11px">Scores ${LIVE_SC.at.toLocaleTimeString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit"})} ET</span>`:"";
   return `<div class="ctl-bar">
     <span style="font-weight:800">🏀 Matchup Slate (${G.length} games)</span>
+    ${scPill} ${scTime}
     <span class="mut" style="font-size:12px">Model Win Probability, Fair Spread/Total vs. Book A, Implied Team Totals (ITT), Rest/B2B &amp; Q4 Blowout Sit Risk</span>
   </div>
   <div class="grid">${G.map(g=>{
+    const sc=getGameLive(g);
+    const isLive=!!(sc&&sc.state==="in"),isFin=!!(sc&&sc.state==="post");
+    const hasScore=(isLive||isFin)&&sc.awayScore!=null&&sc.homeScore!=null;
+    const awLead=hasScore&&sc.awayScore>sc.homeScore,hmLead=hasScore&&sc.homeScore>sc.awayScore;
+    const topLeft=isLive?`<span class="badge live-pill">LIVE · ${E(sc.detail||"In progress")}</span>`:isFin?`<span class="badge final-pill">${E(sc.detail&&/OT/i.test(sc.detail)?sc.detail:"FINAL")}</span>`:`<span>${fmtET(g.time)}</span>`;
     const wA=Math.round(g.win_away*100),wH=100-wA;
     const spBook=g.book_spread==null?"—":(g.book_spread===0?"PK":g.book_spread<0?`${g.home} ${g.book_spread}`:`${g.away} -${g.book_spread}`);
     const spMod=g.model_spread===0?"PK":g.model_spread<0?`${g.home} ${g.model_spread}`:`${g.away} -${g.model_spread}`;
@@ -71,18 +121,18 @@ function renderSlate(){
     const rAw=g.b2b_away?`<span class="badge b2b">⚡ 0d B2B</span>`:(g.rest_away>=2?`<span class="badge ok">🛌 ${g.rest_away}d Rest</span>`:`<span class="badge">1d Rest</span>`);
     const rHm=g.b2b_home?`<span class="badge b2b">⚡ 0d B2B</span>`:(g.rest_home>=2?`<span class="badge ok">🛌 ${g.rest_home}d Rest</span>`:`<span class="badge">1d Rest</span>`);
     const gProps=(D.props||[]).filter(p=>p.game===g.id&&p.spot_cls!=="fakeout").slice(0,3);
-    return `<div class="gm-card">
+    return `<div class="gm-card${isLive?" is-live":""}">
       <div class="gm-top">
-        <span>${fmtET(g.time)}</span>
+        ${topLeft}
         <span class="badge ${blCls}" title="Estimated Q4 starter bench risk from spread">Blowout Risk: ${E(g.blowout_tier)} (${g.blowout_pct}%)</span>
       </div>
       <div class="gm-tm">
         <div class="lhs"><button type="button" class="team-link" data-team="${E(g.away)}" aria-label="Open ${E(g.away_name)} profile"><img src="${E(g.away_logo)}" alt=""><span>${E(g.away_name)}</span></button> <span class="mut" style="font-size:12px;font-weight:600">(${E(g.away_rec)})</span> ${rAw}</div>
-        <div><b style="font-size:15px">${wA}%</b> <span class="mut" style="font-size:11.5px">Fair ${am(g.fair_mla)} · Book A ${am(g.mla)}</span></div>
+        <div style="display:flex;align-items:center;gap:6px">${hasScore?`<span class="gm-score ${awLead?"lead":hmLead?"trail":""}">${sc.awayScore}</span>`:""}<span><b style="font-size:15px">${wA}%</b> <span class="mut" style="font-size:11.5px">Fair ${am(g.fair_mla)} · Book A ${am(g.mla)}</span></span></div>
       </div>
       <div class="gm-tm">
         <div class="lhs"><button type="button" class="team-link" data-team="${E(g.home)}" aria-label="Open ${E(g.home_name)} profile"><img src="${E(g.home_logo)}" alt=""><span>${E(g.home_name)}</span></button> <span class="mut" style="font-size:12px;font-weight:600">(${E(g.home_rec)})</span> ${rHm}</div>
-        <div><b style="font-size:15px">${wH}%</b> <span class="mut" style="font-size:11.5px">Fair ${am(g.fair_mlh)} · Book A ${am(g.mlh)}</span></div>
+        <div style="display:flex;align-items:center;gap:6px">${hasScore?`<span class="gm-score ${hmLead?"lead":awLead?"trail":""}">${sc.homeScore}</span>`:""}<span><b style="font-size:15px">${wH}%</b> <span class="mut" style="font-size:11.5px">Fair ${am(g.fair_mlh)} · Book A ${am(g.mlh)}</span></span></div>
       </div>
       <div class="gm-bar" title="Win Probability: ${g.away} ${wA}% vs ${g.home} ${wH}%"><i class="a" style="width:${wA}%"></i><i class="h" style="width:${wH}%"></i></div>
       <div class="gm-cells">
@@ -559,5 +609,6 @@ loadHub().then(async()=>{
   else if(location.hash==="#high-hurdles"||location.hash==="#highhurdles"||location.hash==="#stars")TAB="highhurdles";
   renderKPIs();
   render();
+  pollNbaScores();
 });
 })();

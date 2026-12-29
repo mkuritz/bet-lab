@@ -1,6 +1,7 @@
 // Bet Lab live tracker for College Football + Soccer (same UX as the NFL tracker).
 // Browser polls ESPN's free public scoreboard + match summaries (CORS open)., nothing server-side.
 (function(){
+const LIVE_API=(window.SL_LIVE_API||(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?"https://sportslabs-api-preview.kuritzmike.workers.dev":"https://api.sportslabshq.com")).replace(/\/$/,"");
 const PATH={nfl:"football/nfl",nhl:"hockey/nhl",mlb:"baseball/mlb",nba:"basketball/nba",ncaamb:"basketball/mens-college-basketball"},GEN=sp=>!!PATH[sp];
 const SB={cfb:"https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?groups=80&limit=300",soccer:lg=>`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/scoreboard`};
 const SUM={cfb:id=>"https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event="+id,soccer:(lg,id)=>`https://site.api.espn.com/apis/site/v2/sports/soccer/${lg}/summary?event=${id}`};
@@ -12,6 +13,7 @@ const P=x=>x==null?"—":Math.round(x*100)+"%";
 const etT=d=>d.toLocaleTimeString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit",second:"2-digit"})+" ET";
 const today=()=>new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"}),eday=t=>new Date(t).toLocaleDateString("en-CA",{timeZone:"America/New_York"});
 async function jx(u){const r=await fetch(u+(u.includes("?")?"&":"?")+"_="+Math.floor(Date.now()/30000));if(!r.ok)throw new Error(r.status);return r.json()}
+async function jxLive(apiPath,fallbackUrl){try{const r=await fetch(LIVE_API+apiPath);if(r.ok)return await r.json()}catch(_){}return jx(fallbackUrl)}
 const taken=()=>{try{return JSON.parse(localStorage.getItem((window.LS||"bl_")+"taken")||"[]")}catch(e){return[]}};
 function slipsFor(sp){try{return (typeof myBets=="function"?myBets():taken())}catch(e){return[]}}
 // tracked picks = Bet Lab's own logged recommendations (data/edge_log.jsonl, the same log the public record grades)
@@ -50,11 +52,11 @@ function evSoc(d){return (d.keyEvents||[]).filter(k=>/Goal|Yellow|Red|Penalty/.t
 function evCfb(d){return (d.scoringPlays||[]).map(p=>({t:(p.period?"Q"+p.period.number:"")+" "+(p.clock?.displayValue||""),x:p.type?.text||"Score",txt:p.text||""}))}
 async function poll(sp){const L=S[sp];clearTimeout(L.timer);
  try{const picks=await loadPicks(sp),slips=slipsFor(sp).filter(b=>b.legs.some(l=>l.sport==sp));let ev=[];
-  if(sp=="cfb"){const d=await jx(SB.cfb);ev=(d.events||[]).map(e=>parseEv(e,sp))}
-  else if(GEN(sp)){const d=await jx(`https://site.api.espn.com/apis/site/v2/sports/${PATH[sp]}/scoreboard`+(sp=="ncaamb"?"?groups=50&limit=400":""));ev=(d.events||[]).map(e=>parseEv(e,sp))}
+  if(sp=="cfb"){const d=await jxLive("/live/scoreboard/cfb",SB.cfb);ev=(d.events||[]).map(e=>parseEv(e,sp))}
+  else if(GEN(sp)){const d=await jxLive("/live/scoreboard/"+sp,`https://site.api.espn.com/apis/site/v2/sports/${PATH[sp]}/scoreboard`+(sp=="ncaamb"?"?groups=50&limit=400":""));ev=(d.events||[]).map(e=>parseEv(e,sp))}
   else{await ensure("soccer");const lgs=new Set((DATA.soccer||[]).filter(r=>eday(r.time)==today()).map(r=>r.lg));picks.forEach(p=>p.legs.forEach(l=>lgs.add(l.lg)));
    slips.forEach(b=>b.legs.forEach(l=>{if(l.sport=="soccer"){const r=find("soccer",l.aid+"|"+l.market);if(r)lgs.add(r.lg)}}));
-   const rs=await Promise.all([...lgs].map(lg=>jx(SB.soccer(lg)).then(d=>(d.events||[]).map(e=>(e._lg=lg,parseEv(e,sp)))).catch(()=>[])));ev=rs.flat()}
+   const rs=await Promise.all([...lgs].map(lg=>jxLive("/live/scoreboard/soccer?league="+encodeURIComponent(lg),SB.soccer(lg)).then(d=>(d.events||[]).map(e=>(e._lg=lg,parseEv(e,sp)))).catch(()=>[])));ev=rs.flat()}
   // which games to open: CFB desk games / tracked picks / your slips (soccer: covered matches with picks, slips or props)
   const want=new Set(picks.map(gameOf));slips.forEach(b=>b.legs.forEach(l=>{if(l.sport==sp)want.add(String(l.game))}));
   if(sp=="cfb"&&typeof CFBD!="undefined"&&CFBD&&CFBD.games)CFBD.games.forEach(g=>want.add(g.id));
@@ -64,7 +66,7 @@ async function poll(sp){const L=S[sp];clearTimeout(L.timer);
    ev.forEach(g=>g.tracked=want.has(g.id)||!!(L.feat&&L.feat.has(g.id))||g.teams.some(t=>t.rank||L.top.has(String(t.id))))}
   else ev.forEach(g=>g.tracked=want.has(g.id));
   L.games=ev;const live=ev.filter(g=>g.tracked&&(g.state=="in"||(g.state=="post"&&Date.now()-new Date(g.start)<4*36e5))).slice(0,16);
-  await Promise.all(live.map(async g=>{if(g.state=="post"&&L.box[g.id]&&L.box[g.id]._final)return;try{const d=await jx(sp=="cfb"?SUM.cfb(g.id):GEN(sp)?`https://site.api.espn.com/apis/site/v2/sports/${PATH[sp]}/summary?event=${g.id}`:SUM.soccer(g.lg,g.id));
+  await Promise.all(live.map(async g=>{if(g.state=="post"&&L.box[g.id]&&L.box[g.id]._final)return;try{const sumPath=sp=="soccer"?`/live/summary/soccer/${g.id}?league=${encodeURIComponent(g.lg)}`:`/live/summary/${sp}/${g.id}`;const fbUrl=sp=="cfb"?SUM.cfb(g.id):GEN(sp)?`https://site.api.espn.com/apis/site/v2/sports/${PATH[sp]}/summary?event=${g.id}`:SUM.soccer(g.lg,g.id);const d=await jxLive(sumPath,fbUrl);
    L.box[g.id]=sp=="cfb"?boxCfb(d):GEN(sp)?boxGen(d,sp):boxSoc(d);L.ev[g.id]=sp=="cfb"?evCfb(d):GEN(sp)?evGen(d):evSoc(d);if(window.LiveEv)LiveEv.ingest(sp+"|"+g.id,sp,d);if(g.state=="post")L.box[g.id]._final=1}catch(e){}}));
   L.err=null;L.at=new Date();L.timer=setTimeout(()=>poll(sp),ev.some(g=>g.tracked&&g.state=="in")?60000:10*60000);
  }catch(e){L.err=String(e.message||e);L.timer=setTimeout(()=>poll(sp),120000)}
@@ -107,7 +109,7 @@ function propsBlock(sp,g){let R=[];
 function draw(sp){const el=$("live"),L=S[sp];if(!el)return;const lab=LAB[sp]||sp;
  const live=L.games.filter(g=>g.tracked&&g.state=="in"),fin=L.games.filter(g=>g.tracked&&g.state=="post"&&L.box[g.id]),nxt=L.games.filter(g=>g.tracked&&g.state=="pre").sort((a,b)=>new Date(a.start)-new Date(b.start));
  const picks=L.picks||[];
- let h=`<div class="an" style="padding:0 20px 20px"><div class="kick">${lab} · Live tracker</div><h2>🔴 Live</h2><div class="sub mut" style="font-size:12px">Scores, clocks and your picks update about every minute while ${sp=="soccer"?"matches":"games"} are live. ${L.at?"Last update "+etT(L.at):""} ${L.err?`<b class="dn">Live data unreachable (${E(L.err)}); retrying in 2 min.</b>`:""}<br>
+ let h=`<div class="an" style="padding:0 20px 20px"><div class="kick">${lab} · Live tracker</div><h2>🔴 Live</h2><div class="sub mut" style="font-size:12px">Scores, clocks and your picks update about every minute while ${sp=="soccer"?"matches":"games"} are live. ${L.at?"Last update "+etT(L.at):""} ${L.err?`<span class="pill" style="background:rgba(248,113,113,.16);color:#f87171;border:1px solid rgba(248,113,113,.35);border-radius:999px;padding:2px 9px;font-weight:700">Scores unavailable</span> <span class="mut">Retrying in 2 min.</span>`:""}<br>
  Each game shows our highlights (<span class="pill y">OFFICIAL</span> = on the public record) and any legs from your slips, with ✓ hit, ✗ missed or in progress. Live chance is an estimate, not odds.</div>`;
  h+=slipsCard(sp);
  const myLegs=g=>{const R=[];slipsFor(sp).filter(b=>b.result!="win"&&b.result!="loss"||g.state=="post").forEach(b=>(b.legs||[]).forEach(l=>{if(l.sport==sp&&String(l.game)==g.id)R.push(l)}));if(!R.length)return"";return `<div class="mut" style="font-size:12px;margin-top:8px;font-weight:700">🧾 Your slip legs</div>`+R.map(l=>legRow(sp,l,g)).join("")};
@@ -124,7 +126,8 @@ function draw(sp){const el=$("live"),L=S[sp];if(!el)return;const lab=LAB[sp]||sp
   ${leaders(box,sp)?`<div style="font-size:12px;margin:6px 0">${leaders(box,sp)}</div>`:""}
   ${evs.length?`<details style="font-size:12px;margin:4px 0"><summary class="mut">${sp=="soccer"?"Goals & cards":"Scoring plays"} (${(L.ev[g.id]||[]).length})</summary>${evs.map(x=>`<div>${E(x.t)} · <b>${E(x.x)}</b> ${E(x.txt).slice(0,140)}</div>`).join("")}</details>`:""}
   ${ps.map(e=>e.legs&&e.legs.length?(e.legs.length>1?`<div class="mut" style="font-size:12px;margin-top:6px">🎯 ${E(e.title)}${tierTag(e)}</div>`:"")+e.legs.map(l=>legRow(sp,l,g,e.legs.length>1?"":tierTag(e))).join(""):teamPick(sp,e,g)).join("")||(myLegs(g)?"":'<div class="mut" style="font-size:12px">No highlights on this game yet.</div>')}${myLegs(g)}${propsBlock(sp,g)}</div>`};
- if(!live.length)h+=`<div class="card empty">No ${sp=="soccer"?"matches":"games"} in progress right now.</div>`;
+ if(L.err&&!live.length)h+=`<div class="card empty"><span class="pill" style="background:rgba(248,113,113,.16);color:#f87171;border:1px solid rgba(248,113,113,.35);border-radius:999px;padding:4px 12px;font-weight:700">Scores unavailable</span><div class="mut" style="margin-top:8px;font-size:12.5px">Live scores could not be loaded right now. Retrying automatically in 2 minutes.</div></div>`;
+ else if(!live.length)h+=`<div class="card empty">No ${sp=="soccer"?"matches":"games"} in progress right now.</div>`;
  h+=live.map(card).join("");
  const up=nxt.filter(g=>(Date.parse(g.start)-Date.now())<36*36e5).map(preCard).filter(Boolean);
  if(up.length)h+=`<div class="kick" style="margin:10px 0 6px">Up next · highlights we're tracking</div>`+up.slice(0,12).join("");else if(!live.length&&nxt.length)h+=`<div class="mut" style="font-size:12px;margin:6px 0">Next: ${nxt.slice(0,5).map(g=>E(g.name+" · "+g.detail)).join(" · ")}</div>`;

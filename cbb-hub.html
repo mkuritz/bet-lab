@@ -129,7 +129,7 @@ let LV=null,LR=null,LVt=null,SC=null,SCt=null;
 // Scoreboard for every Division I game today (ET): scores, clocks, tip times, with a link to each game's matchup page. Public scoreboard feed read in the browser, refreshed every minute while this tab is open.
 function loadScores(){
   const d=new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"}).replace(/-/g,"");
-  fetch("https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=400&dates="+d).then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{
+  ((api)=>fetch(api+"/live/scoreboard/ncaamb?dates="+d).then(r=>r.ok?r:fetch("https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=400&dates="+d)).catch(()=>fetch("https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/scoreboard?groups=50&limit=400&dates="+d)))((window.SL_LIVE_API||(/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?"https://sportslabs-api-preview.kuritzmike.workers.dev":"https://api.sportslabshq.com")).replace(/\/$/,"")).then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{
     SC=j?(j.events||[]).map(e=>{const c=e.competitions[0],st=c.status.type,t=c.competitors.slice().sort((a,b)=>a.homeAway==="away"?-1:1);
       return{id:e.id,state:st.state,detail:st.shortDetail,start:e.date,t:t.map(x=>({ab:x.team.abbreviation,score:+x.score||0,rank:x.curatedRank&&x.curatedRank.current<26?x.curatedRank.current:null,win:!!x.winner}))}}):null;
     if(TAB==="live")render();
@@ -141,7 +141,7 @@ function scoreRow(g){const t=g.t,tip=new Date(g.start).toLocaleTimeString("en-US
   return `<a class="sc-row" href="https://cbblab.sportslabshq.com/game.html?id=${E(g.id)}" style="display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;text-decoration:none;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 12px">
     <span style="font-size:13.5px;font-weight:700">${t.map(x=>(x.rank?`<span class="mut" style="font-weight:600">#${x.rank}</span> `:"")+E(x.ab)+(g.state==="pre"?"":` <b>${x.score}</b>`)).join(g.state==="pre"?" at ":" &ndash; ")}</span>${st}</a>`}
 function renderScores(){
-  if(SC==null)return `<div class="card mut" style="font-size:12.5px;padding:10px 12px">Today's scoreboard is not loading right now. It retries every minute.</div>`;
+  if(SC==null)return `<div class="card mut" style="font-size:12.5px;padding:10px 12px"><span class="pill" style="background:rgba(248,113,113,.16);color:#fca5a5;border:1px solid rgba(248,113,113,.38);border-radius:999px;padding:2px 9px;font-weight:700;margin-right:6px">Scores unavailable</span> Retrying automatically every minute.</div>`;
   if(!SC.length)return `<div class="card mut" style="font-size:12.5px;padding:10px 12px">No Division I games today.</div>`;
   const live=SC.filter(g=>g.state==="in"),pre=SC.filter(g=>g.state==="pre").sort((a,b)=>new Date(a.start)-new Date(b.start)),fin=SC.filter(g=>g.state==="post");
   const blk=(h,a,open)=>a.length?`<details${open?" open":""} style="margin:8px 0"><summary style="cursor:pointer;font-weight:800;font-size:13px">${h} (${a.length})</summary><div style="display:grid;gap:6px;margin-top:8px">${a.map(scoreRow).join("")}</div></details>`:"";

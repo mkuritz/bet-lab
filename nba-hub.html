@@ -80,6 +80,14 @@ tr:hover td{background:var(--panel2)}
 
 @media(min-width:1200px){.w{max-width:1480px;padding:20px 28px}.grid{grid-template-columns:repeat(auto-fill,minmax(370px,1fr));gap:14px}}
 
+.badge.live-pill{background:rgba(239,68,68,.18);color:#fca5a5;border:1px solid rgba(248,113,113,.45);border-radius:999px;padding:3px 10px;font-weight:800;letter-spacing:.02em;display:inline-flex;align-items:center;gap:6px}
+.badge.live-pill::before{content:"";width:7px;height:7px;border-radius:50%;background:#ef4444;box-shadow:0 0 8px #ef4444}
+.badge.final-pill{background:rgba(148,163,184,.16);color:#e2e8f0;border:1px solid rgba(148,163,184,.35);border-radius:999px;padding:3px 10px;font-weight:800;letter-spacing:.03em}
+.badge.err-pill{background:rgba(248,113,113,.16);color:#fca5a5;border:1px solid rgba(248,113,113,.38);border-radius:999px;padding:3px 10px;font-weight:700}
+.gm-score{font-size:18px;font-weight:900;font-variant-numeric:tabular-nums;min-width:28px;text-align:right;margin-right:6px;color:#e2e8f0}
+.gm-score.lead{color:#53e3a6}
+.gm-score.trail{color:var(--mut)}
+.gm-card.is-live{border-color:rgba(248,113,113,.45);box-shadow:0 0 0 1px rgba(248,113,113,.15) inset}
 .team-link,.profile-link{appearance:none;border:0;padding:0;background:none;color:inherit;font:inherit;cursor:pointer;text-decoration:underline dotted rgba(63,169,255,.6);text-underline-offset:3px}
 .team-link{display:inline-flex;align-items:center;gap:8px;text-align:left}
 .profile-link:hover,.team-link:hover{color:var(--acc2)}
