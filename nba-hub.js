@@ -22,6 +22,20 @@ const LIVE_API=(window.SL_LIVE_API||(/^(localhost|127\.0\.0\.1)$/.test(location.
 const NBA_ESPN_SB="https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard";
 const NBA_AB={GSW:"GS",SAS:"SA",NYK:"NY",NOP:"NO",UTA:"UTAH",WSH:"WAS",PHX:"PHX"};
 const normAb=x=>NBA_AB[x]||x;
+const etToday=()=>new Date().toLocaleDateString("en-CA",{timeZone:"America/New_York"});
+const etDay=t=>t?new Date(t).toLocaleDateString("en-CA",{timeZone:"America/New_York"}):"";
+const shiftDay=(ymd,delta)=>{const d=new Date(ymd+"T12:00:00Z");d.setUTCDate(d.getUTCDate()+delta);return d.toISOString().slice(0,10);};
+const relDayLabel=(ymd,td)=>{const x=Math.round((new Date(ymd+"T12:00:00Z")-new Date(td+"T12:00:00Z"))/864e5);if(x===-1)return "Yesterday";if(x===0)return "Today";if(x===1)return "Tomorrow";return new Date(ymd+"T12:00:00Z").toLocaleDateString("en-US",{timeZone:"UTC",weekday:"short",month:"short",day:"numeric"});};
+const injPill=(status,onHold)=>{if(window.SLPlayerPopup&&typeof window.SLPlayerPopup.statusBadgeHTML==="function")return window.SLPlayerPopup.statusBadgeHTML(status,onHold);const out=[];if(status)out.push('<span class="inj-pill">'+E(status)+'</span>');if(onHold)out.push('<span class="inj-pill inj-hold">On hold</span>');return out.join(" ");};
+function dayPillsHTML(){
+  const G=(D&&D.slate)||[];const td=etToday();const yest=shiftDay(td,-1),tom=shiftDay(td,1);
+  const counts=new Map();G.forEach(g=>{const d=etDay(g.time);if(d)counts.set(d,(counts.get(d)||0)+1);});
+  const ordered=[yest,td,tom,...[...counts.keys()].filter(d=>d!==yest&&d!==td&&d!==tom).sort()];
+  const btns=ordered.map(d=>{const c=counts.get(d)||0;const on=F.day===d;return `<button type="button" class="day-pill ${on?"on":""}" data-day="${E(d)}">${E(relDayLabel(d,td))} <span class="dp-c">${c}</span></button>`;});
+  btns.push(`<button type="button" class="day-pill ${F.day==="all"?"on":""}" data-day="all">All <span class="dp-c">${G.length}</span></button>`);
+  return `<div class="day-pills" role="group" aria-label="Filter slate by day">${btns.join("")}</div>`;
+}
+const openScripts=new Set();
 let D=null;
 let LH=null;
 let LIVE_SC={byId:{},byMatch:{},err:false,at:null,timer:null};
@@ -62,7 +76,7 @@ async function pollNbaScores(){
 }
 let TAB="slate";
 let F={
-  q:"",team:"",game:"",mkt:"",spot:"all",
+  day:"",q:"",team:"",game:"",mkt:"",spot:"all",
   dvpWin:"szn",dvpStat:"pts",dvpSort:"PG",dvpDir:1,
   rotTeam:"",
   strkSub:"hot",
@@ -74,7 +88,7 @@ function loadHub(){
   return Promise.all([
     fetch("data/nba_hub.json?v="+v).then(r=>r.json()),
     fetch("data/low_hurdles_alternates.json?v="+v).then(r=>r.ok?r.json():null).catch(()=>null)
-  ]).then(([d,lh])=>{D=d;LH=lh;return d});
+  ]).then(([d,lh])=>{D=d;LH=lh;const td=etToday();const days=[...new Set((d.slate||[]).map(g=>etDay(g.time)).filter(Boolean))].sort();F.day=days.includes(td)?td:(days[0]||"all");return d});
 }
 function renderKPIs(){
   const el=document.getElementById("kpi-strip");
@@ -84,7 +98,7 @@ function renderKPIs(){
   const fakes=(D.props||[]).filter(p=>p.spot_cls==="fakeout").length;
   const b2bCnt=(D.slate||[]).reduce((s,g)=>s+(g.b2b_away?1:0)+(g.b2b_home?1:0),0);
   el.innerHTML=[
-    ["🏀 Slate Games",(D.slate||[]).length,"Win-Prob, Pace & Blowout Risk"],
+    ["🏀 Slate Games",F.day==="all"?(D.slate||[]).length:(D.slate||[]).filter(g=>etDay(g.time)===F.day).length,(F.day==="all"?"All slate days":relDayLabel(F.day,etToday())+" · "+(D.slate||[]).length+" total")],
     ["🎯 Confirmed Spots",spots,"L10 ≥ 60% · Med ≥ Line · +2–8% Edge"],
     ["⚡ Off-Market Snipes",snipes,"Book A value vs projection"],
     ["🚨 Fake-Out Traps Flagged",fakes,"Mirage / Skew / DvP Shift warnings"],
@@ -97,18 +111,17 @@ function renderKPIs(){
 }
 
 function renderSlate(){
-  const G=D.slate||[];
-  if(!G.length)return `<div class="card"><div class="mut">No upcoming NBA slate games in the current window.</div></div>`;
+  const allG=D.slate||[];
+  if(!allG.length)return `<div class="card"><div class="mut">No upcoming NBA slate games in the current window.</div></div>`;
+  const G=F.day==="all"?allG:allG.filter(g=>etDay(g.time)===F.day);
+  const lbl=F.day==="all"?"All Days":relDayLabel(F.day,etToday());
   const liveCnt=G.filter(g=>{const s=getGameLive(g);return s&&s.state==="in"}).length;
   const finCnt=G.filter(g=>{const s=getGameLive(g);return s&&s.state==="post"}).length;
   const scPill=LIVE_SC.err?`<span class="badge err-pill">Scores unavailable</span>`:liveCnt?`<span class="badge live-pill">${liveCnt} Live</span>`:finCnt?`<span class="badge final-pill">${finCnt} Final</span>`:"";
   const scTime=LIVE_SC.at&&!LIVE_SC.err?`<span class="mut" style="font-size:11px">Scores ${LIVE_SC.at.toLocaleTimeString("en-US",{timeZone:"America/New_York",hour:"numeric",minute:"2-digit"})} ET</span>`:"";
-  return `<div class="ctl-bar">
-    <span style="font-weight:800">🏀 Matchup Slate (${G.length} games)</span>
-    ${scPill} ${scTime}
-    <span class="mut" style="font-size:12px">Model Win Probability, Fair Spread/Total vs. Book A, Implied Team Totals (ITT), Rest/B2B &amp; Q4 Blowout Sit Risk</span>
-  </div>
-  <div class="grid">${G.map(g=>{
+  return `<div class="ctl-bar slate-ctl">${dayPillsHTML()}${scPill}${scTime}<span class="mut" style="font-size:12px">${E(lbl)} · ${G.length} game${G.length===1?"":"s"} · Win-Prob, Fair vs. Book A, Pace &amp; Blowout Risk</span></div>`+
+  (!G.length?`<div class="card"><div class="mut">No games scheduled for ${E(lbl)} in this slate window. Choose Today, Tomorrow, or All above.</div></div>`:
+  `<div class="grid">${G.map(g=>{
     const sc=getGameLive(g);
     const isLive=!!(sc&&sc.state==="in"),isFin=!!(sc&&sc.state==="post");
     const hasScore=(isLive||isFin)&&sc.awayScore!=null&&sc.homeScore!=null;
@@ -118,52 +131,30 @@ function renderSlate(){
     const spBook=g.book_spread==null?"—":(g.book_spread===0?"PK":g.book_spread<0?`${g.home} ${g.book_spread}`:`${g.away} -${g.book_spread}`);
     const spMod=g.model_spread===0?"PK":g.model_spread<0?`${g.home} ${g.model_spread}`:`${g.away} -${g.model_spread}`;
     const blCls=g.blowout_tier.includes("High")?"bad":g.blowout_tier.includes("Mod")?"warn":"ok";
-    const rAw=g.b2b_away?`<span class="badge b2b">⚡ 0d B2B</span>`:(g.rest_away>=2?`<span class="badge ok">🛌 ${g.rest_away}d Rest</span>`:`<span class="badge">1d Rest</span>`);
-    const rHm=g.b2b_home?`<span class="badge b2b">⚡ 0d B2B</span>`:(g.rest_home>=2?`<span class="badge ok">🛌 ${g.rest_home}d Rest</span>`:`<span class="badge">1d Rest</span>`);
+    const rAw=g.b2b_away?`<span class="badge b2b">⚡ B2B</span>`:(g.rest_away>=2?`<span class="badge ok">🛌 ${g.rest_away}d</span>`:`<span class="badge">1d</span>`);
+    const rHm=g.b2b_home?`<span class="badge b2b">⚡ B2B</span>`:(g.rest_home>=2?`<span class="badge ok">🛌 ${g.rest_home}d</span>`:`<span class="badge">1d</span>`);
     const gProps=(D.props||[]).filter(p=>p.game===g.id&&p.spot_cls!=="fakeout").slice(0,3);
+    const scOpen=openScripts.has(g.id);
     return `<div class="gm-card${isLive?" is-live":""}">
-      <div class="gm-top">
-        ${topLeft}
-        <span class="badge ${blCls}" title="Estimated Q4 starter bench risk from spread">Blowout Risk: ${E(g.blowout_tier)} (${g.blowout_pct}%)</span>
-      </div>
-      <div class="gm-tm">
-        <div class="lhs"><button type="button" class="team-link" data-team="${E(g.away)}" aria-label="Open ${E(g.away_name)} profile"><img src="${E(g.away_logo)}" alt=""><span>${E(g.away_name)}</span></button> <span class="mut" style="font-size:12px;font-weight:600">(${E(g.away_rec)})</span> ${rAw}</div>
-        <div style="display:flex;align-items:center;gap:6px">${hasScore?`<span class="gm-score ${awLead?"lead":hmLead?"trail":""}">${sc.awayScore}</span>`:""}<span><b style="font-size:15px">${wA}%</b> <span class="mut" style="font-size:11.5px">Fair ${am(g.fair_mla)} · Book A ${am(g.mla)}</span></span></div>
-      </div>
-      <div class="gm-tm">
-        <div class="lhs"><button type="button" class="team-link" data-team="${E(g.home)}" aria-label="Open ${E(g.home_name)} profile"><img src="${E(g.home_logo)}" alt=""><span>${E(g.home_name)}</span></button> <span class="mut" style="font-size:12px;font-weight:600">(${E(g.home_rec)})</span> ${rHm}</div>
-        <div style="display:flex;align-items:center;gap:6px">${hasScore?`<span class="gm-score ${hmLead?"lead":awLead?"trail":""}">${sc.homeScore}</span>`:""}<span><b style="font-size:15px">${wH}%</b> <span class="mut" style="font-size:11.5px">Fair ${am(g.fair_mlh)} · Book A ${am(g.mlh)}</span></span></div>
-      </div>
+      <div class="gm-top">${topLeft}<span class="badge ${blCls}" title="Estimated Q4 starter bench risk from spread">Blowout: ${E(g.blowout_tier)} (${g.blowout_pct}%)</span></div>
+      <div class="gm-tm"><div class="lhs"><button type="button" class="team-link" data-team="${E(g.away)}" aria-label="Open ${E(g.away_name)} profile"><img src="${E(g.away_logo)}" alt=""><span>${E(g.away_name)}</span></button> <span class="mut" style="font-size:11.5px;font-weight:600">(${E(g.away_rec)})</span> ${rAw}</div><div class="gm-odds" style="display:flex;align-items:center;gap:6px">${hasScore?`<span class="gm-score ${awLead?"lead":hmLead?"trail":""}">${sc.awayScore}</span>`:""}<span><b style="font-size:14.5px">${wA}%</b> <span class="mut" style="font-size:11px">Fair ${am(g.fair_mla)} · A ${am(g.mla)}</span></span></div></div>
+      <div class="gm-tm"><div class="lhs"><button type="button" class="team-link" data-team="${E(g.home)}" aria-label="Open ${E(g.home_name)} profile"><img src="${E(g.home_logo)}" alt=""><span>${E(g.home_name)}</span></button> <span class="mut" style="font-size:11.5px;font-weight:600">(${E(g.home_rec)})</span> ${rHm}</div><div class="gm-odds" style="display:flex;align-items:center;gap:6px">${hasScore?`<span class="gm-score ${hmLead?"lead":awLead?"trail":""}">${sc.homeScore}</span>`:""}<span><b style="font-size:14.5px">${wH}%</b> <span class="mut" style="font-size:11px">Fair ${am(g.fair_mlh)} · A ${am(g.mlh)}</span></span></div></div>
       <div class="gm-bar" title="Win Probability: ${g.away} ${wA}% vs ${g.home} ${wH}%"><i class="a" style="width:${wA}%"></i><i class="h" style="width:${wH}%"></i></div>
-      <div class="gm-cells">
-        <div><div class="l">Book / SL Spread</div><div class="v">${E(spBook)} <span class="mut">/</span> ${E(spMod)}</div></div>
-        <div><div class="l">Book / SL Total</div><div class="v">${g.book_total??"—"} <span class="mut">/</span> ${g.model_total}</div></div>
-        <div><div class="l">Implied Totals</div><div class="v">${E(g.away)} ${g.itt_away} · ${E(g.home)} ${g.itt_home}</div></div>
-        <div><div class="l">Proj Pace</div><div class="v">${g.proj_pace} <span class="mut" style="font-size:10px">poss</span></div></div>
-      </div>
+      <div class="gm-cells"><div><div class="l">Book / SL Spread</div><div class="v">${E(spBook)} <span class="mut">/</span> ${E(spMod)}</div></div><div><div class="l">Book / SL Total</div><div class="v">${g.book_total??"—"} <span class="mut">/</span> ${g.model_total}</div></div><div><div class="l">Implied Totals</div><div class="v">${E(g.away)} ${g.itt_away} · ${E(g.home)} ${g.itt_home}</div></div><div><div class="l">Proj Pace</div><div class="v">${g.proj_pace} <span class="mut" style="font-size:10px">poss</span></div></div></div>
       ${(g.mismatches||[]).length?`<div style="display:flex;flex-wrap:wrap;gap:4px">${g.mismatches.map(m=>`<span class="badge ${m.kind==='soft'?'spot':'snipe'}" style="font-size:10px">${E(m.txt)}</span>`).join("")}</div>`:""}
-      ${g.game_script?`<div style="background:rgba(11,15,23,.72);border:1px solid rgba(83,227,166,.28);border-radius:9px;padding:8px 10px;font-size:11.5px;display:flex;flex-direction:column;gap:3px">
-        <div style="font-weight:800;color:#53e3a6;font-size:11px;text-transform:uppercase;letter-spacing:.04em">📋 The Game Script · We Deliver The Script</div>
-        <div class="mut" style="font-size:11px">${E(g.game_script.pace_tempo||"")}</div>
-        ${(g.game_script.flow||[]).map(f=>`<div style="padding-top:2px;border-top:1px dashed rgba(255,255,255,.07)"><b>${E(f.phase)}:</b> ${E(f.text)}</div>`).join("")}
-        <div style="padding-top:3px;border-top:1px solid rgba(255,255,255,.08);color:#53e3a6"><b>🎯 Script Verdict:</b> ${E(g.game_script.verdict||"")}</div>
-      </div>`:""}
-      ${gProps.length?`<div style="border-top:1px solid var(--line);padding-top:6px;font-size:12px">
-        <div style="display:flex;justify-content:space-between;margin-bottom:3px"><span class="mut" style="font-size:10.5px;font-weight:800;text-transform:uppercase">🎯 Top Verified Spots in Game</span><a href="#" data-jump-game="${E(g.id)}" style="font-size:11px;font-weight:700">All Game Props →</a></div>
-        ${gProps.map(p=>`<div style="display:flex;justify-content:space-between;padding:2px 0">
-          <span><a class="plink" data-player-aid="${E(p.aid)}" data-player-mkt="${E(p.market)}">${E(p.player)}</a> <span class="mut">(${E(p.team)} · ${p.min_l5||p.min_proj||"—"}m)</span></span>
-          <span><b>Over ${p.line} ${E(p.mk_short)}</b> <span class="up">(Proj ${p.proj} · L10 ${p.l10_pct}%)</span></span>
-        </div>`).join("")}
-      </div>`:""}
+      ${g.game_script?`<div class="gs-wrap"><div class="gs-bar"><button type="button" class="gs-toggle ${scOpen?"on":""}" data-toggle-script="${E(g.id)}" aria-expanded="${scOpen?"true":"false"}">📋 Game script ${scOpen?"▴":"▾"}</button><a href="#" class="gs-props-link" data-jump-game="${E(g.id)}">All Game Props →</a></div>${scOpen?`<div class="gs-body"><div class="mut" style="font-size:11px">${E(g.game_script.pace_tempo||"")}</div>${(g.game_script.flow||[]).map(f=>`<div style="padding-top:3px;border-top:1px dashed rgba(255,255,255,.07)"><b>${E(f.phase)}:</b> ${E(f.text)}</div>`).join("")}<div style="padding-top:4px;border-top:1px solid rgba(255,255,255,.08);color:#53e3a6"><b>🎯 Script Verdict:</b> ${E(g.game_script.verdict||"")}</div></div>`:""}</div>`:""}
+      ${gProps.length?`<div style="border-top:1px solid var(--line);padding-top:6px;font-size:12px"><div style="display:flex;justify-content:space-between;margin-bottom:3px"><span class="mut" style="font-size:10.5px;font-weight:800;text-transform:uppercase">🎯 Top Highlighted Spots</span>${!g.game_script?`<a href="#" data-jump-game="${E(g.id)}" style="font-size:11px;font-weight:700">All Game Props →</a>`:""}</div>${gProps.map(p=>`<div style="display:flex;justify-content:space-between;gap:6px;padding:2px 0;align-items:center"><span><a class="plink" data-player-aid="${E(p.aid)}" data-player-mkt="${E(p.market)}">${E(p.player)}</a> ${injPill(p.inj_status,p.on_hold)} <span class="mut">(${E(p.team)})</span></span><span style="white-space:nowrap"><b>O ${p.line} ${E(p.mk_short)}</b> <span class="up">(${p.proj} · ${p.l10_pct}%)</span></span></div>`).join("")}</div>`:""}
     </div>`;
-  }).join("")}</div>`;
+  }).join("")}</div>`);
 }
-
 function renderProps(){
-  const P=D.props||[];
+  const allP=D.props||[];
+  const gamesAll=D.slate||[];
+  const dayGameIds=F.day==="all"?null:new Set(gamesAll.filter(g=>etDay(g.time)===F.day).map(g=>g.id));
+  const P=dayGameIds?allP.filter(p=>dayGameIds.has(p.game)||etDay(p.time)===F.day):allP;
+  const games=dayGameIds?gamesAll.filter(g=>dayGameIds.has(g.id)):gamesAll;
   const teams=[...new Set(P.map(x=>x.team))].sort();
   const mkts=[...new Set(P.map(x=>x.market))].sort();
-  const games=D.slate||[];
   const q=F.q.toLowerCase().trim();
   const R=P.filter(p=>{
     if(F.spot==="spot"&&p.spot_cls!=="spot")return false;
@@ -176,60 +167,34 @@ function renderProps(){
     if(q&&!(p.player+" "+p.team+" "+p.opp+" "+p.market).toLowerCase().includes(q))return false;
     return true;
   });
-
-  return `<div class="slcard" data-sl-mode="hub"></div><div class="ctl-bar">
+  return `<div class="slcard" data-sl-mode="hub"></div><div class="ctl-bar" id="props-ctl-bar">${dayPillsHTML()}
     <input type="search" id="f-q" placeholder="Search player, team or prop…" value="${E(F.q)}">
-    <select id="f-game"><option value="">All Slate Games</option>${games.map(g=>`<option value="${E(g.id)}" ${F.game===g.id?"selected":""}>${E(g.away)} @ ${E(g.home)}</option>`).join("")}</select>
+    <select id="f-game"><option value="">All ${F.day==="all"?"Slate":E(relDayLabel(F.day,etToday()))} Games (${games.length})</option>${games.map(g=>`<option value="${E(g.id)}" ${F.game===g.id?"selected":""}>${E(g.away)} @ ${E(g.home)}</option>`).join("")}</select>
     <select id="f-team"><option value="">All Teams</option>${teams.map(t=>`<option value="${E(t)}" ${F.team===t?"selected":""}>${E(t)}</option>`).join("")}</select>
     <select id="f-mkt"><option value="">All Markets</option>${mkts.map(m=>`<option value="${E(m)}" ${F.mkt===m?"selected":""}>${E(m)}</option>`).join("")}</select>
-    <div class="pills">
-      ${[["all","All Props ("+P.length+")"],["verified","🎯 Verified Spots & Snipes"],["spot","🎯 Confirmed Spots Only"],["snipe","⚡ Off-Market Snipes"],["fakeout","🚨 Fake-Out Traps"]].map(x=>`<button type="button" data-spot="${x[0]}" class="${F.spot===x[0]?"on":""}">${x[1]}</button>`).join("")}
-    </div>
+    <div class="pills">${[["all","All Props ("+P.length+")"],["verified","🎯 Verified Spots & Snipes"],["spot","🎯 Confirmed Spots Only"],["snipe","⚡ Off-Market Snipes"],["fakeout","🚨 Fake-Out Traps"]].map(x=>`<button type="button" data-spot="${x[0]}" class="${F.spot===x[0]?"on":""}">${x[1]}</button>`).join("")}</div>
   </div>
-  <div class="card" style="padding:0">
-    <div class="tw">
-      <table>
-        <thead>
-          <tr>
-            <th class="l-al">Player &amp; Matchup</th>
-            <th class="l-al">Market</th>
-            <th>Line</th>
-            <th>Proj / Med</th>
-            <th>L10 Hit%</th>
-            <th>L5 Hit%</th>
-            <th>MIN (L5 vs Szn)</th>
-            <th>Opp DvP (Szn/L5)</th>
-            <th>Book A Price</th>
-            <th>SL Score</th>
-            <th>Conviction</th>
-            <th class="l-al">Spot vs. Fake-Out Diagnosis</th>
-          </tr>
-        </thead>
-        <tbody>
-          ${R.slice(0,180).map(p=>{
-            const why=(p.spot_cls==="fakeout"?p.fakeout_flags:p.reasons)||[];
-            const dMin=p.min_delta>0?`+${p.min_delta}`:p.min_delta;
-            return `<tr>
-              <td class="l-al"><a class="plink" data-player-aid="${E(p.aid)}" data-player-mkt="${E(p.market)}">${E(p.player)}</a> <span class="mut">${E(p.pos_slot)} · ${E(p.team)} ${E(p.matchup)}</span></td>
-              <td class="l-al"><b>${E(p.mk_short)}</b></td>
-              <td><b>${p.line}</b></td>
-              <td><b class="${p.proj>p.line?'up':''}">${p.proj}</b> <span class="mut">/ ${p.median}</span></td>
-              <td><b class="${p.l10_pct>=60?'up':p.l10_pct<=40?'dn':''}">${p.l10_pct}%</b> <span class="mut">(${p.l10_h}/${p.l10_n})</span></td>
-              <td><b>${p.l5_pct}%</b> <span class="mut">(${p.l5_h}/${p.l5_n})</span></td>
-              <td><b>${p.min_l5||"—"}m</b> <span class="${p.min_delta>=1.5?'up':p.min_delta<=-2?'dn':'mut'}">(${dMin}m)</span></td>
-              <td><span class="rk-box" style="background:${rkCol(p.dvp_szn)}">#${p.dvp_szn}</span> <span class="mut">/ #${p.dvp_l5}</span></td>
-              <td><b>${am(p.ov_odds)}</b> <span class="mut">${E(p.book)}</span></td>
-              <td data-slk-cell="${p.game}|${p.aid}|${p.market}|${Number.isInteger(+p.line)?(+p.line).toFixed(1):String(+p.line)}"></td>
-              <td><b>${p.conviction}/100</b></td>
-              <td class="l-al"><span class="badge ${p.spot_cls}">${E(p.spot_tag)}</span> <span class="mut" style="font-size:11.5px">${E((p.execution_thesis&&p.execution_thesis.why_edge)?(p.execution_thesis.why_edge+" · "+p.execution_thesis.catalyst):(why.join(" · ")||"Standard projection"))}</span></td>
-            </tr>`;
-          }).join("")}
-        </tbody>
-      </table>
-    </div>
-  </div>`;
+  <div class="card" style="padding:0"><div class="tw"><table><thead><tr>
+    <th class="l-al">Player &amp; Matchup</th><th class="l-al">Market</th><th>Line</th><th>Proj / Med</th><th>L10 Hit%</th><th>L5 Hit%</th><th>MIN (L5 vs Szn)</th><th>Opp DvP (Szn/L5)</th><th>Book A Price</th><th>SL Score</th><th>Conviction</th><th class="l-al">Spot vs. Fake-Out Diagnosis</th>
+  </tr></thead><tbody>${!R.length?`<tr><td colspan="12" class="mut" style="text-align:center;padding:18px">No props match the current day and filter selection.</td></tr>`:R.slice(0,180).map(p=>{
+    const why=(p.spot_cls==="fakeout"?p.fakeout_flags:p.reasons)||[];
+    const dMin=p.min_delta>0?`+${p.min_delta}`:p.min_delta;
+    return `<tr>
+      <td class="l-al"><a class="plink" data-player-aid="${E(p.aid)}" data-player-mkt="${E(p.market)}">${E(p.player)}</a> ${injPill(p.inj_status,p.on_hold)} <span class="mut">${E(p.pos_slot)} · ${E(p.team)} ${E(p.matchup)}</span></td>
+      <td class="l-al"><b>${E(p.mk_short)}</b></td>
+      <td><b>${p.line}</b></td>
+      <td><b class="${p.proj>p.line?'up':''}">${p.proj}</b> <span class="mut">/ ${p.median}</span></td>
+      <td><b class="${p.l10_pct>=60?'up':p.l10_pct<=40?'dn':''}">${p.l10_pct}%</b> <span class="mut">(${p.l10_h}/${p.l10_n})</span></td>
+      <td><b>${p.l5_pct}%</b> <span class="mut">(${p.l5_h}/${p.l5_n})</span></td>
+      <td><b>${p.min_l5||"—"}m</b> <span class="${p.min_delta>=1.5?'up':p.min_delta<=-2?'dn':'mut'}">(${dMin}m)</span></td>
+      <td><span class="rk-box" style="background:${rkCol(p.dvp_szn)}">#${p.dvp_szn}</span> <span class="mut">/ #${p.dvp_l5}</span></td>
+      <td><b>${am(p.ov_odds)}</b> <span class="mut">${E(p.book)}</span></td>
+      <td data-slk-cell="${p.game}|${p.aid}|${p.market}|${Number.isInteger(+p.line)?(+p.line).toFixed(1):String(+p.line)}"></td>
+      <td><b>${p.conviction}/100</b></td>
+      <td class="l-al"><span class="badge ${p.spot_cls}">${E(p.spot_tag)}</span> <span class="mut" style="font-size:11.5px">${E((p.execution_thesis&&p.execution_thesis.why_edge)?(p.execution_thesis.why_edge+" · "+p.execution_thesis.catalyst):(why.join(" · ")||"Standard projection"))}</span></td>
+    </tr>`;
+  }).join("")}</tbody></table></div></div>`;
 }
-
 function renderRotations(){
   const U=D.units||[];
   const CAS=D.cascade||[];
@@ -282,7 +247,7 @@ function renderRotations(){
             ${tr.logo?`<img src="${E(tr.logo)}" width="24" height="24" alt="">`:""}
             <div><b>${E(u.name||u.team)}</b> <div class="mut" style="font-size:11px">Proj ${E(tr.proj_wl||"—")} · Pace ${tr.pace||"—"} · Bench Share ${u.bench_share||0}%</div></div>
           </div>
-          ${(u.out||[]).length?`<span class="badge bad">${u.out.length} Out</span>`:`<span class="badge ok">Full Strength</span>`}
+          ${(()=>{const outs=(u.out||[]).filter(x=>/out/i.test(x.status||"Out")).length;const qs=(u.out||[]).length-outs;return (u.out||[]).length?`<span class="badge ${outs?"bad":"warn"}">${outs?outs+" Out":""}${outs&&qs?" · ":""}${qs?qs+" Q/P":""}</span>`:`<span class="badge ok">Full Strength</span>`;})()}
         </div>
         <div style="font-size:10.5px;font-weight:800;color:var(--acc);text-transform:uppercase;margin:4px 0">★ Projected Starting 5 (${u.first.total.pts} PTS / ${u.first.total.reb} REB / ${u.first.total.ast} AST)</div>
         <table>
@@ -311,7 +276,7 @@ function renderRotations(){
             </tr>`).join("")}
           </tbody>
         </table>
-        ${(u.out||[]).length?`<div class="dn" style="font-size:11.5px;margin-top:8px"><b>Inactive / Out:</b> ${u.out.map(x=>E(x.name)+" ("+E(x.status)+")").join(", ")}</div>`:""}
+        ${(u.out||[]).length?`<div style="font-size:11.5px;margin-top:8px;display:flex;flex-wrap:wrap;gap:5px;align-items:center"><b class="mut">Injury Report:</b> ${u.out.map(x=>`<span><a class="plink" data-player-aid="${E(x.id)}">${E(x.name)}</a> ${injPill(x.status,false)}</span>`).join("")}</div>`:""}
       </div>`;
     }).join("")}
   </div>`;
@@ -590,8 +555,12 @@ document.addEventListener("click",e=>{
   if(ss){F.strkSub=ss.dataset.strkSub;render();return}
   const tc=e.target.closest("[data-tm-conf]");
   if(tc){F.tmConf=tc.dataset.tmConf;render();return}
+  const dp=e.target.closest("[data-day]");
+  if(dp){F.day=dp.dataset.day;F.game="";renderKPIs();render();return}
+  const ts=e.target.closest("[data-toggle-script]");
+  if(ts){const id=ts.dataset.toggleScript;if(openScripts.has(id))openScripts.delete(id);else openScripts.add(id);render();return}
   const jg=e.target.closest("[data-jump-game]");
-  if(jg){e.preventDefault();F.game=jg.dataset.jumpGame;TAB="props";render();return}
+  if(jg){e.preventDefault();jumpToGame(jg.dataset.jumpGame);return}
   const pl=e.target.closest("[data-player-aid]");
   if(pl){e.preventDefault();NBAHubProfiles.openPlayer(pl.dataset.playerAid,pl.dataset.playerMkt);return}
   const tm=e.target.closest("[data-team]");
@@ -610,5 +579,24 @@ loadHub().then(async()=>{
   renderKPIs();
   render();
   pollNbaScores();
+  const pm=/^#player=(\d+)$/.exec(location.hash||"");
+  if(pm&&window.NBAHubProfiles)window.NBAHubProfiles.openPlayer(pm[1]);
 });
+function jumpToGame(gid){
+  const g=(D&&D.slate||[]).find(x=>x.id===gid);
+  if(g&&F.day!=="all"&&etDay(g.time)!==F.day)F.day=etDay(g.time);
+  F.game=gid;TAB="props";renderKPIs();render();
+  const scrollCtl=()=>{
+    const el=document.getElementById("props-ctl-bar")||document.getElementById("hub-tabs");
+    if(el&&typeof el.scrollIntoView==="function")el.scrollIntoView({behavior:"auto",block:"start"});
+  };
+  requestAnimationFrame(scrollCtl);
+  const slc=document.querySelector("#hub-out .slcard");
+  if(slc&&typeof MutationObserver==="function"){
+    const mo=new MutationObserver(()=>{scrollCtl();mo.disconnect();});
+    mo.observe(slc,{childList:true,subtree:true});
+    setTimeout(()=>mo.disconnect(),1500);
+  }
+}
+window.NBAHubJumpToGame=jumpToGame;
 })();

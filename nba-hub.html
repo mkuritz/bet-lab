@@ -114,6 +114,65 @@ tr:hover td{background:var(--panel2)}
 .lh-row .meta{font-size:12px;color:var(--mut)}
 .lh-empty{padding:10px 12px;border:1px dashed var(--line);border-radius:10px;color:var(--mut);font-size:12.5px}
 @media(max-width:720px){.lh-row{grid-template-columns:1fr 1fr;gap:6px}.lh-row .meta{grid-column:1/-1}}
+
+/* Day pills, injury pills, collapsible game script, shared player pop-up pills & mobile polish */
+.day-pills{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.day-pill{background:var(--panel2);color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font:700 12px system-ui;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.15s;min-height:34px}
+.day-pill:hover{color:var(--txt);border-color:#3a4b70}
+.day-pill.on{background:var(--acc);color:#05180e;border-color:var(--acc)}
+.day-pill .dp-c{background:rgba(0,0,0,.22);padding:1px 6px;border-radius:999px;font-size:10.5px;font-weight:800}
+.day-pill.on .dp-c{background:rgba(5,24,14,.18);color:#05180e}
+.inj-pill{display:inline-flex;align-items:center;padding:2px 7px;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.02em;vertical-align:middle;line-height:1.3;white-space:nowrap}
+.inj-out{background:rgba(255,93,108,.18);color:#ff7a87;border:1px solid rgba(255,93,108,.45)}
+.inj-doubt{background:rgba(255,130,80,.18);color:#ff9b6a;border:1px solid rgba(255,130,80,.45)}
+.inj-q{background:rgba(255,176,32,.16);color:#ffc452;border:1px solid rgba(255,176,32,.42)}
+.inj-prob{background:rgba(63,169,255,.16);color:#6ec0ff;border:1px solid rgba(63,169,255,.4)}
+.inj-avail{background:rgba(83,227,166,.16);color:#53e3a6;border:1px solid rgba(83,227,166,.4)}
+.inj-hold{background:rgba(168,85,247,.18);color:#c695ff;border:1px solid rgba(168,85,247,.42)}
+.gs-wrap{background:rgba(11,15,23,.65);border:1px solid rgba(83,227,166,.22);border-radius:10px;padding:7px 10px}
+.gs-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.gs-toggle{background:var(--panel2);color:var(--acc);border:1px solid rgba(83,227,166,.35);border-radius:999px;padding:5px 11px;font:700 11.5px system-ui;cursor:pointer;min-height:32px}
+.gs-toggle:hover,.gs-toggle.on{background:rgba(83,227,166,.14)}
+.gs-props-link{font-size:11.5px;font-weight:700;color:var(--acc2);white-space:nowrap}
+.gs-body{margin-top:8px;font-size:11.5px;display:flex;flex-direction:column;gap:4px}
+.sl-quick-links{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.sl-link-pill{display:inline-flex;align-items:center;gap:5px;background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font:700 12px system-ui;cursor:pointer;text-decoration:none;min-height:34px}
+.sl-link-pill:hover{border-color:var(--acc2);color:var(--acc2)}
+.sl-mkt-pills{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 10px}
+.sl-pill{background:var(--panel2);color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font:700 12px system-ui;cursor:pointer;display:inline-flex;align-items:center;gap:5px;min-height:34px;transition:.15s}
+.sl-pill:hover{color:var(--txt);border-color:#3a4b70}
+.sl-pill.on{background:var(--acc);color:#05180e;border-color:var(--acc)}
+.sl-pill-dot{color:var(--warn);font-size:14px;line-height:1}
+.sl-meta-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.sl-chart-hd{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.sl-chart-ctl{display:flex;gap:6px;flex-wrap:wrap}
+.sl-seg{display:inline-flex;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:2px;gap:2px}
+.sl-seg-btn{background:transparent;color:var(--mut);border:0;border-radius:999px;padding:4px 10px;font:700 11px system-ui;cursor:pointer}
+.sl-seg-btn.on{background:var(--acc2);color:#04121f}
+.sl-h2h-sum{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin-bottom:8px}
+.sl-h2h-sum b{color:var(--txt)}
+.profile-actions{position:sticky;top:-18px;z-index:10;background:var(--panel);display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.profile-actions-l,.profile-actions-r{display:flex;align-items:center;gap:8px}
+.sl-act-btn[hidden]{display:none!important}
+#props-ctl-bar{scroll-margin-top:14px}
+.sl-act-btn{background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font:700 12.5px system-ui;cursor:pointer;min-height:40px;display:inline-flex;align-items:center;gap:5px}
+.sl-act-btn:hover{border-color:var(--acc2)}
+.sl-close-btn{min-height:44px;min-width:44px;background:#26121b;border-color:rgba(255,93,108,.45);color:#ff8692}
+.sl-close-btn:hover{background:#3a1523;border-color:#ff5d6c}
+body.sl-modal-open .nav-fab,body.sl-modal-open .sl-fab,body.sl-modal-open #sl-ask-fab,body.sl-modal-open #qsearch-fab,body.sl-modal-open [id*="ask-btn"],body.sl-modal-open [class*="fab"]{opacity:0!important;pointer-events:none!important}
+.nav-tabs{gap:6px;flex-wrap:nowrap}
+.nav-tabs button{border-radius:999px;padding:7px 12px;font-size:12.5px;white-space:nowrap}
+@media(max-width:680px){
+  .kpi-strip{display:flex;overflow-x:auto;gap:8px;padding-bottom:6px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+  .kpi-strip .kpi{flex:0 0 132px;padding:8px 10px;scroll-snap-align:start}
+  .kpi-strip .kpi .v{font-size:17px}
+  .kpi-strip .kpi .s{display:none}
+  .gm-card{padding:11px;gap:6px}
+  .gm-tm .lhs{font-size:13.5px}
+  .gm-odds{font-size:11px;text-align:right}
+  .profile-actions{top:-12px}
+}
+
 </style>
 <link rel="stylesheet" href="nav.css">
 <script src="https://sportslabshq.com/sl/sl.js?v=13" defer></script>
@@ -135,14 +194,14 @@ tr:hover td{background:var(--panel2)}
   <div class="kpi-strip" id="kpi-strip"></div>
 
   <div class="nav-tabs" id="hub-tabs" role="tablist">
-    <button type="button" class="on" data-tab="slate">🏀 Today's Slate &amp; Matchups</button>
-    <button type="button" data-tab="props">🎯 Spot vs. Fake-Out Prop Board</button>
-    <button type="button" data-tab="rotations">📋 Starting 5, Rotations &amp; Injury Cascades</button>
-    <button type="button" data-tab="dvp">🛡️ 30-Team Positional DvP &amp; Shot Zones</button>
-    <button type="button" data-tab="streaks">🔥 Hot Streaks, Volume-Due &amp; Correlated SGPs</button>
-    <button type="button" data-tab="lowhurdles">Low Hurdles</button>
-    <button type="button" data-tab="highhurdles">🚀 High Hurdles &amp; Star Shot Zones</button>
-    <button type="button" data-tab="teams">📊 30-Team Four-Factors &amp; Pace Ratings</button>
+    <button type="button" class="on" data-tab="slate">🏀 Slate</button>
+    <button type="button" data-tab="props">🎯 Prop Board</button>
+    <button type="button" data-tab="rotations">📋 Rotations</button>
+    <button type="button" data-tab="dvp">🛡️ DvP &amp; Zones</button>
+    <button type="button" data-tab="streaks">🔥 Streaks &amp; SGPs</button>
+    <button type="button" data-tab="lowhurdles">📉 Low Hurdles</button>
+    <button type="button" data-tab="highhurdles">🚀 High Hurdles</button>
+    <button type="button" data-tab="teams">📊 Teams</button>
   </div>
 
   <div id="hub-out"></div>
@@ -158,7 +217,8 @@ tr:hover td{background:var(--panel2)}
 
 <script src="https://sportslabshq.com/sl/sl-sports.js?v=2"></script>
 <script src="nav.js?v=nc7"></script>
-<script src="nba-hub-profiles.js?v=1"></script>
+<script src="sl-player-popup.js?v=1"></script>
+<script src="nba-hub-profiles.js?v=2"></script>
 <script src="nba-hh.js?v=1120p"></script>
 <script src="nba-hub.js?v=1205sl"></script>
 <script src="sl-score.js?v=1"></script>
