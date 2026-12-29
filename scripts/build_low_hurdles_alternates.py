@@ -47,6 +47,10 @@ def build():
     if not any(g['value'] is not None for g in games): continue
     rows.append(dict(id=aid,name=p['name'],team=p['team'],pos=p.get('pos','Unknown'),category=cat,presets=presets,games=games,opp=slate.get('away') if p['team']==slate.get('home') else slate.get('home'),time=slate.get('time'),status=injuries.get(aid) or p.get('status') or 'No designation in snapshot'))
  out=dict(window='2026 NFL through completed slate-week logs' if SPORT=='nfl' else '2026-10-20 through 2027-06-30',sport=SPORT,season='2026 NFL' if SPORT=='nfl' else '2026–27 NBA',updated=updated,categories=list(cats),rows=rows)
- (D/'low_hurdles_alternates.json').write_text(json.dumps(out,separators=(',',':'))+'\n')
+ # Keep the existing file if a rebuild comes back empty (never blank the page).
+ if not rows:
+  print(SPORT,'rebuild returned 0 rows; keeping existing low_hurdles_alternates.json'); return
+ _out=D/'low_hurdles_alternates.json'; _tmp=D/'low_hurdles_alternates.json.tmp'
+ _tmp.write_text(json.dumps(out,separators=(',',':'))+'\n'); _tmp.replace(_out)
  print(SPORT,len(rows),{c:sum(r['category']==c for r in rows) for c in cats})
 if __name__=='__main__': build()
