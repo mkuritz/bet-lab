@@ -6525,7 +6525,12 @@
    "line": -3.5,
    "espn_event_id": "401874423",
    "odds_book": "A",
-   "odds_note": "Opening market price at -3.5 (-105). Spoken as \"take the three and a half\"; Army opened as the 3.5-point favorite."
+   "odds_note": "Opening market price at -3.5 (-105). Spoken as \"take the three and a half\"; Army opened as the 3.5-point favorite.",
+   "result": "win",
+   "final": {
+    "VT": 18.0,
+    "ARMY": 34.0
+   }
   },
   {
    "id": "ek-cfb-bowl-2",
@@ -7092,11 +7097,11 @@
  "record": {
   "straight": {
    "overall": {
-    "w": 139,
+    "w": 140,
     "l": 115,
     "p": 7,
-    "units": 8.72,
-    "units_n": 261
+    "units": 9.68,
+    "units_n": 262
    },
    "nfl": {
     "w": 129,
@@ -7120,11 +7125,11 @@
     "units_n": 1
    },
    "ncaaf": {
-    "w": 9,
+    "w": 10,
     "l": 4,
     "p": 0,
-    "units": 3.39,
-    "units_n": 13
+    "units": 4.34,
+    "units_n": 14
    }
   },
   "parlay": {
@@ -7165,11 +7170,11 @@
    }
   },
   "overall": {
-   "w": 139,
+   "w": 140,
    "l": 115,
    "p": 7,
-   "units": 8.72,
-   "units_n": 261
+   "units": 9.68,
+   "units_n": 262
   },
   "nfl": {
    "w": 129,
@@ -7193,18 +7198,18 @@
    "units_n": 1
   },
   "ncaaf": {
-   "w": 9,
+   "w": 10,
    "l": 4,
    "p": 0,
-   "units": 3.39,
-   "units_n": 13
+   "units": 4.34,
+   "units_n": 14
   },
   "full_season": {
-   "w": 140,
+   "w": 141,
    "l": 119,
    "p": 7,
-   "units": 5.49,
-   "units_n": 266
+   "units": 6.45,
+   "units_n": 267
   },
   "categories": {
    "games": {
@@ -7222,11 +7227,11 @@
     "units_n": 31
    },
    "leans": {
-    "w": 28,
+    "w": 29,
     "l": 18,
     "p": 2,
-    "units": 5.85,
-    "units_n": 48
+    "units": 6.8,
+    "units_n": 49
    }
   },
   "parlay_legs": {
@@ -7236,7 +7241,7 @@
    "units": -2.14,
    "units_n": 10
   },
-  "pending": 4,
+  "pending": 3,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
