@@ -12483,7 +12483,13 @@
      "side": "over",
      "line": 19.5,
      "odds": -343,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 23.0,
+     "result": "win",
+     "final": {
+      "ATL": 112.0,
+      "CHI": 111.0
+     }
     },
     {
      "desc": "Josh Giddey 6+ Rebounds (CHI @ ATL)",
@@ -12497,7 +12503,13 @@
      "side": "over",
      "line": 5.5,
      "odds": -322,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 11.0,
+     "result": "win",
+     "final": {
+      "ATL": 112.0,
+      "CHI": 111.0
+     }
     },
     {
      "desc": "Cooper Flagg 35+ Pts+Ast (MIA @ DAL)",
@@ -12511,7 +12523,13 @@
      "side": "over",
      "line": 34.5,
      "odds": -294,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 49.0,
+     "result": "win",
+     "final": {
+      "DAL": 115.0,
+      "MIA": 99.0
+     }
     },
     {
      "desc": "Giannis Antetokounmpo 8+ Rebounds (MIA @ DAL)",
@@ -12525,7 +12543,13 @@
      "side": "over",
      "line": 7.5,
      "odds": -654,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 9.0,
+     "result": "win",
+     "final": {
+      "DAL": 115.0,
+      "MIA": 99.0
+     }
     },
     {
      "desc": "Stephon Castle 20+ Pts+Ast (SA @ MEM)",
@@ -12539,7 +12563,13 @@
      "side": "over",
      "line": 19.5,
      "odds": -362,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 27.0,
+     "result": "win",
+     "final": {
+      "MEM": 104.0,
+      "SA": 123.0
+     }
     },
     {
      "desc": "Cam Spencer 10+ Points (SA @ MEM)",
@@ -12553,7 +12583,13 @@
      "side": "over",
      "line": 9.5,
      "odds": -594,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 12.0,
+     "result": "win",
+     "final": {
+      "MEM": 104.0,
+      "SA": 123.0
+     }
     },
     {
      "desc": "Kevin Durant 15+ Points (HOU @ LAL)",
@@ -12567,7 +12603,13 @@
      "side": "over",
      "line": 14.5,
      "odds": -522,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 16.0,
+     "result": "win",
+     "final": {
+      "LAL": 131.0,
+      "HOU": 113.0
+     }
     },
     {
      "desc": "Walker Kessler 10+ Rebounds (HOU @ LAL)",
@@ -12581,14 +12623,21 @@
      "side": "over",
      "line": 9.5,
      "odds": -231,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 14.0,
+     "result": "win",
+     "final": {
+      "LAL": 131.0,
+      "HOU": 113.0
+     }
     }
    ],
    "legs_total": 8,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 8,
+   "legs_hit": 8,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [],
+   "result": "win"
   },
   {
    "id": "cb-w17-202020-1229",
@@ -12620,7 +12669,13 @@
      "side": "over",
      "line": 19.5,
      "odds": -290,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 24.0,
+     "result": "win",
+     "final": {
+      "DAL": 115.0,
+      "MIA": 99.0
+     }
     },
     {
      "desc": "Tyrese Maxey 20+ Points (PHI @ SAC)",
@@ -12634,7 +12689,13 @@
      "side": "over",
      "line": 19.5,
      "odds": -330,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 18.0,
+     "result": "loss",
+     "final": {
+      "SAC": 85.0,
+      "PHI": 128.0
+     }
     },
     {
      "desc": "Amen Thompson 20+ Pts+Reb+Ast (HOU @ LAL)",
@@ -12648,14 +12709,23 @@
      "side": "over",
      "line": 19.5,
      "odds": -330,
-     "odds_source": "stated"
+     "odds_source": "stated",
+     "actual": 31.0,
+     "result": "win",
+     "final": {
+      "LAL": 131.0,
+      "HOU": 113.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 2,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Tyrese Maxey 20+ Points (PHI @ SAC)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w17-tdlotto-0103",
@@ -12790,7 +12860,13 @@
    "ticket": "W17LAV",
    "odds_note": "No price was shown on his posted slide.",
    "odds": -105,
-   "odds_source": "opening"
+   "odds_source": "opening",
+   "actual": 7.0,
+   "result": "loss",
+   "final": {
+    "SAC": 85.0,
+    "PHI": 128.0
+   }
   },
   {
    "id": "cb-w17-hartenstein-1229",
@@ -12815,7 +12891,13 @@
    "ticket": "W17HART",
    "odds": 110,
    "odds_source": "stated",
-   "odds_note": "Price shown on his posted slide at release"
+   "odds_note": "Price shown on his posted slide at release",
+   "actual": 8.0,
+   "result": "loss",
+   "final": {
+    "OKC": 116.0,
+    "MIL": 104.0
+   }
   },
   {
    "id": "cb-w17-hornets-1229",
@@ -12835,17 +12917,22 @@
    "ticket": "W17CHA",
    "odds_note": "No price was shown on his posted slide.",
    "odds": -112,
-   "odds_source": "opening"
+   "odds_source": "opening",
+   "result": "win",
+   "final": {
+    "CHA": 102.0,
+    "ORL": 79.0
+   }
   }
  ],
  "record": {
   "straight": {
    "overall": {
-    "w": 26,
-    "l": 10,
+    "w": 27,
+    "l": 12,
     "p": 1,
-    "units": 4.19,
-    "units_n": 37
+    "units": 3.08,
+    "units_n": 40
    },
    "nfl": {
     "w": 13,
@@ -12862,11 +12949,11 @@
     "units_n": 0
    },
    "nba": {
-    "w": 13,
-    "l": 2,
+    "w": 14,
+    "l": 4,
     "p": 1,
-    "units": 4.63,
-    "units_n": 16
+    "units": 3.52,
+    "units_n": 19
    },
    "ncaaf": {
     "w": 0,
@@ -12878,11 +12965,11 @@
   },
   "parlay": {
    "overall": {
-    "w": 15,
-    "l": 72,
+    "w": 16,
+    "l": 73,
     "p": 0,
-    "units": -37.18,
-    "units_n": 87
+    "units": -32.16,
+    "units_n": 89
    },
    "nfl": {
     "w": 12,
@@ -12899,11 +12986,11 @@
     "units_n": 0
    },
    "nba": {
-    "w": 3,
-    "l": 22,
+    "w": 4,
+    "l": 23,
     "p": 0,
-    "units": -17.23,
-    "units_n": 25
+    "units": -12.21,
+    "units_n": 27
    },
    "ncaaf": {
     "w": 0,
@@ -12914,11 +13001,11 @@
    }
   },
   "overall": {
-   "w": 26,
-   "l": 10,
+   "w": 27,
+   "l": 12,
    "p": 1,
-   "units": 4.19,
-   "units_n": 37
+   "units": 3.08,
+   "units_n": 40
   },
   "nfl": {
    "w": 13,
@@ -12935,11 +13022,11 @@
    "units_n": 0
   },
   "nba": {
-   "w": 13,
-   "l": 2,
+   "w": 14,
+   "l": 4,
    "p": 1,
-   "units": 4.63,
-   "units_n": 16
+   "units": 3.52,
+   "units_n": 19
   },
   "ncaaf": {
    "w": 0,
@@ -12949,36 +13036,36 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 41,
-   "l": 82,
+   "w": 43,
+   "l": 85,
    "p": 1,
-   "units": -32.99,
-   "units_n": 124
+   "units": -29.08,
+   "units_n": 129
   },
   "categories": {
    "best": {
-    "w": 26,
-    "l": 10,
+    "w": 27,
+    "l": 12,
     "p": 1,
-    "units": 4.19,
-    "units_n": 37
+    "units": 3.08,
+    "units_n": 40
    },
    "parlays": {
-    "w": 15,
-    "l": 72,
+    "w": 16,
+    "l": 73,
     "p": 0,
-    "units": -37.18,
-    "units_n": 87
+    "units": -32.16,
+    "units_n": 89
    }
   },
   "parlay_legs": {
-   "w": 271,
-   "l": 122,
+   "w": 281,
+   "l": 123,
    "p": 1,
-   "units": 0.86,
-   "units_n": 394
+   "units": 2.67,
+   "units_n": 405
   },
-  "pending": 7,
+  "pending": 2,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
