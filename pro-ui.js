@@ -687,6 +687,43 @@ function openTailModal(canvas,filename){
  m.classList.add("open");
 }
 
+
+/* CBB upset scripts (Dec 30): show the real posted line from data/posted_lines.json (Book A), or "No line".
+   Scoped to game scripts with sport "ncaamb" and a cbb_upset_ id; every other sport renders exactly as before. */
+let CBBPL=null,CBBPL_P=null;
+const isCbbUpsetGs=gs=>!!gs&&gs.sport==="ncaamb"&&/^cbb_upset_/.test(String(gs.game_id||""));
+function loadCbbPosted(){
+ if(CBBPL)return Promise.resolve(CBBPL);
+ if(CBBPL_P)return CBBPL_P;
+ const v="?v="+Math.floor(Date.now()/3e5);
+ const get=f=>fetch("data/"+f+v).then(r=>r.ok?r.json():null).catch(()=>null);
+ CBBPL_P=Promise.all([get("posted_lines.json"),get("cbb_hub.json")]).then(([pl,hub])=>{
+  const games=(pl&&pl.games)||{};
+  const radar=(hub&&Array.isArray(hub.upset_radar))?hub.upset_radar:[];
+  const byKey={};
+  radar.forEach(u=>{if(!u||u.id==null)return;byKey[String(u.dog)+"|"+String(u.fav)+"|"+String(u.start||"")]=String(u.id)});
+  CBBPL={games,byKey};
+  return CBBPL;
+ });
+ return CBBPL_P;
+}
+function cbbPostedFor(gs){
+ if(!CBBPL)return null;
+ const id=CBBPL.byKey[String(gs.away)+"|"+String(gs.home)+"|"+String(gs.time||"")];
+ const g=id?CBBPL.games[id]:null;
+ if(!g||!g.has_line||typeof g.dog_spread!=="number"||!isFinite(g.dog_spread))return null;
+ const n=Math.round(g.dog_spread*10)/10;
+ return{txt:(n>0?"+":"")+n.toFixed(1),book:/^Book [A-Z]$/.test(g.book||"")?g.book:"Book A"};
+}
+function cbbFixMarket(s,gs){
+ if(!isCbbUpsetGs(gs)||s==null)return s;
+ const p=cbbPostedFor(gs);
+ s=String(s);
+ s=s.replace(/vs Market ([+-]?\d+(?:\.\d+)?)/g,p?"vs Market "+p.txt+" \u00b7 "+p.book:"\u00b7 Market: No line");
+ s=s.replace(/vs ([+-]?\d+(?:\.\d+)?) market\b/g,p?"vs "+p.txt+" market \u00b7 "+p.book:"\u00b7 No line");
+ return s;
+}
+
 // Tactical matchup dropdown for a game script (real fields only; any field we do not have is left out)
 function tacDD(gs){
  const G=((typeof GAMES!=="undefined"&&GAMES[gs.sport])||[]).find(g=>String(g.id)===String(gs.game_id))||{};
@@ -697,7 +734,7 @@ function tacDD(gs){
  if(G.itt_away!=null&&G.itt_home!=null)rows.push(["Implied team totals",`${G.away} ${G.itt_away} · ${G.home} ${G.itt_home}`]);
  if(G.wx)rows.push(["Conditions",G.wx.dome?String(G.wx.dome):`${Math.round(G.wx.temp)}°F, wind ${Math.round(G.wx.wind)} mph`+((G.wx.flags||[]).length?" · "+G.wx.flags.map(f=>String(f).split(":")[0]).join(", "):"")]);
  if(gs.primary_mismatch)rows.push(["Key mismatch",gs.primary_mismatch]);
- if(gs.market_read)rows.push(["Market read",gs.market_read]);
+ if(gs.market_read)rows.push(["Market read",isCbbUpsetGs(gs)?cbbFixMarket(gs.market_read,gs):gs.market_read]);
  if(gs.trap_watch)rows.push(["Trap watch",gs.trap_watch]);
  const ts=(gs.top_spots||[]).slice(0,4).map(t=>typeof t==="string"?t:[t.player,t.market].filter(Boolean).join(" · ")).filter(Boolean);
  if(ts.length)rows.push(["Spots to watch",ts.join(" | ")]);
@@ -747,6 +784,7 @@ function initQuickSearch(){
   if(!GOLDEN_CACHE){
    GOLDEN_CACHE=await fetch("data/golden_source.json?v="+Math.floor(Date.now()/18e4)).then(r=>r.ok?r.json():null).catch(()=>null);
   }
+  await loadCbbPosted();
   renderResults(inp.value);
  };
  window.BLOpenIntel=openSearch;
@@ -825,9 +863,9 @@ function initQuickSearch(){
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:8px">
      ${(fullSp?allScripts:allScripts.slice(0,wantScript?4:2)).map(gs=>`<div style="background:rgba(15,23,42,.85);border:1px solid rgba(56,189,248,.35);border-radius:10px;padding:9px 11px;font-size:11.5px">
       <div style="font-weight:800;color:#38bdf8;margin-bottom:3px">[${H((gs.sport||"").toUpperCase())}] ${H(gs.headline||gs.matchup)}</div>
-      <div class="mut" style="margin-bottom:4px;font-size:11px">${H(gs.pace_tempo||"")}</div>
-      ${(gs.flow||[]).map(f=>`<div style="padding:1.5px 0"><b>${H(f.phase)}:</b> ${H(f.text)}</div>`).join("")}
-      <div style="margin-top:4px;padding-top:4px;border-top:1px dashed rgba(255,255,255,.1);color:#53e3a6"><b>🎯 Script Verdict:</b> ${H(gs.verdict||"")}</div>
+      <div class="mut" style="margin-bottom:4px;font-size:11px">${H(isCbbUpsetGs(gs)?cbbFixMarket(gs.pace_tempo||"",gs):(gs.pace_tempo||""))}</div>
+      ${(gs.flow||[]).map(f=>`<div style="padding:1.5px 0"><b>${H(f.phase)}:</b> ${H(isCbbUpsetGs(gs)?cbbFixMarket(f.text,gs):f.text)}</div>`).join("")}
+      <div style="margin-top:4px;padding-top:4px;border-top:1px dashed rgba(255,255,255,.1);color:#53e3a6"><b>🎯 Script Verdict:</b> ${H(isCbbUpsetGs(gs)?cbbFixMarket(gs.verdict||"",gs):(gs.verdict||""))}</div>
       ${tacDD(gs)}
      </div>`).join("")}
      ${fullSp?noScriptGames(fullSp,allScripts):""}
