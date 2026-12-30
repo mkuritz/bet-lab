@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T08:01:27-05:00",
- "asof": "2026-12-29",
+ "generated_at": "2026-12-30T08:01:22-05:00",
+ "asof": "2026-12-30",
  "window": {
-  "from": "2026-12-22",
-  "to": "2026-12-28",
+  "from": "2026-12-23",
+  "to": "2026-12-29",
   "tz": "America/New_York"
  },
  "min_wildness": 95.0,
@@ -13,11 +13,11 @@
  },
  "coverage": {
   "nba": {
-   "games_in_window": 47,
-   "games_with_box_or_events": 47,
-   "season_games_loaded": 482,
-   "cards": 4,
-   "candidates_over_threshold": 10
+   "games_in_window": 53,
+   "games_with_box_or_events": 53,
+   "season_games_loaded": 491,
+   "cards": 5,
+   "candidates_over_threshold": 13
   },
   "nfl": {
    "games_in_window": 16,
@@ -29,9 +29,9 @@
   "nhl": {
    "games_in_window": 36,
    "games_with_box_or_events": 36,
-   "season_games_loaded": 625,
+   "season_games_loaded": 636,
    "cards": 4,
-   "candidates_over_threshold": 18
+   "candidates_over_threshold": 15
   },
   "cfb": {
    "games_in_window": 0,
@@ -41,16 +41,16 @@
    "candidates_over_threshold": 0
   },
   "cbb": {
-   "games_in_window": 136,
-   "games_with_box_or_events": 136,
-   "season_games_loaded": 2796,
+   "games_in_window": 126,
+   "games_with_box_or_events": 126,
+   "season_games_loaded": 2873,
    "cards": 2,
-   "candidates_over_threshold": 16
+   "candidates_over_threshold": 15
   },
   "soccer": {
-   "games_in_window": 35,
-   "games_with_box_or_events": 35,
-   "season_games_loaded": 42,
+   "games_in_window": 50,
+   "games_with_box_or_events": 50,
+   "season_games_loaded": 52,
    "cards": 0,
    "candidates_over_threshold": 0
   }
@@ -100,11 +100,11 @@
      "20"
     ]
    },
-   "rare": "Only 4 games with 40+ points and 15+ assists in our data since Oct 2023; the one before was Thu Dec 25, 2025 (89,823 player-games)",
+   "rare": "Only 4 games with 40+ points and 15+ assists in our data since Oct 2023; the one before was Thu Dec 25, 2025 (90,024 player-games)",
    "scope": "history",
    "wildness": 99.99,
    "k": 4,
-   "n": 89823,
+   "n": 90024,
    "id": "ws-nba-rare_line-401910193-1"
   },
   {
@@ -151,11 +151,11 @@
      "25"
     ]
    },
-   "rare": "Top 0.0% of 203,133 player-periods since Oct 2023 in our data (time a player outscored the other team in a quarter with 17+ points)",
+   "rare": "Top 0.0% of 203,584 player-periods since Oct 2023 in our data (time a player outscored the other team in a quarter with 17+ points)",
    "scope": "history",
    "wildness": 99.98,
    "k": 44,
-   "n": 203133,
+   "n": 203584,
    "id": "ws-nba-contrast-401910206-2"
   },
   {
@@ -202,61 +202,67 @@
      "27"
     ]
    },
-   "rare": "Only 15 games with 35+ points and 15+ assists in our data since Oct 2023; the one before was Mon Mar 9, 2026 (89,823 player-games)",
+   "rare": "Only 15 games with 35+ points and 15+ assists in our data since Oct 2023; the one before was Mon Mar 9, 2026 (90,024 player-games)",
    "scope": "history",
    "wildness": 99.98,
    "k": 15,
-   "n": 89823,
+   "n": 90024,
    "id": "ws-nba-rare_line-401910185-3"
   },
   {
-   "sport": "nhl",
-   "type": "rare_line",
-   "tag": "RARE LINE",
-   "hook": "Adrian Kempe piles up 5 points",
+   "sport": "nba",
+   "type": "defense",
+   "tag": "DEFENSE",
+   "hook": "Victor Wembanyama swats 7 on defense",
    "lines": [
     {
-     "k": "5",
+     "k": "7",
+     "t": "blocks"
+    },
+    {
+     "k": "25",
      "t": "points"
     },
     {
-     "k": "3",
-     "t": "goals"
+     "k": "9",
+     "t": "rebounds"
     },
     {
-     "k": "2",
-     "t": "assists"
+     "k": "28",
+     "t": "minutes"
     }
    ],
    "game": {
-    "eid": "401892991",
-    "sport": "nhl",
-    "date_et": "2026-12-22",
-    "date_label": "Tue Dec 22, 2026",
-    "score": "LA 9, MIN 3",
-    "home": "MIN",
-    "away": "LA",
-    "home_score": 3,
-    "away_score": 9,
+    "eid": "401910215",
+    "sport": "nba",
+    "date_et": "2026-12-29",
+    "date_label": "Tue Dec 29, 2026",
+    "score": "SA 123, MEM 104",
+    "home": "MEM",
+    "away": "SA",
+    "home_score": 104,
+    "away_score": 123,
     "ot": 0,
     "so": false,
     "home_lines": [
-     "3",
-     "0",
-     "0"
+     "17",
+     "18",
+     "41",
+     "28"
     ],
     "away_lines": [
-     "4",
-     "4",
-     "1"
+     "24",
+     "41",
+     "29",
+     "29"
     ]
    },
-   "rare": "Top 0.06% of the 94,884 tracked player-games since Mar 2021 in our data (5-point game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.0% of 90,024 player-games since Oct 2023 in our data (7+ block game)",
    "scope": "history",
-   "wildness": 99.94,
-   "k": 59,
-   "n": 94884,
-   "id": "ws-nhl-rare_line-401892991-4"
+   "wildness": 99.95,
+   "k": 45,
+   "n": 90024,
+   "id": "ws-nba-defense-401910215-4"
   },
   {
    "sport": "nhl",
@@ -300,11 +306,11 @@
      "1"
     ]
    },
-   "rare": "Top 0.19% of the 94,884 tracked player-games since Mar 2021 in our data (3-goal game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 0.19% of the 95,341 tracked player-games since Mar 2021 in our data (3-goal game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
    "wildness": 99.81,
    "k": 177,
-   "n": 94884,
+   "n": 95341,
    "id": "ws-nhl-rare_line-401892998-5"
   },
   {
@@ -359,6 +365,55 @@
    "id": "ws-nfl-rare_line-401873150-6"
   },
   {
+   "sport": "nhl",
+   "type": "rare_line",
+   "tag": "RARE LINE",
+   "hook": "Tage Thompson piles up 4 points",
+   "lines": [
+    {
+     "k": "4",
+     "t": "points"
+    },
+    {
+     "k": "2",
+     "t": "goals"
+    },
+    {
+     "k": "2",
+     "t": "assists"
+    }
+   ],
+   "game": {
+    "eid": "401892996",
+    "sport": "nhl",
+    "date_et": "2026-12-26",
+    "date_label": "Sat Dec 26, 2026",
+    "score": "BUF 5, NJ 1",
+    "home": "BUF",
+    "away": "NJ",
+    "home_score": 5,
+    "away_score": 1,
+    "ot": 0,
+    "so": false,
+    "home_lines": [
+     "2",
+     "0",
+     "3"
+    ],
+    "away_lines": [
+     "0",
+     "1",
+     "0"
+    ]
+   },
+   "rare": "Top 0.33% of the 95,341 tracked player-games since Mar 2021 in our data (4-point game). Tracked players only, so this is a share, not a league-wide count.",
+   "scope": "history",
+   "wildness": 99.67,
+   "k": 312,
+   "n": 95341,
+   "id": "ws-nhl-rare_line-401892996-7"
+  },
+  {
    "sport": "nfl",
    "type": "rare_line",
    "tag": "RARE LINE",
@@ -407,7 +462,7 @@
    "wildness": 99.09,
    "k": 126,
    "n": 13779,
-   "id": "ws-nfl-rare_line-401873145-7"
+   "id": "ws-nfl-rare_line-401873145-8"
   },
   {
    "sport": "nhl",
@@ -449,12 +504,12 @@
      "0"
     ]
    },
-   "rare": "Top 1.19% of the 6,455 tracked player-games since Oct 2023 in our data (41+ save game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 1.18% of the 6,516 tracked player-games since Oct 2023 in our data (41+ save game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
-   "wildness": 98.81,
+   "wildness": 98.83,
    "k": 77,
-   "n": 6455,
-   "id": "ws-nhl-goalie-401893014-8"
+   "n": 6516,
+   "id": "ws-nhl-goalie-401893014-9"
   },
   {
    "sport": "nhl",
@@ -494,106 +549,63 @@
      "0"
     ]
    },
-   "rare": "Top 2.82% of the 6,455 tracked player-games since Oct 2023 in our data (38+ save game). Tracked players only, so this is a share, not a league-wide count.",
+   "rare": "Top 2.81% of the 6,516 tracked player-games since Oct 2023 in our data (38+ save game). Tracked players only, so this is a share, not a league-wide count.",
    "scope": "history",
-   "wildness": 97.19,
-   "k": 182,
-   "n": 6455,
-   "id": "ws-nhl-goalie-401892994-9"
-  },
-  {
-   "sport": "cbb",
-   "type": "contrast",
-   "tag": "CONTRAST",
-   "hook": "Ryan Moesch outscores BING by himself in the 2nd half: 23-21",
-   "lines": [
-    {
-     "k": "23",
-     "t": "points in the 2nd half by Ryan Moesch"
-    },
-    {
-     "k": "21",
-     "t": "points for BING as a whole team in the 2nd half"
-    },
-    {
-     "k": "30",
-     "t": "points in the game for him"
-    }
-   ],
-   "game": {
-    "eid": "401909724",
-    "sport": "cbb",
-    "date_et": "2026-12-22",
-    "date_label": "Tue Dec 22, 2026",
-    "score": "SYR 92, BING 44",
-    "home": "SYR",
-    "away": "BING",
-    "home_score": 92,
-    "away_score": 44,
-    "ot": 0,
-    "so": false,
-    "home_lines": [
-     "38",
-     "54"
-    ],
-    "away_lines": [
-     "23",
-     "21"
-    ]
-   },
-   "rare": "First time a player outscored the other team in a half with 23+ points of the 2026-27 season so far (3,810 player-periods compared since Dec 22, 2026). Earlier seasons are not in this comparison, so this is not a record.",
-   "scope": "season",
-   "wildness": null,
-   "k": 1,
-   "n": 3810,
-   "id": "ws-cbb-contrast-401909724-10"
+   "wildness": 97.2,
+   "k": 183,
+   "n": 6516,
+   "id": "ws-nhl-goalie-401892994-10"
   },
   {
    "sport": "cbb",
    "type": "rare_line",
    "tag": "RARE LINE",
-   "hook": "Diego Roman fills the stat sheet: 16-12-11",
+   "hook": "Keyshawn Hall drops 39 on HALL",
    "lines": [
     {
-     "k": "16-12-11",
-     "t": "points-rebounds-assists"
+     "k": "39",
+     "t": "points on 12-of-19 shooting"
     },
     {
-     "k": "34",
-     "t": "minutes played"
+     "k": "4",
+     "t": "three-pointers"
     },
     {
-     "k": "7-of-11",
-     "t": "from the field, 2-of-3 at the line"
+     "k": "10",
+     "t": "rebounds and 1 assist"
+    },
+    {
+     "k": "11-of-15",
+     "t": "at the line"
     }
    ],
    "game": {
-    "eid": "401930569",
+    "eid": "401920577",
     "sport": "cbb",
-    "date_et": "2026-12-28",
-    "date_label": "Mon Dec 28, 2026",
-    "score": "USA 100, MOBL 51",
-    "home": "USA",
-    "away": "MOBL",
-    "home_score": 100,
-    "away_score": 51,
+    "date_et": "2026-12-23",
+    "date_label": "Wed Dec 23, 2026",
+    "score": "SJU 75, HALL 68",
+    "home": "HALL",
+    "away": "SJU",
+    "home_score": 68,
+    "away_score": 75,
     "ot": 0,
     "so": false,
     "home_lines": [
-     "47",
-     "53"
+     "32",
+     "36"
     ],
     "away_lines": [
-     "30",
-     "21"
+     "47",
+     "28"
     ]
    },
-   "rare": "First game with 15+ points and 10+ rebounds and 10+ assists of the 2026-27 season so far (3,056 player-games compared since Dec 22, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First 39+ point game of the 2026-27 season so far (2,919 player-games compared since Dec 23, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 3056,
-   "id": "ws-cbb-rare_line-401930569-11"
+   "n": 2919,
+   "id": "ws-cbb-rare_line-401920577-11"
   },
   {
    "sport": "nba",
@@ -639,12 +651,59 @@
      "27"
     ]
    },
-   "rare": "First win streak of 13+ of the 2026-27 season so far (211 win streaks compared since Oct 21, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "rare": "First win streak of 13+ of the 2026-27 season so far (214 win streaks compared since Oct 21, 2026). Earlier seasons are not in this comparison, so this is not a record.",
    "scope": "season",
    "wildness": null,
    "k": 1,
-   "n": 211,
+   "n": 214,
    "id": "ws-nba-win_streak-401910208-12"
+  },
+  {
+   "sport": "cbb",
+   "type": "comeback",
+   "tag": "COMEBACK",
+   "hook": "Mount St. Mary's Mountaineers storm back from 17 down",
+   "lines": [
+    {
+     "k": "17",
+     "t": "points is the biggest hole MSM climbed out of (down 39-22 in the 1st half)"
+    },
+    {
+     "k": "5",
+     "t": "point final margin"
+    },
+    {
+     "k": "13",
+     "t": "points behind after the 1st half"
+    }
+   ],
+   "game": {
+    "eid": "401920929",
+    "sport": "cbb",
+    "date_et": "2026-12-29",
+    "date_label": "Tue Dec 29, 2026",
+    "score": "MSM 71, MRST 66",
+    "home": "MSM",
+    "away": "MRST",
+    "home_score": 71,
+    "away_score": 66,
+    "ot": 0,
+    "so": false,
+    "home_lines": [
+     "26",
+     "45"
+    ],
+    "away_lines": [
+     "39",
+     "27"
+    ]
+   },
+   "rare": "First comeback from 17+ points down of the 2026-27 season so far (126 games compared since Dec 23, 2026). Earlier seasons are not in this comparison, so this is not a record.",
+   "scope": "season",
+   "wildness": null,
+   "k": 1,
+   "n": 126,
+   "id": "ws-cbb-comeback-401920929-13"
   }
  ]
 }
