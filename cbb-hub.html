@@ -102,6 +102,12 @@ const E=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;","
 const S=v=>v==null?"—":(v>0?"+"+v.toFixed(1):v.toFixed(1));
 const am=a=>a==null?"—":(a>0?"+"+a:""+a);
 const fmtT=t=>t?new Date(t).toLocaleString("en-US",{timeZone:"America/New_York",weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+" ET":"—";
+let POSTED={};
+/* Real posted lines only (preview Dec 30): show a market line only when a real posted line exists;
+   otherwise "No line", and drop the market comparison, Positive EV grade and ENTER NOW prompt. */
+function postedLine(u){const g=POSTED[String(u&&u.id)];if(!g||!g.has_line||typeof g.dog_spread!=="number")return null;const n=Math.round(g.dog_spread*10)/10;return {txt:(n>0?"+":"")+n.toFixed(1),book:/^Book [A-Z]$/.test(g.book||"")?g.book:""}}
+function mktHtml(u){const p=postedLine(u);return p?`<span class="mut">(Mkt ${p.txt}${p.book?" · "+p.book:""})</span>`:'<span class="mut" data-no-line="1">(Mkt: No line)</span>'}
+function fixMarketText(s,u){if(!s)return s||"";const fake=u.mkt_spread_dog;if(fake==null)return s;const p=postedLine(u);return String(s).split(`vs ${fake} market`).join(p?`vs ${p.txt} market`:`· No posted line yet`).split(`${fake} market`).join(p?`${p.txt} market`:`No posted line yet`).split(`Market ${fake}`).join(p?`Market ${p.txt}`:"No posted line yet")}
 let D=null,TAB="upsets",F={q:"",conf:"",seg:"g1_10",hcat:"",cls:"all",simA:11,simB:314,simNeut:true};
 
 function erfApprox(x){
@@ -111,8 +117,8 @@ function erfApprox(x){
   return s*y;
 }
 
-fetch("data/cbb_hub.json?v="+Math.floor(Date.now()/18e4)).then(r=>r.json()).then(d=>{
-  D=d;
+Promise.all([fetch("data/cbb_hub.json?v="+Math.floor(Date.now()/18e4)).then(r=>r.json()),fetch("data/posted_lines.json?v="+Math.floor(Date.now()/3e5)).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,PL])=>{
+  D=d;POSTED=(PL&&PL.games)||{};
   if(location.hash==="#segments")TAB="segments";
   else if(location.hash==="#hurdles")TAB="hurdles";
   else if(location.hash==="#class")TAB="class";
@@ -248,7 +254,7 @@ function render(){
           </div>
           <div style="display:flex;justify-content:space-between;font-size:12.5px">
             <span class="mut">vs ${u.fav_rk?`#${u.fav_rk} `:""}<b>${E(u.fav)}</b> (${E(u.fav_conf)})</span>
-            <span>SL Line: <b>${E(u.dog_ab)} ${E(u.sl_spread_dog)}</b> <span class="mut">(Mkt ${E(u.mkt_spread_dog)})</span></span>
+            <span>SL Line: <b>${E(u.dog_ab)} ${E(u.sl_spread_dog)}</b> ${mktHtml(u)}</span>
           </div>
           <div style="background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px;font-size:11.5px">
             ${u.triggers.map(tr=>`<div style="padding:1.5px 0">• ${E(tr)}</div>`).join("")}
@@ -256,10 +262,10 @@ function render(){
           ${u.game_script?`<div style="background:rgba(11,15,23,.72);border:1px solid rgba(83,227,166,.3);border-radius:8px;padding:7px 9px;font-size:11.5px;display:flex;flex-direction:column;gap:3px">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap">
               <div style="font-weight:800;color:#53e3a6;font-size:10.5px;text-transform:uppercase;letter-spacing:.04em">📋 Situational → Strategic → Tactical Breakdown</div>
-              <div style="display:flex;gap:4px"><span class="badge ok">${E(u.game_script.conviction_score||84)}/99 Conf</span><span class="badge snipe">${E(((u.game_script.entry_timing||"🟢 ENTER NOW").split("—")[0]).trim())}</span></div>
+              <div style="display:flex;gap:4px"><span class="badge ok">${E(u.game_script.conviction_score||84)}/99 Conf</span>${postedLine(u)&&u.game_script.entry_timing?`<span class="badge snipe">${E((u.game_script.entry_timing.split("—")[0]).trim())}</span>`:""}</div>
             </div>
-            ${(u.game_script.flow||[]).map(f=>`<div><b style="color:#3fa9ff">${E(f.phase)}:</b> ${E(f.text)}</div>`).join("")}
-            <div style="padding-top:3px;border-top:1px dashed rgba(255,255,255,.1);color:#53e3a6"><b>🎯 Analyst Call &amp; Timing:</b> ${E(u.game_script.verdict||"")} <span class="mut">(${E(u.game_script.risk_payoff_grade||"Positive EV")})</span></div>
+            ${(u.game_script.flow||[]).map(f=>`<div><b style="color:#3fa9ff">${E(f.phase)}:</b> ${E(fixMarketText(f.text,u).split(`the ${u.mkt_spread_dog} number`).join(postedLine(u)?`the ${postedLine(u).txt} number`:'the market number (no posted line yet)'))}</div>`).join("")}
+            <div style="padding-top:3px;border-top:1px dashed rgba(255,255,255,.1);color:#53e3a6"><b>🎯 Analyst Call &amp; Timing:</b> ${E(fixMarketText(u.game_script.verdict,u))} ${postedLine(u)&&u.game_script.risk_payoff_grade?`<span class="mut">(${E(u.game_script.risk_payoff_grade)})</span>`:""}</div>
           </div>`:""}
           ${u.dog_star?`<div class="mut" style="font-size:11.5px;display:flex;justify-content:space-between"><span>🔑 Catalyst: <b>${E(u.dog_star.n)}</b> (${u.dog_star.pts} PPG · ${u.dog_star.usg}% USG)</span><span>Tempo: ${u.pace} poss</span></div>`:""}
         </div>`;
