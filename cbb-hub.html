@@ -89,6 +89,29 @@ tr:hover td{background:var(--panel2)}
 
   <div id="cbb-hub-out"></div>
 
+  <details id="cbb-accuracy" style="margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 14px">
+    <summary style="cursor:pointer;font-weight:800;font-size:13px;min-height:32px;display:flex;align-items:center">📊 Results &amp; Accuracy · Upset score backtest</summary>
+    <div style="font-size:12px;color:var(--mut);margin-top:8px;line-height:1.55">
+      174 completed Upset Radar games from Nov 6 to Dec 29, 2026, each scored from the last radar build before tip-off and checked against the final score. Closing lines are Book A's.
+      <div style="display:grid;gap:6px;margin-top:8px">
+        <div style="border:1px solid var(--line);border-radius:12px;padding:8px 10px">
+          <div style="font-weight:800;">Previous score (made-up market)</div>
+          <div style="display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:3px"><span>Ranking accuracy, market underdogs (127 games): <b>0.592</b></span><span>Top 20%: underdog won <b>13 of 25</b></span><span>Later half (64 games): <b>0.637</b></span></div>
+        </div>
+        <div style="border:1px solid var(--line);border-radius:12px;padding:8px 10px">
+          <div style="font-weight:800;">Model-only score</div>
+          <div style="display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:3px"><span>Ranking accuracy, market underdogs (127 games): <b>0.613</b></span><span>Top 20%: underdog won <b>11 of 25</b></span><span>Later half (64 games): <b>0.626</b></span></div>
+        </div>
+        <div style="border:1px solid rgba(83,227,166,.55);border-radius:12px;padding:8px 10px">
+          <div style="font-weight:800;color:#53e3a6">Posted-line score (this preview)</div>
+          <div style="display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:3px"><span>Ranking accuracy, market underdogs (127 games): <b>0.687</b></span><span>Top 20%: underdog won <b>14 of 25</b></span><span>Later half (64 games): <b>0.720</b></span></div>
+        </div>
+
+      </div>
+      <div style="margin-top:6px">Ranking accuracy is 0.500 when a score ranks winners no better than chance and 1.000 when every underdog who won is ranked above every underdog who lost. Adding the gap between the model and the real line, the way the previous score used its made-up gap, ranked winners worse (0.499), so the posted-line score blends the two win chances instead. No score here predicted which underdogs beat the posted spread better than chance.</div>
+    </div>
+  </details>
+
   <footer style="margin-top:24px;padding-top:14px;border-top:1px solid var(--line);color:var(--mut);font-size:12px">
     Sports Labs CBB Hub · Ratings: barttorvik.com · Rolling 10-Game Season Segments (G1–10 → G11–20 → G21–30), Calculated Upset Radar, and Usage Prop Hurdles combine preseason efficiency priors with returning/incoming D-I player profiles. 21+ only.
   </footer>
@@ -108,6 +131,29 @@ let POSTED={};
 function postedLine(u){const g=POSTED[String(u&&u.id)];if(!g||!g.has_line||typeof g.dog_spread!=="number")return null;const n=Math.round(g.dog_spread*10)/10;return {txt:(n>0?"+":"")+n.toFixed(1),book:/^Book [A-Z]$/.test(g.book||"")?g.book:""}}
 function mktHtml(u){const p=postedLine(u);return p?`<span class="mut">(Mkt ${p.txt}${p.book?" · "+p.book:""})</span>`:'<span class="mut" data-no-line="1">(Mkt: No line)</span>'}
 function fixMarketText(s,u){if(!s)return s||"";const fake=u.mkt_spread_dog;if(fake==null)return s;const p=postedLine(u);return String(s).split(`vs ${fake} market`).join(p?`vs ${p.txt} market`:`· No posted line yet`).split(`${fake} market`).join(p?`${p.txt} market`:`No posted line yet`).split(`Market ${fake}`).join(p?`Market ${p.txt}`:"No posted line yet")}
+/* Upset score on real posted lines (preview Dec 30). The stored upset_score compares the model with a made-up market line.
+   With a real posted line (Book A): 30% model underdog win chance + 70% the win chance implied by the posted line.
+   Without one: model-only, the model's underdog win chance. No market edge is assumed when no line is posted.
+   Falls back to the stored score only if the win probability is missing. */
+const UPSET_W_MODEL=0.3;
+function upsetNormalCdf(x){return 0.5*(1+erfApprox(x/Math.SQRT2))}
+function upsetView(u){
+  const p=u&&u.dog_win_prob;
+  if(typeof p!=="number"||!isFinite(p))return {score:u?u.upset_score:null,basis:"stored",label:""};
+  const line=postedLine(u);
+  const g=POSTED[String(u.id)];
+  if(line&&g&&typeof g.dog_spread==="number"&&isFinite(g.dog_spread)){
+    const mp=Math.min(0.98,Math.max(0.02,upsetNormalCdf(-g.dog_spread/10.8)));
+    return {score:Math.round(100*(UPSET_W_MODEL*p+(1-UPSET_W_MODEL)*mp)),basis:"posted_line",favored:g.dog_spread<0,label:`Posted line ${line.txt}${line.book?" · "+line.book:""}${g.dog_spread<0?" · favored":""}`,model:Math.round(100*p)};
+  }
+  return {score:Math.round(100*p),basis:"model_only",label:"Model-only · no posted line",model:Math.round(100*p)};
+}
+function upsetTier(v){
+  if(v.basis==="stored")return null;
+  if(v.basis==="posted_line"&&v.favored)return "🏷️ FAVORED BY POSTED LINE";
+  if(v.basis==="posted_line")return v.score>=40?"🚨 HIGH UPSET ALERT":(v.score>=30?"⚠️ UPSET WATCH":"👀 LONGER SHOT");
+  return v.score>=45?"🚨 HIGH UPSET ALERT":(v.score>=35?"⚠️ UPSET WATCH":"👀 LONGER SHOT");
+}
 let D=null,TAB="upsets",F={q:"",conf:"",seg:"g1_10",hcat:"",cls:"all",simA:11,simB:314,simNeut:true};
 
 function erfApprox(x){
@@ -214,7 +260,7 @@ function renderKPIs(){
     ["🏀 D-I Programs",D.teams.length,"Ratings: barttorvik.com"],
     ["🚨 Upset Alerts",(D.upset_radar||[]).length,"Home/Neutral, Tempo & Continuity"],
     ["📆 Rolling Segments","G1–10 → G21–30","10-Game Prior-to-On-Court Blend"],
-    ["🔥 Prop Hurdles",(D.prop_hurdles||[]).length,"High-USG 15+ PTS, 6+ REB, 4+ AST"],
+    ["🔥 Prop Hurdles",(D.prop_hurdles||[]).length,(D.prop_hurdles||[]).some(h=>h.logs_src==="espn_box")?`${new Set((D.prop_hurdles||[]).map(h=>String(h.id||h.n))).size} players · real box scores · PTS, REB, AST, PRA, 3PM`:"High-USG 15+ PTS, 6+ REB, 4+ AST"],
     ["🎓 Freshmen vs Vets",frCnt+" FR / "+vetCnt+" Vets","Core rotation comparison"],
     ["🏆 Conferences",(D.conf_matrix||[]).length,"Bid projections & tempo leaders"]
   ].map(x=>`<div class="kpi"><div class="l">${x[0]}</div><div class="v">${x[1]}</div><div class="s">${x[2]}</div></div>`).join("");
@@ -239,13 +285,15 @@ function render(){
   if(TAB==="live"){renderLive(out);return}
   if(TAB==="upsets"){
     const U=(D.upset_radar||[]).filter(u=>(!F.conf||u.dog_conf===F.conf||u.fav_conf===F.conf)&&(!q||(u.dog+" "+u.fav+" "+u.dog_conf+" "+u.fav_conf).toLowerCase().includes(q)));
-    out.innerHTML=ctlBar(`<span class="mut" style="font-size:12px">${U.length} Calculated Upset Spotlights · Ratings: barttorvik.com</span>`)
+    out.innerHTML=ctlBar(`<span class="mut" style="font-size:12px">${U.length} Calculated Upset Spotlights · Ratings: barttorvik.com · Upset score = estimated chance the underdog wins: from the real posted line (Book A) where one is posted, otherwise model-only</span>`)
       +`<div class="grid">${U.map(u=>{
         const wDog=Math.round(u.dog_win_prob*100);
-        const hi=u.upset_score>=76;
-        return `<div class="gm-card" style="border-color:${hi?'rgba(255,93,108,.55)':'rgba(255,176,32,.45)'}">
-          <div style="display:flex;justify-content:space-between;align-items:center">
-            <span class="badge ${hi?'bad':'warn'}">${E(u.tier)} · ${u.upset_score}/100</span>
+        const uv=upsetView(u);
+        const hi=uv.basis==="stored"?u.upset_score>=76:(!uv.favored&&upsetTier(uv).indexOf("HIGH")>=0);
+        return `<div class="gm-card" data-upset-basis="${uv.basis}" style="border-color:${hi?'rgba(255,93,108,.55)':'rgba(255,176,32,.45)'}">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap">
+            <span class="badge ${hi?'bad':'warn'}" style="white-space:normal">${E(uv.basis==="stored"?u.tier:upsetTier(uv))} · ${uv.score}/100</span>
+            ${uv.label?`<span class="badge ${uv.basis==="posted_line"?"ok":""}" data-upset-label="1" style="font-size:10.5px">${E(uv.label)}</span>`:""}
             <span class="mut" style="font-size:11.5px">${fmtT(u.start)}${u.neutral?" · Neutral":""}</span>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center">
@@ -288,10 +336,19 @@ function render(){
         }).join("")}</tbody></table></div></div>`;
   }
   else if(TAB==="hurdles"){
-    const H=(D.prop_hurdles||[]).filter(h=>(!F.conf||h.conf===F.conf)&&(!F.hcat||h.cat===F.hcat)&&(!q||(h.n+" "+h.team+" "+h.hurdle).toLowerCase().includes(q)));
-    out.innerHTML=ctlBar(`<div class="pills">${[["","All Hurdles"],["PTS","🏀 10+/15+ PTS"],["REB","💪 6+ REB"],["AST","🎯 4+ AST"],["PRA","⚡ 22+ PRA"],["3PM","🏹 2+ 3PM"]].map(x=>`<button type="button" data-hcat="${x[0]}" class="${F.hcat===x[0]?"on":""}">${x[1]}</button>`).join("")}</div>`)
+    let HS=(D.prop_hurdles||[]).slice();
+    const realH=HS.some(h=>h.logs_src==="espn_box");
+    if(realH&&!F.hcat){   // All Hurdles: one row per player (his strongest hurdle), same as the CBB Hub
+      const seenP={},best=[];
+      HS.sort((a,b)=>{const ra=(a.l10_hits||0)/Math.max(1,a.l10_n||10),rb=(b.l10_hits||0)/Math.max(1,b.l10_n||10);return (b.p_hit-a.p_hit)||(rb-ra)});
+      HS.forEach(h=>{const k=String(h.id||h.n);if(seenP[k])return;seenP[k]=1;best.push(h)});
+      HS=best;
+    }
+    const H=HS.filter(h=>(!F.conf||h.conf===F.conf)&&(!F.hcat||h.cat===F.hcat)&&(!q||(h.n+" "+h.team+" "+h.hurdle).toLowerCase().includes(q)));
+    const hPlayers=new Set((D.prop_hurdles||[]).map(h=>String(h.id||h.n))).size;
+    out.innerHTML=(realH?`<div class="mut" style="font-size:12px;margin:0 0 8px">${H.length} shown · ${(D.prop_hurdles||[]).length} hurdles across ${hPlayers} players · Counted from actual completed-game box scores this season: players who cleared the hurdle in at least 70% of their games (5+ games, 22+ projected minutes)</div>`:"")+ctlBar(`<div class="pills">${[["","All Hurdles"],["PTS","🏀 10+ / 15+ Points"],["REB","💪 6+ Rebounds"],["AST","🎯 4+ Assists"],["PRA","⚡ 22+ PRA"],["3PM","🏹 2+ 3PM"]].map(x=>`<button type="button" data-hcat="${x[0]}" class="${F.hcat===x[0]?"on":""}">${x[1]}</button>`).join("")}</div>`)
       +`<div class="card" style="padding:0"><div class="tw"><table>
-        <thead><tr><th class="l-al">#</th><th class="l-al">Player</th><th>Class · Origin</th><th class="l-al">Team</th><th>Proj MIN (Share)</th><th>USG%</th><th>Rolling Hurdle</th><th>Proj</th><th>Hit Prob (Fair)</th><th>Est L10 / Prior</th><th>Full P/R/A</th><th class="l-al">5-Pillar Execution Thesis</th></tr></thead>
+        <thead><tr><th class="l-al">#</th><th class="l-al">Player</th><th>Class · Origin</th><th class="l-al">Team</th><th>Proj MIN (Share)</th><th>USG%</th><th>Rolling Hurdle</th><th>Proj</th><th>${realH?"Season Hit Rate (Fair)":"Hit Prob (Fair)"}</th><th>${realH?"Last 10 / Season Hits":"Est L10 / Prior"}</th><th>Full P/R/A</th><th class="l-al">5-Pillar Execution Thesis</th></tr></thead>
         <tbody>${H.map((h,i)=>`<tr>
           <td class="l-al">${i+1}</td>
           <td class="l-al"><b>${E(h.n)}</b>${h.nba_tier?` <span class="badge snipe">🏀 ${E(h.nba_tier)}</span>`:""}</td>
@@ -300,7 +357,7 @@ function render(){
           <td><b>${h.proj_min}m</b> <span class="mut">(${h.min_share}%)</span></td>
           <td><span class="badge warn">${h.usg}% USG</span></td>
           <td><span class="badge ok">${E(h.hurdle)}</span></td>
-          <td class="up"><b>${h.proj}</b></td>
+          <td class="up"><b>${h.proj}</b>${realH&&h.line!=null?` <span class="mut" style="font-size:11px">(vs ${h.line})</span>`:""}</td>
           <td class="up"><b>${Math.round(h.p_hit*100)}%</b> <span class="mut">(${am(h.fair_odds)})</span></td>
           <td><b>${E(h.l10_est)}</b> · <span class="mut">${E(h.szn_est)}</span></td>
           <td>${h.proj_pts} / ${h.proj_reb} / ${h.proj_ast}</td><td class="l-al" style="font-size:11.5px;color:#cbd5e1;white-space:normal;min-width:240px">${E(h.execution_thesis||"")}</td>
