@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T23:06:30+00:00",
+"updated": "2026-12-31T23:36:44+00:00",
 "slate": "2026-12-31",
 "players": [
 {
@@ -148,7 +148,7 @@
 "team_stats": "2026-12-31T22:01:44+00:00"
 },
 "why": "Cale Makar has two or more points in 35% of 34 games this season and 20% of his last 10 (24% last season). He reached 1+ point (one short of the line or better) in 68% of his last 40, on 26.5 minutes a night over the last 10 and 3.0 shots a game, with a spot on power-play unit 1. UTA allows 0.54 goals a game to defensemen (#13 of 32, 1 = most). Projected goalie Karel Vejmelka is at a 0.897 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8477492-p2",
