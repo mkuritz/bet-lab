@@ -661,7 +661,8 @@ function buildSchemeMismatchMatrix(r,sp){
  const rows=[];
  const gs=(r.games||[]).slice(0,10);
  const sList=gs.map(g=>g.s||{}).filter(s=>Object.keys(s).length);
- const avgStat=k=>sList.length?+(sList.reduce((a,s)=>a+(+s[k]||0),0)/sList.length).toFixed(1):null;
+ const STAT_ALIAS={fg3m:["fg3m","threePointFieldGoalsMade-threePointFieldGoalsAttempted","threePointFieldGoalsMade"],rebounds:["rebounds","totalRebounds"],ftm:["ftm","freeThrowsMade-freeThrowsAttempted","freeThrowsMade"]};
+ const avgStat=k=>{if(!sList.length)return null;const key=[k,...(STAT_ALIAS[k]||[])].find(a=>sList.some(s=>s[a]!=null&&Number.isFinite(+s[a])));if(!key)return null;return +(sList.reduce((a,s)=>a+(+s[key]||0),0)/sList.length).toFixed(1)};
  const rkPct=Math.max(8,Math.min(96,Math.round((1-(dS.r-1)/Math.max(1,(dS.of||30)-1))*100)));
  const l5Pct=d5?Math.max(8,Math.min(96,Math.round((1-(d5.r-1)/Math.max(1,(d5.of||30)-1))*100))):rkPct;
 
@@ -685,7 +686,7 @@ function buildSchemeMismatchMatrix(r,sp){
    const p3Share=pts>0?Math.min(100,Math.round((fg3*3/pts)*100)):0;
    const paintShare=pts>0?Math.max(0,Math.min(100,100-p3Share-Math.round(((ftm||0)/pts)*100))):50;
    rows.push({lbl:"Perimeter / 3PT Share",pct:Math.max(12,p3Share),col:"#a78bfa",val:`${p3Share}% of pts (${fg3} 3PM/g)`});
-   rows.push({lbl:"Interior / 2PT Share",pct:Math.max(12,paintShare),col:"#38bdf8",val:`${paintShare}% of pts (${ftm||0} FTM/g)`});
+   rows.push({lbl:"Interior / 2PT Share",pct:Math.max(12,paintShare),col:"#38bdf8",val:`${paintShare}% of pts${ftm!=null?` (${ftm} FTM/g)`:""}`});
   }
   if(reb!=null&&ast!=null){
    rows.push({lbl:"Playmaking & Glass",pct:Math.min(95,Math.round((reb+ast)*5)),col:"#53e3a6",val:`${reb} REB · ${ast} AST/g`});

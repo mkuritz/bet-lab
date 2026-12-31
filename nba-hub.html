@@ -177,7 +177,43 @@ body.sl-modal-open .nav-fab,body.sl-modal-open .sl-fab,body.sl-modal-open #sl-as
 <link rel="stylesheet" href="nav.css">
 <script src="https://sportslabshq.com/sl/sl.js?v=13" defer></script>
 <script src="sl-neutral.js?v=2" defer></script>
-<style id="ux-fade">html.ux-w body>*:not(.ux-sk){visibility:hidden}html body>*{transition:opacity .2s}.ux-sk{position:fixed;inset:0;z-index:999;background:#0b0f17;padding:70px 16px;box-sizing:border-box;pointer-events:none;transition:opacity .2s}html:not(.ux-w) .ux-sk{opacity:0}.ux-sk i{display:block;height:84px;border-radius:12px;margin:0 0 12px;background:linear-gradient(90deg,#121826 0,#1a2232 50%,#121826 100%);background-size:200% 100%;animation:uxsk 1.2s infinite linear}@keyframes uxsk{to{background-position:-200% 0}}</style><script>(function(){function READY(){return !!(document.getElementById("slsb")&&document.querySelector("#hub-tabs")&&document.querySelector(".bl-top")&&document.querySelector(".w table,.w .card"))}var d=document.documentElement;d.classList.add("ux-w");var t0=Date.now();function done(){if(!d.classList.contains("ux-w"))return;d.classList.remove("ux-w");setTimeout(function(){function READY(){return !!(document.getElementById("slsb")&&document.querySelector("#hub-tabs")&&document.querySelector(".bl-top")&&document.querySelector(".w table,.w .card"))}var s=document.querySelector(".ux-sk");if(s)s.remove()},300)}var lr=Date.now();try{var ro=new ResizeObserver(function(){lr=Date.now()});document.addEventListener("DOMContentLoaded",function(){["header","#tabs","#fbar","#views","#hub-tabs",".w"].forEach(function(q){var e=document.querySelector(q);if(e)ro.observe(e)})})}catch(e){}function ck(){if(Date.now()-t0>1800||(READY()&&Date.now()-lr>250))return done();setTimeout(ck,50)}document.addEventListener("DOMContentLoaded",function(){var s=document.createElement("div");s.className="ux-sk";s.innerHTML="<i></i><i></i><i></i><i></i><i></i>";document.body.appendChild(s);ck()});setTimeout(done,2500)})()</script><style id="ux-pre">body:not(:has(#slsb))>.w{margin-top:41.6px}.w{min-height:100vh}@media(min-width:768px){html.sl-pre body{padding-left:232px;transition:none}}</style><script>try{var s=localStorage.getItem("bl-sidebar");if(s?s==="open":innerWidth>=768)document.documentElement.classList.add("sl-pre")}catch(e){}</script><script src="alternate-hurdles.js?v=1229lh"></script></head>
+<style id="ux-fade">html.ux-w body>*:not(.ux-sk){visibility:hidden}html body>*{transition:opacity .2s}.ux-sk{position:fixed;inset:0;z-index:999;background:#0b0f17;padding:70px 16px;box-sizing:border-box;pointer-events:none;transition:opacity .2s}html:not(.ux-w) .ux-sk{opacity:0}.ux-sk i{display:block;height:84px;border-radius:12px;margin:0 0 12px;background:linear-gradient(90deg,#121826 0,#1a2232 50%,#121826 100%);background-size:200% 100%;animation:uxsk 1.2s infinite linear}@keyframes uxsk{to{background-position:-200% 0}}</style><script>(function(){function READY(){return !!(document.getElementById("slsb")&&document.querySelector("#hub-tabs")&&document.querySelector(".bl-top")&&document.querySelector(".w table,.w .card"))}var d=document.documentElement;d.classList.add("ux-w");var t0=Date.now();function done(){if(!d.classList.contains("ux-w"))return;d.classList.remove("ux-w");setTimeout(function(){function READY(){return !!(document.getElementById("slsb")&&document.querySelector("#hub-tabs")&&document.querySelector(".bl-top")&&document.querySelector(".w table,.w .card"))}var s=document.querySelector(".ux-sk");if(s)s.remove()},300)}var lr=Date.now();try{var ro=new ResizeObserver(function(){lr=Date.now()});document.addEventListener("DOMContentLoaded",function(){["header","#tabs","#fbar","#views","#hub-tabs",".w"].forEach(function(q){var e=document.querySelector(q);if(e)ro.observe(e)})})}catch(e){}function ck(){if(Date.now()-t0>1800||(READY()&&Date.now()-lr>250))return done();setTimeout(ck,50)}document.addEventListener("DOMContentLoaded",function(){var s=document.createElement("div");s.className="ux-sk";s.innerHTML="<i></i><i></i><i></i><i></i><i></i>";document.body.appendChild(s);ck()});setTimeout(done,2500)})()</script><style id="ux-pre">body:not(:has(#slsb))>.w{margin-top:41.6px}.w{min-height:100vh}@media(min-width:768px){html.sl-pre body{padding-left:232px;transition:none}}</style><script>try{var s=localStorage.getItem("bl-sidebar");if(s?s==="open":innerWidth>=768)document.documentElement.classList.add("sl-pre")}catch(e){}</script><script src="alternate-hurdles.js?v=1229lh"></script><style id="nba-combined-1230">
+/* Combined preview Dec 30: profile actions, matchup link, live prop tracking, matchup summary */
+.nba-prof-acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.nba-act,.nba-matchup-link{appearance:none;-webkit-appearance:none;font:inherit;cursor:pointer}
+.nba-act{background:var(--panel2,#121826);color:var(--txt,#e5e7eb);border:1px solid var(--line,#243049);border-radius:999px;padding:9px 14px;min-height:40px;font-size:12.5px;font-weight:700}
+.nba-act:hover{border-color:#3fa9ff}
+.nba-act.on{background:rgba(83,227,166,.14);border-color:#53e3a6;color:#53e3a6}
+.nba-act[disabled]{opacity:.45;cursor:default}
+.nba-act-for{font-size:11.5px}
+.nba-matchup-link{background:rgba(63,169,255,.10);color:#7cc4ff;border:1px solid rgba(63,169,255,.35);border-radius:999px;padding:6px 12px;min-height:34px;font-size:12px;font-weight:700;margin-bottom:6px}
+.nba-matchup-link:hover{background:rgba(63,169,255,.2);color:#fff}
+.nba-act:focus-visible,.nba-matchup-link:focus-visible,.ms-box>summary:focus-visible{outline:2px solid #3fa9ff;outline-offset:2px}
+.gm-card.nba-game-focus{outline:2px solid #3fa9ff;outline-offset:2px;animation:nbaFocus 2.4s ease-out}
+@keyframes nbaFocus{0%{box-shadow:0 0 0 6px rgba(63,169,255,.35)}100%{box-shadow:0 0 0 0 rgba(63,169,255,0)}}
+.day-pill-live .lv-dot,.lv-dot{width:7px;height:7px;border-radius:50%;background:var(--bad,#ff5d6c);display:inline-block}
+.lv-box{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;gap:6px}
+.lv-box.lv-on{border-color:rgba(255,93,108,.45)}
+.lv-hd{display:flex;justify-content:space-between;gap:8px}
+.lv-props{display:flex;flex-direction:column;gap:4px}
+.lv-pr{display:grid;grid-template-columns:1fr auto;gap:2px 8px;font-size:12px;align-items:center}
+.lv-bar{grid-column:1/-1;display:block;height:4px;border-radius:99px;background:#080d18;overflow:hidden}
+.lv-bar i{display:block;height:100%;background:linear-gradient(90deg,#3fa9ff,#53e3a6)}
+.ms-box{background:rgba(11,15,23,.55);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.ms-box>summary{cursor:pointer;list-style:none}
+.ms-box>summary::-webkit-details-marker{display:none}
+.ms-box>summary::after{content:" ▾";color:var(--mut)}
+.ms-box[open]>summary::after{content:" ▴"}
+.ms-t{font-size:10.5px;font-weight:800;color:var(--acc2);text-transform:uppercase;letter-spacing:.04em}
+.ms-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.ms-side{min-width:0}
+.ms-h{font-size:10px;font-weight:800;color:var(--mut);text-transform:uppercase;margin-bottom:2px}
+.ms-lu{font-size:11.5px;line-height:1.45}
+.ms-inj{font-size:11.5px;line-height:1.45;margin-top:3px}
+.ms-q{color:var(--warn)}
+@media(max-width:680px){.ms-grid{grid-template-columns:1fr}.nba-act{min-height:42px}}
+</style>
+</head>
 <body>
 <div class="w">
   <div class="hub-hd">
@@ -218,9 +254,9 @@ body.sl-modal-open .nav-fab,body.sl-modal-open .sl-fab,body.sl-modal-open #sl-as
 <script src="https://sportslabshq.com/sl/sl-sports.js?v=2"></script>
 <script src="nav.js?v=nc7"></script>
 <script src="sl-player-popup.js?v=1"></script>
-<script src="nba-hub-profiles.js?v=2"></script>
+<script src="nba-hub-profiles.js?v=1230c"></script>
 <script src="nba-hh.js?v=1120p"></script>
-<script src="nba-hub.js?v=1205sl"></script>
+<script src="nba-hub.js?v=1230c"></script>
 <script src="sl-score.js?v=1"></script>
 </body>
 </html>

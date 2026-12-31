@@ -11,7 +11,7 @@
     .replace(/\b(?:ClutchPoints|AllPHLY|Forbes\.com|Forbes|Shams Charania|NBA reporter|NBA writer)\b/gi, "")
     .replace(/\s{2,}/g, " ").trim();
   const dateET = t => t ? new Date(t).toLocaleString("en-US", {timeZone:"America/New_York",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}) + " ET" : "";
-  const stats = [["MIN","minutes"],["PTS","points"],["REB","totalRebounds"],["AST","assists"],["STL","steals"],["BLK","blocks"]];
+  const stats = [["MIN","minutes"],["PTS","points"],["REB","totalRebounds"],["AST","assists"],["3PM","threePointFieldGoalsMade-threePointFieldGoalsAttempted"],["STL","steals"],["BLK","blocks"]];
   let D, ov, md, people = new Map(), byName = new Map(), matcher, targets, logsPromise, litePropsPromise;
   let request = 0, stack = [], lastFocus, bodyOverflow, inertState = [];
   const shots = new Map();
@@ -72,6 +72,16 @@
     Object.values(D.emp_cascades||{}).flat().forEach(p=>{if(!byName.has(p.player))add({id:p.aid,name:p.player});});
     targets=new Map();
     byName.forEach(p=>targets.set(p.name,{player:p.id}));
+    // Rotation "Injury Report" rows can arrive without an id; resolve them by name so the profile still opens.
+    const nameIds = new Map();
+    byName.forEach((p, n) => { if (p.id && !String(p.id).startsWith("name:")) nameIds.set(n, String(p.id)); });
+    (D.injuries||[]).forEach(x => { if (x && x.name && x.id && !nameIds.has(x.name)) nameIds.set(x.name, String(x.id)); });
+    document.addEventListener("click", e => {
+      const a = e.target && e.target.closest && e.target.closest("[data-player-aid]");
+      if (!a || a.dataset.playerAid) return;
+      const id = nameIds.get((a.textContent || "").trim());
+      if (id) a.dataset.playerAid = id;
+    }, true);
     Object.entries(D.teams||{}).forEach(([t,p])=>{targets.set(t,{team:t}); if(p.name){
       targets.set(p.name,{team:t});
       const nickname=p.name.replace(/^(?:Atlanta|Boston|Brooklyn|Charlotte|Chicago|Cleveland|Dallas|Denver|Detroit|Golden State|Houston|Indiana|Los Angeles|LA|Memphis|Miami|Milwaukee|Minnesota|New Orleans|New York|Oklahoma City|Orlando|Philadelphia|Phoenix|Portland|Sacramento|San Antonio|Toronto|Utah|Washington) /, "");
@@ -80,6 +90,11 @@
     const escapeRE = s => s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
     matcher = new RegExp("(?<![\\w])("+[...targets.keys()].sort((a,b)=>b.length-a.length).map(escapeRE).join("|")+")(?![\\w])","g");
     ov.addEventListener("click",e=>{if(e.target===ov)close();});
+    md.addEventListener("click",onDrawerClick);
+    // Player names the shared player-link layer (plink.js) turned into Bet Lab pop-up links (.plk),
+    // e.g. the Low Hurdles detail title, open this hub's own side drawer instead of the embedded Bet Lab page.
+    window.addEventListener("click",onSharedLink,true);
+    window.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" ")onSharedLink(e);},true);
     document.addEventListener("keydown",e=>{
       if(!ov.classList.contains("open"))return;
       if(e.key==="Escape"){e.preventDefault();close();}
@@ -118,6 +133,142 @@
       if(pos){frag.append(document.createTextNode(text.slice(pos)));n.replaceWith(frag);}
     });
   }
+
+  // ---- Combined preview Dec 30: native drawer for shared .plk links, matchup links, slip/watch/track actions ----
+  const MK_ORDER = ["Points","Rebounds","Assists","3-Point Field Goals","Points and Rebounds","Points and Assists","Assists and Rebounds","Points, Rebounds, and Assists","Steals","Blocks","Steals and Blocks"];
+  const MK_SHORT = {"Points":"PTS","Rebounds":"REB","Assists":"AST","3-Point Field Goals":"3PM","Points and Rebounds":"P+R","Points and Assists":"P+A","Assists and Rebounds":"A+R","Points, Rebounds, and Assists":"PRA","Steals":"STL","Blocks":"BLK","Steals and Blocks":"STL+BLK"};
+  const normMk = s => String(s||"").toLowerCase().replace(/[^a-z0-9+]+/g," ").trim();
+  function resolveMarket(text) {
+    if (text == null || text === "") return null;
+    const t = normMk(text);
+    for (const m of MK_ORDER) if (normMk(m) === t) return m;
+    let best = null;
+    for (const m of MK_ORDER) { const full = normMk(m); if (t.includes(full) && (!best || full.length > normMk(best).length)) best = m; }
+    if (best) return best;
+    const alias = [[/\bpra\b|pts \+ reb \+ ast/, "Points, Rebounds, and Assists"], [/\bp ?\+ ?r\b|\bpr\b|pts \+ reb/, "Points and Rebounds"], [/\bp ?\+ ?a\b|\bpa\b|pts \+ ast/, "Points and Assists"], [/\ba ?\+ ?r\b|\bra\b|reb \+ ast/, "Assists and Rebounds"], [/\bstl ?\+ ?blk\b/, "Steals and Blocks"], [/\b3 ?pm\b|\bthrees\b|\b3 ?pointers?\b|\bthree pointers?\b|\b3pt\b/, "3-Point Field Goals"], [/\bpts\b|\bpoints?\b/, "Points"], [/\breb\b|\brebounds?\b/, "Rebounds"], [/\bast\b|\bassists?\b/, "Assists"], [/\bstl\b|\bsteals?\b/, "Steals"], [/\bblk\b|\bblocks?\b/, "Blocks"]];
+    for (const [re, m] of alias) if (re.test(t)) return m;
+    return null;
+  }
+  function onSharedLink(e) {
+    if (!D || !e.target || !e.target.closest) return;
+    const el = e.target.closest(".plk[data-pl]");
+    if (!el || el.closest("#nba-modal")) return;
+    const m = /^nba:(\d+)$/.exec(el.getAttribute("data-pl") || "");
+    if (!m) return;
+    e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
+    // A modal <dialog> (Low Hurdles detail) sits in the browser top layer above the drawer; close it first.
+    const dlg = el.closest("dialog[open]");
+    if (dlg && typeof dlg.close === "function") { try { dlg.close(); } catch (_) {} }
+    const box = dlg || el.closest("[role=dialog],tr,li,summary,.card,.gm-card,.r,.it") || el.parentElement;
+    const text = box ? box.textContent : "";
+    const mkEl = el.closest("[data-player-mkt]");
+    let market = (mkEl && mkEl.dataset.playerMkt) || null;
+    if (!market && box) {
+      // Low Hurdles detail: "20+ Points · 20 straight clears" names the prop right under the title.
+      const sub = [...box.querySelectorAll("p")].map(x => x.textContent).find(t => /\d+(?:\.\d+)?\+/.test(t) && resolveMarket(t));
+      market = resolveMarket(sub || "") || resolveMarket(text);
+    }
+    open({type:"player", id:m[1], market});
+  }
+  function onDrawerClick(e) {
+    const act = e.target.closest("[data-nba-act]");
+    if (act) { e.preventDefault(); runAction(act.dataset.nbaAct); return; }
+    const mu = e.target.closest("[data-nba-matchup]");
+    if (mu) {
+      e.preventDefault();
+      const game = mu.dataset.nbaMatchup, team = mu.dataset.nbaTeam || "";
+      close();
+      document.dispatchEvent(new CustomEvent("nba-hub:matchup", {detail:{game, team}}));
+    }
+  }
+  function gameOf(team) { return (D.slate||[]).find(g=>g.home===team||g.away===team) || null; }
+  // Actions follow whichever market pill is selected in the shared prop switcher.
+  function selectedMarket(id) {
+    const top = stack[stack.length-1];
+    if (!top || top.type !== "player") return null;
+    const on = md.querySelector("#profile-props-body .sl-pill.on");
+    const mk = on ? on.dataset.slMkt : null;
+    const rows = (top._markets || []);
+    return (mk && rows.find(x => x.market === mk)) || rows.find(x => x.market === top.market) || rows.find(x => x.market === "Points") || rows[0] || null;
+  }
+  function actionsHTML(id) {
+    return `<div class="nba-prof-acts" data-nba-aid="${E(id)}" role="group" aria-label="Slip, watchlist and track">
+      <button type="button" class="nba-act" data-nba-act="slip" aria-pressed="false">+ Add to Slip</button>
+      <button type="button" class="nba-act" data-nba-act="watch" aria-pressed="false">☆ Watchlist</button>
+      <button type="button" class="nba-act" data-nba-act="track" aria-pressed="false">📊 Track</button>
+      <span class="nba-act-for mut"></span>
+    </div>`;
+  }
+  const lsGet = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (_) { return d; } };
+  const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (_) { return false; } };
+  const fire = n => { try { document.dispatchEvent(new CustomEvent(n)); } catch (_) {} };
+  const toast = m => { try { if (window.SLTray && SLTray.toast) SLTray.toast(m); } catch (_) {} };
+  const onBetLabHost = () => (window.SLTray && SLTray.lab === "betlab") || /^betlab\./.test(location.hostname) || /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  function slipHas(aid, mk) {
+    if (onBetLabHost()) return lsGet("betlab:v1:slip", []).some(x => x && x.s === "nba" && x.k === `${aid}|${mk}`);
+    try { if (window.SLTray && SLTray.legs) return SLTray.legs().some(l => l.s === "nba" && String(l.aid) === String(aid) && l.market === mk); } catch (_) {}
+    return lsGet("sl:slip:v1", []).some(x => x && x.s === "nba" && String(x.aid) === String(aid) && x.market === mk);
+  }
+  function slipToggle(p, aid) {
+    const mk = p.market;
+    if (onBetLabHost()) {
+      let a = lsGet("betlab:v1:slip", []); if (!Array.isArray(a)) a = [];
+      const has = a.some(x => x && x.s === "nba" && x.k === `${aid}|${mk}`);
+      a = has ? a.filter(x => !(x && x.s === "nba" && x.k === `${aid}|${mk}`)) : a.concat([{s:"nba", k:`${aid}|${mk}`}]);
+      lsSet("betlab:v1:slip", a); fire("sl:slip");
+      try { if (window.SLTray && SLTray.refresh) SLTray.refresh(); } catch (_) {}
+      return !has;
+    }
+    if (window.SLTray && SLTray.addLeg) return SLTray.addLeg({s:"nba", aid, player:p.player, team:p.team, market:mk, line:p.line, side:"Over", bl:`${aid}|${mk}`, opp:p.opp||""});
+    return false;
+  }
+  function watchOn(aid) { try { return !!(window.SLTray && SLTray.isWatched && SLTray.isWatched({sport:"nba", aid:String(aid)})); } catch (_) { return false; } }
+  // Same pending-entry match as Bet Lab's player card (profile-actions.js): single-leg, ungraded, same sport/player/market/line/game.
+  function trackedMatches(aid, p) {
+    return lsGet("betlab:v1:taken", []).filter(b => {
+      if (!b || !Array.isArray(b.legs) || b.legs.length !== 1) return false;
+      if (["win","loss","void","push"].includes(b.result)) return false;
+      const l = b.legs[0] || {};
+      if (String(l.sport || "nfl") !== "nba" || String(l.aid) !== String(aid) || String(l.market) !== String(p.market)) return false;
+      if (l.line != null && p.line != null && String(l.line) !== String(p.line)) return false;
+      if (l.game != null && p.game != null && p.game !== "" && String(l.game) !== String(p.game)) return false;
+      return true;
+    });
+  }
+  function syncActions() {
+    const box = md.querySelector(".nba-prof-acts"); if (!box) return;
+    const aid = box.dataset.nbaAid, p = selectedMarket(aid);
+    const slip = box.querySelector('[data-nba-act="slip"]'), watch = box.querySelector('[data-nba-act="watch"]'), track = box.querySelector('[data-nba-act="track"]'), lab = box.querySelector(".nba-act-for");
+    if (slip) { slip.disabled = !p; const on = !!p && slipHas(aid, p.market); slip.classList.toggle("on", on); slip.setAttribute("aria-pressed", on); slip.textContent = on ? "✓ In Slip" : "+ Add to Slip"; }
+    if (watch) { const on = watchOn(aid); watch.classList.toggle("on", on); watch.setAttribute("aria-pressed", on); watch.textContent = on ? "★ Watching" : "☆ Watchlist"; }
+    if (track) { track.disabled = !p; const on = !!p && trackedMatches(aid, p).length > 0; track.classList.toggle("on", on); track.setAttribute("aria-pressed", on); track.textContent = on ? "✓ Tracked" : "📊 Track"; track.title = on ? "Tracked in My Bets. Tap to remove" : "Log this prop to My Bets"; }
+    if (lab) lab.textContent = p ? `${MK_SHORT[p.market] || p.market}${p.line != null ? " " + p.line : ""} · Over` : "";
+  }
+  function runAction(kind) {
+    const box = md.querySelector(".nba-prof-acts"); if (!box) return;
+    const aid = String(box.dataset.nbaAid), p = selectedMarket(aid), who = people.get(aid) || {};
+    if (kind === "slip" && p) {
+      const on = slipToggle(Object.assign({player: who.name}, p), aid);
+      toast(on ? `✓ ${who.name || "Player"} ${MK_SHORT[p.market] || p.market} ${p.line ?? ""} added to your slip` : `${who.name || "Player"} ${MK_SHORT[p.market] || p.market} ${p.line ?? ""} removed from your slip`);
+    } else if (kind === "watch") {
+      try { if (window.SLTray && SLTray.watch) SLTray.watch({sport:"nba", aid, name:who.name||"", team:who.team||"", lab:"nba-hub"}); } catch (_) {}
+    } else if (kind === "track" && p) {
+      const T = lsGet("betlab:v1:taken", []);
+      if (trackedMatches(aid, p).length) {
+        const drop = new Set(trackedMatches(aid, p).map(b => b.id != null ? "id:" + b.id : JSON.stringify(b)));
+        const keep = T.filter(b => !drop.has(b && b.id != null ? "id:" + b.id : JSON.stringify(b)));
+        lsSet("betlab:v1:taken", keep); toast("Removed from My Bets");
+      } else {
+        const px = p.ov_odds != null ? p.ov_odds : -110;
+        T.push({id:"q"+Date.now().toString(36), at:new Date().toISOString(), odds:px, boost:null, stake:10, book:/^Book [A-Z]$/.test(p.book||"") ? p.book : "Book A",
+          legs:[{sport:"nba", aid, player:p.player || who.name, market:p.market, line:p.line, game:p.game, time:p.time, team:p.team || who.team, opp:p.opp, ov:px, odds:px}]});
+        lsSet("betlab:v1:taken", T); toast("✓ Logged in My Bets (Tracker tab)");
+      }
+    }
+    syncActions();
+  }
+  document.addEventListener("sl:watch", () => syncActions());
+  document.addEventListener("sl:slip", () => syncActions());
   function loadLogs() {
     if(!logsPromise){
       const read=path=>{
@@ -185,7 +336,7 @@
     const g=(D.slate||[]).find(g=>g.home===team||g.away===team);
     if(!g)return "";
     const home=g.home===team,opp=home?g.away:g.home;
-    return section("matchup","Upcoming matchup",`<div class="profile-note">${teamLink(team)} ${home?"vs":"@"} ${teamLink(opp,D.teams[opp]?.name||opp)} · ${E(dateET(g.time))}${num(g.proj_pace)?`<br>Projected pace: ${E(g.proj_pace)}`:""}${num(home?g.itt_home:g.itt_away)?` · Implied team total: ${E(home?g.itt_home:g.itt_away)}`:""}</div>`);
+    return section("matchup","Upcoming matchup",`<div class="profile-note"><button type="button" class="nba-matchup-link" data-nba-matchup="${E(g.id)}" data-nba-team="${E(team)}" aria-label="Open matchup ${E(g.away)} at ${E(g.home)} on the slate">${E(g.away)} @ ${E(g.home)} · View game on slate →</button><br>${teamLink(team)} ${home?"vs":"@"} ${teamLink(opp,D.teams[opp]?.name||opp)} · ${E(dateET(g.time))}${num(g.proj_pace)?`<br>Projected pace: ${E(g.proj_pace)}`:""}${num(home?g.itt_home:g.itt_away)?` · Implied team total: ${E(home?g.itt_home:g.itt_away)}`:""}</div>`);
   }
   function injuryCards(list) {
     return list.map(p=>{
@@ -275,8 +426,19 @@
         initialMarket: market,
         marketsMap: SL.NBA_MARKETS,
         teamLinkFn: teamLink,
-        onWire: wire
+        onWire: root => { wire(root); syncActions(); }
       });
+    }
+    {
+      const top = stack[stack.length-1];
+      if (top && top.type === "player") top._markets = mergedMarkets;
+      const propsSec = md.querySelector("#profile-props");
+      if (propsSec && !md.querySelector(".nba-prof-acts")) propsSec.insertAdjacentHTML("beforeend", actionsHTML(id));
+      else if (!propsSec && !md.querySelector(".nba-prof-acts")) {
+        const hdr = md.querySelector(".profile-header");
+        if (hdr) hdr.insertAdjacentHTML("afterend", actionsHTML(id));
+      }
+      syncActions();
     }
 
     md.querySelectorAll('.profile-tabs a').forEach(a=>a.onclick=e=>{
@@ -320,5 +482,5 @@
       ${section("injuries","Injuries & updates ("+injuries.length+")",injuryCards(injuries))}${section("results","Recent results",results)}`);
     md.querySelectorAll('.profile-tabs a').forEach(a=>a.onclick=e=>{e.preventDefault();const target=md.querySelector(a.getAttribute("href"));if(target)md.scrollTo({top:md.scrollTop+target.getBoundingClientRect().top-md.getBoundingClientRect().top-60,behavior:"smooth"});});
   }
-  window.NBAHubProfiles={init,wire,openPlayer:(id,market)=>open({type:"player",id:String(id),market}),openTeam:id=>{if(D.teams[id])open({type:"team",id});},close};
+  window.NBAHubProfiles={init,wire,openPlayer:(id,market,line)=>open({type:"player",id:String(id),market,line:num(line)?Number(line):null}),openTeam:id=>{if(D.teams[id])open({type:"team",id});},close};
 })();
