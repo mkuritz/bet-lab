@@ -369,7 +369,7 @@ function cfbDesk(){const D=CFBD,E=s=>escH(String(s??"")),A=a=>a==null?"—":(a>0
   ${oh!=null&&mh&&mh.nv!=null?`<div class="sub">${E(g.home_ab)} win: ours ${Pc(oh)} · book ${Pc(mh.nv)} · ${E(g.away_ab)}: ours ${Pc(1-oh)} · book ${Pc(1-mh.nv)}</div>`:""}
   ${(g.props||[]).length?`<details style="margin-top:4px"><summary class="sub">Props snapshot (${g.props.length}) · ${AS(g.props[0].as_of)}</summary>${g.props.map(p=>`<div class="sub">${E(p.player)} (${E(p.team)}) ${E(p.market)}${p.line!=null?" o"+p.line:""}: <b>${A(p.best)}</b> at ${E(p.book)}${p.nv!=null?" · book "+Pc(p.nv):""}${p.ours!=null?" · ours "+Pc(p.ours):""}${p.season&&p.season[1]?` · season ${p.season[0]}/${p.season[1]}`:""}</div>`).join("")}</details>`:""}
   ${(g.injuries||[]).length?`<div class="sub">Injuries: ${g.injuries.map(i=>E(i.player)+" ("+E(i.team)+", "+E(i.status)+")").join(", ")}</div>`:""}
-  <div class="sub">${AS(L.as_of)}${L.closed?" · closing line":""}</div></div>`}).join("")+`</div>`;
+  <div class="sub">${AS(L.as_of)}${L.closed?" · closing line":""}${L.stale?" · "+E(L.stale_label||"Out of date"):""}</div></div>`}).join("")+`</div>`;
  h=h||`<div class="card empty">No Top 25 college football lines posted yet. Lines appear here as books post them.</div>`;
  return h+progCard(D._prog)+draftCards(D._draft)}
 function dash(){dash0();bbpxMount();if(sport=="ncaamb"&&window.CBBLines)CBBLines.mount($("dash"));hubLink()}
