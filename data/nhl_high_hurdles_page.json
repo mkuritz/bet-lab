@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T20:46:50+00:00",
+"updated": "2026-12-31T21:46:48+00:00",
 "slate": "2026-12-31",
 "players": [
 {
@@ -2516,7 +2516,7 @@
 "team_stats": "2026-12-31T15:01:45+00:00"
 },
 "why": "Cole Hutson has two or more points in 22% of 37 games this season and 20% of his last 10 (14% last season). He reached 1+ point (one short of the line or better) in 63% of his last 40, on 19.9 minutes a night over the last 10 and 2.3 shots a game, with a spot on power-play unit 1. CBJ allows 0.56 goals a game to defensemen (#8 of 32, 1 = most). Projected goalie Jet Greaves is at a 0.897 save rate over his last 10.",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8477492-s5",
@@ -2664,7 +2664,7 @@
 "team_stats": "2026-12-31T15:01:45+00:00"
 },
 "why": "Nathan MacKinnon has five or more shots on goal in 26% of 23 games this season and 20% of his last 10 (44% last season). He reached 4+ shots on goal (one short of the line or better) in 55% of his last 40, on 19.7 minutes a night over the last 10 and 3.8 shots a game, with a spot on power-play unit 1. UTA allows 18.1 shots a game to forwards (#26 of 32, 1 = most).",
-"check": "pending"
+"check": "ok"
 },
 {
 "id": "8483457-p2",
