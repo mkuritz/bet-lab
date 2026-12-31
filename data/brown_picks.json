@@ -12955,7 +12955,13 @@
      "stat_key": "PTS",
      "side": "over",
      "line": 14.5,
-     "odds": -144
+     "odds": -144,
+     "actual": 15.0,
+     "result": "win",
+     "final": {
+      "DET": 115.0,
+      "NO": 97.0
+     }
     },
     {
      "odds_source": "stated",
@@ -12969,7 +12975,13 @@
      "stat_key": "PTS",
      "side": "over",
      "line": 19.5,
-     "odds": -115
+     "odds": -115,
+     "actual": 19.0,
+     "result": "loss",
+     "final": {
+      "TOR": 113.0,
+      "WSH": 100.0
+     }
     },
     {
      "odds_source": "stated",
@@ -12983,7 +12995,13 @@
      "stat_key": "REB",
      "side": "over",
      "line": 5.5,
-     "odds": -298
+     "odds": -298,
+     "actual": 7.0,
+     "result": "win",
+     "final": {
+      "TOR": 113.0,
+      "WSH": 100.0
+     }
     },
     {
      "odds_source": "stated",
@@ -12997,14 +13015,23 @@
      "stat_key": "AST",
      "side": "over",
      "line": 5.5,
-     "odds": -262
+     "odds": -262,
+     "actual": 10.0,
+     "result": "win",
+     "final": {
+      "CHI": 100.0,
+      "BOS": 115.0
+     }
     }
    ],
    "legs_total": 4,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 4,
+   "legs_hit": 3,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "AJ Dybantsa Over 19.5 Points (WSH @ TOR)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w17-202020-1230",
@@ -13036,7 +13063,13 @@
      "stat_key": "PTS+REB",
      "side": "over",
      "line": 19.5,
-     "odds": -624
+     "odds": -624,
+     "actual": 22.0,
+     "result": "win",
+     "final": {
+      "DET": 115.0,
+      "NO": 97.0
+     }
     },
     {
      "odds_source": "stated",
@@ -13050,7 +13083,13 @@
      "stat_key": "PTS+REB+AST",
      "side": "over",
      "line": 19.5,
-     "odds": -363
+     "odds": -363,
+     "actual": 14.0,
+     "result": "loss",
+     "final": {
+      "PHX": 123.0,
+      "PHI": 117.0
+     }
     },
     {
      "odds_source": "stated",
@@ -13064,14 +13103,23 @@
      "stat_key": "PTS+REB",
      "side": "over",
      "line": 19.5,
-     "odds": -267
+     "odds": -267,
+     "actual": 22.0,
+     "result": "win",
+     "final": {
+      "GS": 106.0,
+      "HOU": 105.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 2,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "VJ Edgecombe 20+ Pts+Reb+Ast (PHI @ PHX)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w17-inc-0103",
@@ -13279,10 +13327,10 @@
   "parlay": {
    "overall": {
     "w": 16,
-    "l": 73,
+    "l": 75,
     "p": 0,
-    "units": -32.16,
-    "units_n": 89
+    "units": -34.16,
+    "units_n": 91
    },
    "nfl": {
     "w": 12,
@@ -13300,10 +13348,10 @@
    },
    "nba": {
     "w": 4,
-    "l": 23,
+    "l": 25,
     "p": 0,
-    "units": -12.21,
-    "units_n": 27
+    "units": -14.21,
+    "units_n": 29
    },
    "ncaaf": {
     "w": 0,
@@ -13350,10 +13398,10 @@
   },
   "full_season": {
    "w": 43,
-   "l": 85,
+   "l": 87,
    "p": 1,
-   "units": -29.08,
-   "units_n": 129
+   "units": -31.08,
+   "units_n": 131
   },
   "categories": {
    "best": {
@@ -13365,20 +13413,20 @@
    },
    "parlays": {
     "w": 16,
-    "l": 73,
+    "l": 75,
     "p": 0,
-    "units": -32.16,
-    "units_n": 89
+    "units": -34.16,
+    "units_n": 91
    }
   },
   "parlay_legs": {
-   "w": 281,
-   "l": 123,
+   "w": 286,
+   "l": 125,
    "p": 1,
-   "units": 2.67,
-   "units_n": 405
+   "units": 2.62,
+   "units_n": 412
   },
-  "pending": 6,
+  "pending": 4,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
