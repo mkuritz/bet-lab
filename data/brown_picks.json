@@ -13234,7 +13234,13 @@
      "stat_key": "YDS",
      "side": "over",
      "line": 39.5,
-     "odds": -207
+     "odds": -207,
+     "actual": 26.0,
+     "result": "loss",
+     "final": {
+      "CIN": 37.0,
+      "BAL": 30.0
+     }
     },
     {
      "odds_source": "stated",
@@ -13248,7 +13254,13 @@
      "stat_key": "YDS",
      "side": "over",
      "line": 29.5,
-     "odds": -234
+     "odds": -234,
+     "actual": 37.0,
+     "result": "win",
+     "final": {
+      "CIN": 37.0,
+      "BAL": 30.0
+     }
     },
     {
      "odds_source": "stated",
@@ -13262,7 +13274,13 @@
      "stat_key": "TD",
      "side": "over",
      "line": 0.5,
-     "odds": -120
+     "odds": -120,
+     "actual": 0.0,
+     "result": "loss",
+     "final": {
+      "CIN": 37.0,
+      "BAL": 30.0
+     }
     },
     {
      "odds_source": "stated",
@@ -13276,14 +13294,24 @@
      "stat_key": "REC",
      "side": "over",
      "line": 2.5,
-     "odds": -185
+     "odds": -185,
+     "actual": 5.0,
+     "result": "win",
+     "final": {
+      "CIN": 37.0,
+      "BAL": 30.0
+     }
     }
    ],
    "legs_total": 4,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 4,
+   "legs_hit": 2,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [
+    "Ja'Kobi Lane 40+ Receiving Yards (BAL @ CIN)",
+    "Tee Higgins Anytime TD (BAL @ CIN)"
+   ],
+   "result": "loss"
   },
   {
    "id": "cb-w17-nyelotto-1231",
@@ -13681,7 +13709,13 @@
      "stat_key": "REC",
      "side": "over",
      "line": 5.5,
-     "odds": -301
+     "odds": -301,
+     "actual": 12.0,
+     "result": "win",
+     "final": {
+      "CIN": 37.0,
+      "BAL": 30.0
+     }
     },
     {
      "desc": "Justice Hill 2+ Receptions (BAL @ CIN)",
@@ -13694,7 +13728,13 @@
      "stat_key": "REC",
      "side": "over",
      "line": 1.5,
-     "odds": -554
+     "odds": -554,
+     "actual": 6.0,
+     "result": "win",
+     "final": {
+      "CIN": 37.0,
+      "BAL": 30.0
+     }
     },
     {
      "desc": "Jacoby Brissett 225+ Passing Yards (BAL @ CIN)",
@@ -13707,14 +13747,21 @@
      "stat_key": "YDS",
      "side": "over",
      "line": 224.5,
-     "odds": -444
+     "odds": -444,
+     "actual": 328.0,
+     "result": "win",
+     "final": {
+      "CIN": 37.0,
+      "BAL": 30.0
+     }
     }
    ],
    "legs_total": 3,
-   "legs_graded": 0,
-   "legs_hit": 0,
+   "legs_graded": 3,
+   "legs_hit": 3,
    "legs_push": 0,
-   "sunk_by": []
+   "sunk_by": [],
+   "result": "win"
   }
  ],
  "record": {
@@ -13757,18 +13804,18 @@
   },
   "parlay": {
    "overall": {
-    "w": 16,
-    "l": 77,
+    "w": 17,
+    "l": 78,
     "p": 0,
-    "units": -36.16,
-    "units_n": 93
+    "units": -35.59,
+    "units_n": 95
    },
    "nfl": {
-    "w": 12,
-    "l": 48,
+    "w": 13,
+    "l": 49,
     "p": 0,
-    "units": -17.95,
-    "units_n": 60
+    "units": -17.38,
+    "units_n": 62
    },
    "mlb": {
     "w": 0,
@@ -13828,11 +13875,11 @@
    "units_n": 0
   },
   "full_season": {
-   "w": 43,
-   "l": 89,
+   "w": 44,
+   "l": 90,
    "p": 1,
-   "units": -33.08,
-   "units_n": 133
+   "units": -32.51,
+   "units_n": 135
   },
   "categories": {
    "best": {
@@ -13843,21 +13890,21 @@
     "units_n": 40
    },
    "parlays": {
-    "w": 16,
-    "l": 77,
+    "w": 17,
+    "l": 78,
     "p": 0,
-    "units": -36.16,
-    "units_n": 93
+    "units": -35.59,
+    "units_n": 95
    }
   },
   "parlay_legs": {
-   "w": 292,
-   "l": 131,
+   "w": 297,
+   "l": 133,
    "p": 1,
-   "units": -1.63,
-   "units_n": 424
+   "units": -1.92,
+   "units_n": 431
   },
-  "pending": 5,
+  "pending": 3,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
