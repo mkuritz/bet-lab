@@ -7,6 +7,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏀</text></svg>">
 <meta name="theme-color" content="#0b0f17">
 <style>
+#cbb-full-slate-out[hidden]{display:none!important}
 :root{--bg:#0b0f17;--panel:#121826;--panel2:#182135;--line:#243049;--txt:#e6ebf5;--mut:#8b97b0;--acc:#53e3a6;--acc2:#3fa9ff;--warn:#ffb020;--bad:#ff5d6c}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
@@ -87,6 +88,7 @@ tr:hover td{background:var(--panel2)}
     <button type="button" data-tab="teams">🏀 365-Team Efficiency &amp; Tempo Explorer</button>
   </div>
 
+  <div id="cbb-full-slate-out" hidden></div>
   <div id="cbb-hub-out"></div>
 
   <details id="cbb-accuracy" style="margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 14px">
@@ -119,6 +121,7 @@ tr:hover td{background:var(--panel2)}
 
 <script src="https://sportslabshq.com/sl/sl-sports.js?v=2"></script>
 <script src="nav.js?v=nc7"></script>
+<script src="cbb-full-slate.js?v=20270101-1"></script>
 <script>
 (function(){"use strict";
 const E=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -276,8 +279,36 @@ function ctlBar(extraHtml){
   </div>`;
 }
 
+let FS_SNAP=null,FS_RATINGS=null,FS_DAY="",FS_STARTED=false;
+function renderFullSlate(){
+  const el=document.getElementById("cbb-full-slate-out");
+  if(!el||!D||!window.CBBFullSlate)return;
+  const FSL=CBBFullSlate;
+  if(!FS_STARTED){
+    FS_STARTED=true;
+    FSL.listen(renderFullSlate);
+    Promise.all([
+      FSL.get("https://cbblab.sportslabshq.com/data/schedule_snapshot.json"),
+      FSL.get("https://cbblab.sportslabshq.com/data/display_ratings.json")
+    ]).then(([snapshot,ratings])=>{FS_SNAP=snapshot;FS_RATINGS=ratings;renderFullSlate();});
+  }
+  const now=new Date(),extra=FSL.fallback(D,FS_SNAP,now),windowDays=FSL.windowDays(now);
+  const extraDays=Object.keys(extra);
+  // The added daily slate appears only around a day without featured games.
+  // Other hub tabs keep their existing views.
+  if(!extraDays.length||TAB!=="upsets"){el.hidden=true;el.replaceChildren();return;}
+  const dates=[...new Set(extraDays.concat((D.games||[]).map(g=>FSL.day(g.start)).filter(k=>windowDays.includes(k))))].sort();
+  if(!FS_DAY||!dates.includes(FS_DAY))FS_DAY=FSL.nearest(dates,FSL.day(now));
+  el.hidden=false;
+  const full=!!extra[FS_DAY];
+  el.dataset.day=FS_DAY;
+  FSL.render(el,{data:D,snapshot:FS_SNAP,ratings:FS_RATINGS,betlab:true,day:FS_DAY,dates:dates,full:full,
+    games:full?extra[FS_DAY]:(D.games||[]).filter(g=>FSL.day(g.start)===FS_DAY),
+    onDay:function(v){FS_DAY=v;renderFullSlate();}});
+}
 function render(){
   if(!D)return;
+  renderFullSlate();
   document.querySelectorAll("#cbb-tabs button").forEach(b=>b.classList.toggle("on",b.dataset.tab===TAB));
   const out=document.getElementById("cbb-hub-out");
   const q=F.q.toLowerCase().trim();
