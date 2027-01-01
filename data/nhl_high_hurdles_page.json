@@ -1,1 +1,4939 @@
-{"updated":"2027-01-01T00:06:34+00:00","slate":"2026-12-31","players":[{"id":"8480069-p2","aid":"8480069","player":"Cale Makar","pos":"D","team":"COL","opp":"UTA","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.3657,"fair":173,"book":265,"book_letter":"Book A","edge":0.335,"grade":"A","start":"2026-12-31T23:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-05","o":"NYR","at":"@","v":0},{"d":"2026-12-07","o":"NYI","at":"@","v":1},{"d":"2026-12-08","o":"STL","at":"@","v":1},{"d":"2026-12-12","o":"WSH","at":"vs","v":0},{"d":"2026-12-14","o":"UTA","at":"vs","v":1},{"d":"2026-12-16","o":"NYI","at":"vs","v":3},{"d":"2026-12-18","o":"CAR","at":"vs","v":1},{"d":"2026-12-20","o":"SEA","at":"vs","v":3},{"d":"2026-12-27","o":"ANA","at":"@","v":1},{"d":"2026-12-29","o":"STL","at":"vs","v":1}],"rates":{"season":0.353,"season_n":34,"l10":0.2,"l40":0.35,"last_season":0.24,"last_season_n":75,"near":0.325,"ceiling_pct":0.675},"trend":"down","vs_opp":{"games":5,"hits":0,"avg":0.8},"usage":{"toi_l10":26.51,"pp_pts_pg":0.42,"shots_pg":2.95,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":0.54,"goals_rank":13,"shots_pg":7.0,"shots_rank":25,"of":32,"group":"defensemen"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Karel Vejmelka","sv":0.8915,"l10_sv":0.897,"l10_gsax":1.2,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":9,"ga":14}},"parts":{"opp_factor":1.045,"goalie_factor":1.023},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Cale Makar has two or more points in 35% of 34 games this season and 20% of his last 10 (24% last season). He reached 1+ point (one short of the line or better) in 68% of his last 40, on 26.5 minutes a night over the last 10 and 3.0 shots a game, with a spot on power-play unit 1. UTA allows 0.54 goals a game to defensemen (#13 of 32, 1 = most). Projected goalie Karel Vejmelka is at a 0.897 save rate over his last 10.","check":"ok"},{"id":"8477492-p2","aid":"8477492","player":"Nathan MacKinnon","pos":"C","team":"COL","opp":"UTA","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.3557,"fair":181,"book":160,"book_letter":"Book A","edge":-0.075,"grade":"A","start":"2026-12-31T23:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-10-31","o":"CGY","at":"vs","v":2},{"d":"2026-11-02","o":"CHI","at":"@","v":1},{"d":"2026-11-03","o":"CBJ","at":"@","v":2},{"d":"2026-11-05","o":"NSH","at":"vs","v":0},{"d":"2026-11-07","o":"DET","at":"vs","v":3},{"d":"2026-11-10","o":"TOR","at":"@","v":0},{"d":"2026-11-12","o":"OTT","at":"@","v":0},{"d":"2026-12-20","o":"SEA","at":"vs","v":2},{"d":"2026-12-27","o":"ANA","at":"@","v":2},{"d":"2026-12-29","o":"STL","at":"vs","v":2}],"rates":{"season":0.565,"season_n":23,"l10":0.6,"l40":0.425,"last_season":0.487,"last_season_n":80,"near":0.275,"ceiling_pct":0.7},"trend":"flat","vs_opp":{"games":3,"hits":0,"avg":0.33},"usage":{"toi_l10":19.73,"pp_pts_pg":0.38,"shots_pg":3.75,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.71,"goals_rank":11,"shots_pg":18.1,"shots_rank":26,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Karel Vejmelka","sv":0.8915,"l10_sv":0.897,"l10_gsax":1.2,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":9,"ga":14}},"parts":{"opp_factor":1.045,"goalie_factor":1.023},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Nathan MacKinnon has two or more points in 57% of 23 games this season and 60% of his last 10 (49% last season). He reached 1+ point (one short of the line or better) in 70% of his last 40, on 19.7 minutes a night over the last 10 and 3.8 shots a game, with a spot on power-play unit 1. UTA allows 2.71 goals a game to forwards (#11 of 32, 1 = most). Projected goalie Karel Vejmelka is at a 0.897 save rate over his last 10.","check":"pending"},{"id":"8478427-p2","aid":"8478427","player":"Sebastian Aho","pos":"C","team":"CAR","opp":"DET","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.3086,"fair":224,"book":175,"book_letter":"Book A","edge":-0.151,"grade":"A","start":"2026-12-31T19:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-08","o":"NYR","at":"vs","v":3},{"d":"2026-12-11","o":"NYI","at":"vs","v":2},{"d":"2026-12-13","o":"BOS","at":"vs","v":1},{"d":"2026-12-15","o":"CBJ","at":"@","v":1},{"d":"2026-12-17","o":"UTA","at":"@","v":0},{"d":"2026-12-18","o":"COL","at":"@","v":2},{"d":"2026-12-21","o":"VGK","at":"@","v":1},{"d":"2026-12-26","o":"PIT","at":"vs","v":1},{"d":"2026-12-28","o":"TB","at":"vs","v":1},{"d":"2026-12-29","o":"PIT","at":"@","v":2}],"rates":{"season":0.41,"season_n":39,"l10":0.4,"l40":0.4,"last_season":0.266,"last_season_n":79,"near":0.4,"ceiling_pct":0.8},"trend":"flat","vs_opp":{"games":3,"hits":1,"avg":1.33},"usage":{"toi_l10":18.68,"pp_pts_pg":0.45,"shots_pg":2.9,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.42,"goals_rank":23,"shots_pg":17.6,"shots_rank":29,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"John Gibson","sv":0.8919,"l10_sv":0.859,"l10_gsax":-6.1,"last_start":"2026-12-18","status":"projected starter"},"opp_form":{"games":5,"gf":21,"ga":13}},"parts":{"opp_factor":0.962,"goalie_factor":1.019},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Sebastian Aho has two or more points in 41% of 39 games this season and 40% of his last 10 (27% last season). He reached 1+ point (one short of the line or better) in 80% of his last 40, on 18.7 minutes a night over the last 10 and 2.9 shots a game, with a spot on power-play unit 1. DET allows 2.42 goals a game to forwards (#23 of 32, 1 = most). Projected goalie John Gibson is at a 0.859 save rate over his last 10.","check":"pending"},{"id":"8478398-s5","aid":"8478398","player":"Kyle Connor","pos":"L","team":"WPG","opp":"CGY","home":false,"market":"5+ Shots on Goal","mk":"s5","hurdle":5,"p":0.3006,"fair":233,"book":185,"book_letter":"Book A","edge":-0.143,"grade":"A","start":"2027-01-01T01:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-06","o":"ANA","at":"@","v":4},{"d":"2026-12-08","o":"PHI","at":"vs","v":2},{"d":"2026-12-10","o":"CHI","at":"vs","v":6},{"d":"2026-12-12","o":"MIN","at":"@","v":5},{"d":"2026-12-15","o":"STL","at":"@","v":3},{"d":"2026-12-19","o":"DAL","at":"vs","v":5},{"d":"2026-12-20","o":"DAL","at":"vs","v":2},{"d":"2026-12-22","o":"NSH","at":"@","v":4},{"d":"2026-12-26","o":"MIN","at":"@","v":4},{"d":"2026-12-28","o":"SJ","at":"vs","v":3}],"rates":{"season":0.293,"season_n":41,"l10":0.3,"l40":0.275,"last_season":0.256,"last_season_n":82,"near":0.25,"ceiling_pct":0.525},"trend":"flat","vs_opp":{"games":3,"hits":2,"avg":4.67},"usage":{"toi_l10":22.39,"pp_pts_pg":0.28,"shots_pg":3.85,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-28"}},"matchup":{"allowed":{"goals_pg":3.0,"goals_rank":6,"shots_pg":21.7,"shots_rank":1,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Dustin Wolf","sv":0.893,"l10_sv":0.895,"l10_gsax":0.6,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":13,"ga":15}},"parts":{"opp_factor":1.079,"goalie_factor":1.013},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Kyle Connor has five or more shots on goal in 29% of 41 games this season and 30% of his last 10 (26% last season). He reached 4+ shots on goal (one short of the line or better) in 53% of his last 40, on 22.4 minutes a night over the last 10 and 3.9 shots a game, with a spot on power-play unit 1. CGY allows 21.7 shots a game to forwards (#1 of 32, 1 = most).","check":"pending"},{"id":"8478483-p2","aid":"8478483","player":"Mitch Marner","pos":"R","team":"VGK","opp":"STL","home":true,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2998,"fair":234,"book":160,"book_letter":"Book A","edge":-0.221,"grade":"B","start":"2026-12-31T20:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-08","o":"MTL","at":"@","v":2},{"d":"2026-12-10","o":"OTT","at":"@","v":0},{"d":"2026-12-12","o":"TOR","at":"@","v":0},{"d":"2026-12-16","o":"SJ","at":"vs","v":1},{"d":"2026-12-18","o":"NYI","at":"vs","v":2},{"d":"2026-12-21","o":"CAR","at":"vs","v":2},{"d":"2026-12-22","o":"ANA","at":"@","v":1},{"d":"2026-12-26","o":"SJ","at":"@","v":1},{"d":"2026-12-28","o":"MIN","at":"@","v":1},{"d":"2026-12-29","o":"CHI","at":"@","v":1}],"rates":{"season":0.359,"season_n":39,"l10":0.3,"l40":0.35,"last_season":0.309,"last_season_n":81,"near":0.475,"ceiling_pct":0.825},"trend":"flat","vs_opp":{"games":3,"hits":1,"avg":0.67},"usage":{"toi_l10":21.41,"pp_pts_pg":0.57,"shots_pg":2.48,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.71,"goals_rank":12,"shots_pg":19.8,"shots_rank":15,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Joel Hofer","sv":0.9073,"l10_sv":0.912,"l10_gsax":3.5,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":18,"ga":17}},"parts":{"opp_factor":1.052,"goalie_factor":0.911},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Mitch Marner has two or more points in 36% of 39 games this season and 30% of his last 10 (31% last season). He reached 1+ point (one short of the line or better) in 83% of his last 40, on 21.4 minutes a night over the last 10 and 2.5 shots a game, with a spot on power-play unit 1. STL allows 2.71 goals a game to forwards (#12 of 32, 1 = most). Projected goalie Joel Hofer is at a 0.912 save rate over his last 10.","check":"pending"},{"id":"8482740-p2","aid":"8482740","player":"Wyatt Johnston","pos":"C","team":"DAL","opp":"NYR","home":true,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2908,"fair":244,"book":145,"book_letter":"Book A","edge":-0.287,"grade":"B","start":"2027-01-01T02:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-05","o":"VAN","at":"@","v":3},{"d":"2026-12-09","o":"TOR","at":"vs","v":1},{"d":"2026-12-12","o":"STL","at":"vs","v":3},{"d":"2026-12-15","o":"WSH","at":"vs","v":0},{"d":"2026-12-17","o":"EDM","at":"@","v":0},{"d":"2026-12-19","o":"WPG","at":"@","v":2},{"d":"2026-12-20","o":"WPG","at":"@","v":2},{"d":"2026-12-22","o":"CGY","at":"vs","v":2},{"d":"2026-12-27","o":"MTL","at":"@","v":2},{"d":"2026-12-29","o":"OTT","at":"@","v":2}],"rates":{"season":0.389,"season_n":36,"l10":0.7,"l40":0.375,"last_season":0.293,"last_season_n":82,"near":0.35,"ceiling_pct":0.725},"trend":"up","vs_opp":{"games":2,"hits":0,"avg":1.0},"usage":{"toi_l10":19.67,"pp_pts_pg":0.38,"shots_pg":3.1,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.27,"goals_rank":28,"shots_pg":18.4,"shots_rank":23,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Dylan Garand","sv":0.8971,"l10_sv":0.89,"l10_gsax":-0.9,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":16,"ga":17}},"parts":{"opp_factor":0.983,"goalie_factor":0.988},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Wyatt Johnston has two or more points in 39% of 36 games this season and 70% of his last 10 (29% last season). He reached 1+ point (one short of the line or better) in 73% of his last 40, on 19.7 minutes a night over the last 10 and 3.1 shots a game, with a spot on power-play unit 1. NYR allows 2.27 goals a game to forwards (#28 of 32, 1 = most). Projected goalie Dylan Garand is at a 0.890 save rate over his last 10.","check":"pending"},{"id":"8478403-p2","aid":"8478403","player":"Jack Eichel","pos":"C","team":"VGK","opp":"STL","home":true,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2838,"fair":252,"book":140,"book_letter":"Book A","edge":-0.319,"grade":"B","start":"2026-12-31T20:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-08","o":"MTL","at":"@","v":2},{"d":"2026-12-10","o":"OTT","at":"@","v":0},{"d":"2026-12-12","o":"TOR","at":"@","v":1},{"d":"2026-12-16","o":"SJ","at":"vs","v":0},{"d":"2026-12-18","o":"NYI","at":"vs","v":1},{"d":"2026-12-21","o":"CAR","at":"vs","v":1},{"d":"2026-12-22","o":"ANA","at":"@","v":0},{"d":"2026-12-26","o":"SJ","at":"@","v":1},{"d":"2026-12-28","o":"MIN","at":"@","v":1},{"d":"2026-12-29","o":"CHI","at":"@","v":1}],"rates":{"season":0.293,"season_n":41,"l10":0.1,"l40":0.275,"last_season":0.365,"last_season_n":74,"near":0.45,"ceiling_pct":0.725},"trend":"down","vs_opp":{"games":4,"hits":0,"avg":0.75},"usage":{"toi_l10":22.06,"pp_pts_pg":0.53,"shots_pg":2.83,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.71,"goals_rank":12,"shots_pg":19.8,"shots_rank":15,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Joel Hofer","sv":0.9073,"l10_sv":0.912,"l10_gsax":3.5,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":18,"ga":17}},"parts":{"opp_factor":1.052,"goalie_factor":0.911},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Jack Eichel has two or more points in 29% of 41 games this season and 10% of his last 10 (37% last season). He reached 1+ point (one short of the line or better) in 73% of his last 40, on 22.1 minutes a night over the last 10 and 2.8 shots a game, with a spot on power-play unit 1. STL allows 2.71 goals a game to forwards (#12 of 32, 1 = most). Projected goalie Joel Hofer is at a 0.912 save rate over his last 10.","check":"pending"},{"id":"8478398-p2","aid":"8478398","player":"Kyle Connor","pos":"L","team":"WPG","opp":"CGY","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2828,"fair":254,"book":155,"book_letter":"Book A","edge":-0.279,"grade":"B","start":"2027-01-01T01:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-06","o":"ANA","at":"@","v":0},{"d":"2026-12-08","o":"PHI","at":"vs","v":1},{"d":"2026-12-10","o":"CHI","at":"vs","v":3},{"d":"2026-12-12","o":"MIN","at":"@","v":1},{"d":"2026-12-15","o":"STL","at":"@","v":0},{"d":"2026-12-19","o":"DAL","at":"vs","v":1},{"d":"2026-12-20","o":"DAL","at":"vs","v":1},{"d":"2026-12-22","o":"NSH","at":"@","v":1},{"d":"2026-12-26","o":"MIN","at":"@","v":1},{"d":"2026-12-28","o":"SJ","at":"vs","v":0}],"rates":{"season":0.39,"season_n":41,"l10":0.1,"l40":0.375,"last_season":0.329,"last_season_n":82,"near":0.275,"ceiling_pct":0.65},"trend":"down","vs_opp":{"games":3,"hits":1,"avg":1.33},"usage":{"toi_l10":22.39,"pp_pts_pg":0.28,"shots_pg":3.85,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-28"}},"matchup":{"allowed":{"goals_pg":3.0,"goals_rank":6,"shots_pg":21.7,"shots_rank":1,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Dustin Wolf","sv":0.893,"l10_sv":0.895,"l10_gsax":0.6,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":13,"ga":15}},"parts":{"opp_factor":1.11,"goalie_factor":1.013},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Kyle Connor has two or more points in 39% of 41 games this season and 10% of his last 10 (33% last season). He reached 1+ point (one short of the line or better) in 65% of his last 40, on 22.4 minutes a night over the last 10 and 3.9 shots a game, with a spot on power-play unit 1. CGY allows 3.0 goals a game to forwards (#6 of 32, 1 = most). Projected goalie Dustin Wolf is at a 0.895 save rate over his last 10.","check":"pending"},{"id":"8476460-p2","aid":"8476460","player":"Mark Scheifele","pos":"C","team":"WPG","opp":"CGY","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2811,"fair":256,"book":165,"book_letter":"Book A","edge":-0.255,"grade":"B","start":"2027-01-01T01:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-06","o":"ANA","at":"@","v":1},{"d":"2026-12-08","o":"PHI","at":"vs","v":2},{"d":"2026-12-10","o":"CHI","at":"vs","v":1},{"d":"2026-12-12","o":"MIN","at":"@","v":1},{"d":"2026-12-15","o":"STL","at":"@","v":0},{"d":"2026-12-19","o":"DAL","at":"vs","v":0},{"d":"2026-12-20","o":"DAL","at":"vs","v":1},{"d":"2026-12-22","o":"NSH","at":"@","v":1},{"d":"2026-12-26","o":"MIN","at":"@","v":0},{"d":"2026-12-28","o":"SJ","at":"vs","v":0}],"rates":{"season":0.268,"season_n":41,"l10":0.1,"l40":0.275,"last_season":0.427,"last_season_n":82,"near":0.375,"ceiling_pct":0.65},"trend":"down","vs_opp":{"games":3,"hits":1,"avg":1.33},"usage":{"toi_l10":21.66,"pp_pts_pg":0.35,"shots_pg":2.17,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-28"}},"matchup":{"allowed":{"goals_pg":3.0,"goals_rank":6,"shots_pg":21.7,"shots_rank":1,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Dustin Wolf","sv":0.893,"l10_sv":0.895,"l10_gsax":0.6,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":13,"ga":15}},"parts":{"opp_factor":1.11,"goalie_factor":1.013},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Mark Scheifele has two or more points in 27% of 41 games this season and 10% of his last 10 (43% last season). He reached 1+ point (one short of the line or better) in 65% of his last 40, on 21.7 minutes a night over the last 10 and 2.2 shots a game, with a spot on power-play unit 1. CGY allows 3.0 goals a game to forwards (#6 of 32, 1 = most). Projected goalie Dustin Wolf is at a 0.895 save rate over his last 10.","check":"pending"},{"id":"8480039-p2","aid":"8480039","player":"Martin Necas","pos":"C","team":"COL","opp":"UTA","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2726,"fair":267,"book":255,"book_letter":"Book A","edge":-0.032,"grade":"B","start":"2026-12-31T23:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-05","o":"NYR","at":"@","v":1},{"d":"2026-12-07","o":"NYI","at":"@","v":0},{"d":"2026-12-08","o":"STL","at":"@","v":1},{"d":"2026-12-12","o":"WSH","at":"vs","v":0},{"d":"2026-12-14","o":"UTA","at":"vs","v":0},{"d":"2026-12-16","o":"NYI","at":"vs","v":2},{"d":"2026-12-18","o":"CAR","at":"vs","v":0},{"d":"2026-12-20","o":"SEA","at":"vs","v":0},{"d":"2026-12-27","o":"ANA","at":"@","v":1},{"d":"2026-12-29","o":"STL","at":"vs","v":2}],"rates":{"season":0.324,"season_n":34,"l10":0.2,"l40":0.3,"last_season":0.397,"last_season_n":78,"near":0.275,"ceiling_pct":0.575},"trend":"down","vs_opp":{"games":6,"hits":1,"avg":0.67},"usage":{"toi_l10":20.42,"pp_pts_pg":0.33,"shots_pg":2.5,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.71,"goals_rank":11,"shots_pg":18.1,"shots_rank":26,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Karel Vejmelka","sv":0.8915,"l10_sv":0.897,"l10_gsax":1.2,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":9,"ga":14}},"parts":{"opp_factor":1.045,"goalie_factor":1.023},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Martin Necas has two or more points in 32% of 34 games this season and 20% of his last 10 (40% last season). He reached 1+ point (one short of the line or better) in 58% of his last 40, on 20.4 minutes a night over the last 10 and 2.5 shots a game, with a spot on power-play unit 1. UTA allows 2.71 goals a game to forwards (#11 of 32, 1 = most). Projected goalie Karel Vejmelka is at a 0.897 save rate over his last 10.","check":"pending"},{"id":"8482116-p2","aid":"8482116","player":"Tim St\u00fctzle","pos":"C","team":"OTT","opp":"PIT","home":true,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.271,"fair":269,"book":155,"book_letter":"Book A","edge":-0.309,"grade":"B","start":"2026-12-31T19:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-05","o":"TB","at":"vs","v":2},{"d":"2026-12-06","o":"MTL","at":"@","v":1},{"d":"2026-12-08","o":"ANA","at":"vs","v":2},{"d":"2026-12-10","o":"VGK","at":"vs","v":0},{"d":"2026-12-12","o":"EDM","at":"vs","v":0},{"d":"2026-12-14","o":"BUF","at":"vs","v":2},{"d":"2026-12-18","o":"CHI","at":"vs","v":0},{"d":"2026-12-20","o":"CHI","at":"@","v":2},{"d":"2026-12-27","o":"NYI","at":"@","v":0},{"d":"2026-12-29","o":"DAL","at":"vs","v":1}],"rates":{"season":0.35,"season_n":40,"l10":0.4,"l40":0.35,"last_season":0.3,"last_season_n":80,"near":0.325,"ceiling_pct":0.675},"trend":"flat","vs_opp":{"games":4,"hits":2,"avg":1.5},"usage":{"toi_l10":19.93,"pp_pts_pg":0.23,"shots_pg":2.25,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":3.05,"goals_rank":4,"shots_pg":19.8,"shots_rank":14,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Arturs Silovs","sv":0.8842,"l10_sv":0.877,"l10_gsax":-2.9,"last_start":"2026-12-26","status":"projected starter"},"opp_form":{"games":5,"gf":16,"ga":26}},"parts":{"opp_factor":1.142,"goalie_factor":1.069},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Tim St\u00fctzle has two or more points in 35% of 40 games this season and 40% of his last 10 (30% last season). He reached 1+ point (one short of the line or better) in 68% of his last 40, on 19.9 minutes a night over the last 10 and 2.3 shots a game, with a spot on power-play unit 1. PIT allows 3.05 goals a game to forwards (#4 of 32, 1 = most). Projected goalie Arturs Silovs is at a 0.877 save rate over his last 10.","check":"pending"},{"id":"8475913-p2","aid":"8475913","player":"Mark Stone","pos":"R","team":"VGK","opp":"STL","home":true,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2529,"fair":295,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T20:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-08","o":"MTL","at":"@","v":3},{"d":"2026-12-10","o":"OTT","at":"@","v":1},{"d":"2026-12-12","o":"TOR","at":"@","v":2},{"d":"2026-12-16","o":"SJ","at":"vs","v":1},{"d":"2026-12-18","o":"NYI","at":"vs","v":0},{"d":"2026-12-21","o":"CAR","at":"vs","v":1},{"d":"2026-12-22","o":"ANA","at":"@","v":0},{"d":"2026-12-26","o":"SJ","at":"@","v":0},{"d":"2026-12-28","o":"MIN","at":"@","v":2},{"d":"2026-12-29","o":"CHI","at":"@","v":1}],"rates":{"season":0.189,"season_n":37,"l10":0.3,"l40":0.2,"last_season":0.35,"last_season_n":60,"near":0.45,"ceiling_pct":0.65},"trend":"up","vs_opp":{"games":3,"hits":0,"avg":0.67},"usage":{"toi_l10":19.79,"pp_pts_pg":0.5,"shots_pg":1.75,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.71,"goals_rank":12,"shots_pg":19.8,"shots_rank":15,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Joel Hofer","sv":0.9073,"l10_sv":0.912,"l10_gsax":3.5,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":18,"ga":17}},"parts":{"opp_factor":1.052,"goalie_factor":0.911},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Mark Stone has two or more points in 19% of 37 games this season and 30% of his last 10 (35% last season). He reached 1+ point (one short of the line or better) in 65% of his last 40, on 19.8 minutes a night over the last 10 and 1.8 shots a game, with a spot on power-play unit 1. STL allows 2.71 goals a game to forwards (#12 of 32, 1 = most). Projected goalie Joel Hofer is at a 0.912 save rate over his last 10.","check":"pending"},{"id":"8480018-p2","aid":"8480018","player":"Nick Suzuki","pos":"C","team":"MTL","opp":"TB","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2491,"fair":301,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T19:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-08","o":"VGK","at":"vs","v":2},{"d":"2026-12-10","o":"ANA","at":"vs","v":2},{"d":"2026-12-12","o":"CBJ","at":"@","v":2},{"d":"2026-12-14","o":"EDM","at":"vs","v":1},{"d":"2026-12-18","o":"BUF","at":"@","v":2},{"d":"2026-12-19","o":"MIN","at":"@","v":2},{"d":"2026-12-22","o":"CBJ","at":"@","v":0},{"d":"2026-12-26","o":"TOR","at":"vs","v":2},{"d":"2026-12-27","o":"DAL","at":"vs","v":0},{"d":"2026-12-29","o":"CBJ","at":"vs","v":1}],"rates":{"season":0.343,"season_n":35,"l10":0.6,"l40":0.35,"last_season":0.354,"last_season_n":82,"near":0.325,"ceiling_pct":0.675},"trend":"up","vs_opp":{"games":5,"hits":1,"avg":0.8},"usage":{"toi_l10":20.19,"pp_pts_pg":0.33,"shots_pg":2.33,"pp_unit":{"unit":1,"conf":"Medium","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.42,"goals_rank":22,"shots_pg":17.9,"shots_rank":27,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Andrei Vasilevskiy","sv":0.905,"l10_sv":0.899,"l10_gsax":0.4,"last_start":"2026-12-28","status":"projected starter"},"opp_form":{"games":5,"gf":8,"ga":19}},"parts":{"opp_factor":0.969,"goalie_factor":0.928},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Nick Suzuki has two or more points in 34% of 35 games this season and 60% of his last 10 (35% last season). He reached 1+ point (one short of the line or better) in 68% of his last 40, on 20.2 minutes a night over the last 10 and 2.3 shots a game, with a spot on power-play unit 1. TB allows 2.42 goals a game to forwards (#22 of 32, 1 = most). Projected goalie Andrei Vasilevskiy is at a 0.899 save rate over his last 10.","check":"pending"},{"id":"8480023-p2","aid":"8480023","player":"Robert Thomas","pos":"C","team":"STL","opp":"VGK","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2487,"fair":302,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T20:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-06","o":"NSH","at":"vs","v":2},{"d":"2026-12-08","o":"COL","at":"vs","v":3},{"d":"2026-12-10","o":"UTA","at":"@","v":0},{"d":"2026-12-13","o":"TB","at":"vs","v":1},{"d":"2026-12-17","o":"BOS","at":"@","v":1},{"d":"2026-12-19","o":"WSH","at":"@","v":2},{"d":"2026-12-21","o":"FLA","at":"@","v":2},{"d":"2026-12-22","o":"TB","at":"@","v":0},{"d":"2026-12-27","o":"NYR","at":"vs","v":0},{"d":"2026-12-29","o":"COL","at":"@","v":1}],"rates":{"season":0.308,"season_n":39,"l10":0.4,"l40":0.325,"last_season":0.281,"last_season_n":64,"near":0.3,"ceiling_pct":0.625},"trend":"up","vs_opp":{"games":4,"hits":1,"avg":1.0},"usage":{"toi_l10":17.93,"pp_pts_pg":0.25,"shots_pg":1.4,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.49,"goals_rank":20,"shots_pg":18.5,"shots_rank":22,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Adin Hill","sv":0.8903,"l10_sv":0.901,"l10_gsax":2.0,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":14,"ga":13}},"parts":{"opp_factor":0.934,"goalie_factor":1.026},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Robert Thomas has two or more points in 31% of 39 games this season and 40% of his last 10 (28% last season). He reached 1+ point (one short of the line or better) in 63% of his last 40, on 17.9 minutes a night over the last 10 and 1.4 shots a game, with a spot on power-play unit 1. VGK allows 2.49 goals a game to forwards (#20 of 32, 1 = most). Projected goalie Adin Hill is at a 0.901 save rate over his last 10.","check":"pending"},{"id":"8483431-p2","aid":"8483431","player":"Logan Cooley","pos":"C","team":"UTA","opp":"COL","home":true,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2455,"fair":307,"book":240,"book_letter":"Book A","edge":-0.165,"grade":"B","start":"2026-12-31T23:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-03","o":"VGK","at":"@","v":1},{"d":"2026-12-05","o":"LA","at":"@","v":0},{"d":"2026-12-10","o":"STL","at":"vs","v":3},{"d":"2026-12-12","o":"CHI","at":"@","v":1},{"d":"2026-12-14","o":"COL","at":"@","v":1},{"d":"2026-12-15","o":"NYI","at":"vs","v":0},{"d":"2026-12-17","o":"CAR","at":"vs","v":1},{"d":"2026-12-21","o":"VAN","at":"@","v":1},{"d":"2026-12-26","o":"LA","at":"@","v":0},{"d":"2026-12-29","o":"NJ","at":"vs","v":2}],"rates":{"season":0.306,"season_n":36,"l10":0.2,"l40":0.3,"last_season":0.167,"last_season_n":54,"near":0.375,"ceiling_pct":0.675},"trend":"down","vs_opp":{"games":5,"hits":0,"avg":0.6},"usage":{"toi_l10":18.55,"pp_pts_pg":0.45,"shots_pg":1.9,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.29,"goals_rank":27,"shots_pg":19.2,"shots_rank":18,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Scott Wedgewood","sv":0.9038,"l10_sv":0.893,"l10_gsax":-0.8,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":21,"ga":18}},"parts":{"opp_factor":0.924,"goalie_factor":0.944},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Logan Cooley has two or more points in 31% of 36 games this season and 20% of his last 10 (17% last season). He reached 1+ point (one short of the line or better) in 68% of his last 40, on 18.6 minutes a night over the last 10 and 1.9 shots a game, with a spot on power-play unit 1. COL allows 2.29 goals a game to forwards (#27 of 32, 1 = most). Projected goalie Scott Wedgewood is at a 0.893 save rate over his last 10.","check":"pending"},{"id":"8482109-p2","aid":"8482109","player":"Alexis Lafreni\u00e8re","pos":"L","team":"NYR","opp":"DAL","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2433,"fair":311,"book":400,"book_letter":"Book A","edge":0.216,"grade":"A","start":"2027-01-01T02:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-08","o":"CAR","at":"@","v":0},{"d":"2026-12-11","o":"DET","at":"@","v":2},{"d":"2026-12-13","o":"CBJ","at":"vs","v":1},{"d":"2026-12-15","o":"NJ","at":"@","v":2},{"d":"2026-12-16","o":"PHI","at":"@","v":2},{"d":"2026-12-18","o":"NSH","at":"vs","v":1},{"d":"2026-12-20","o":"NYI","at":"@","v":2},{"d":"2026-12-22","o":"NJ","at":"vs","v":1},{"d":"2026-12-27","o":"STL","at":"@","v":2},{"d":"2026-12-29","o":"DET","at":"vs","v":1}],"rates":{"season":0.325,"season_n":40,"l10":0.5,"l40":0.325,"last_season":0.195,"last_season_n":82,"near":0.25,"ceiling_pct":0.575},"trend":"up","vs_opp":{"games":2,"hits":0,"avg":0.0},"usage":{"toi_l10":19.3,"pp_pts_pg":0.38,"shots_pg":2.33,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.34,"goals_rank":25,"shots_pg":16.9,"shots_rank":30,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Jake Oettinger","sv":0.9011,"l10_sv":0.894,"l10_gsax":-0.3,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":16,"ga":17}},"parts":{"opp_factor":0.888,"goalie_factor":0.956},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Alexis Lafreni\u00e8re has two or more points in 33% of 40 games this season and 50% of his last 10 (20% last season). He reached 1+ point (one short of the line or better) in 58% of his last 40, on 19.3 minutes a night over the last 10 and 2.3 shots a game, with a spot on power-play unit 1. DAL allows 2.34 goals a game to forwards (#25 of 32, 1 = most). Projected goalie Jake Oettinger is at a 0.894 save rate over his last 10.","check":"ok"},{"id":"8484873-p2","aid":"8484873","player":"Cole Hutson","pos":"D","team":"WSH","opp":"CBJ","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2427,"fair":312,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T19:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-07","o":"VAN","at":"@","v":2},{"d":"2026-12-10","o":"SEA","at":"@","v":2},{"d":"2026-12-12","o":"COL","at":"@","v":1},{"d":"2026-12-15","o":"DAL","at":"@","v":1},{"d":"2026-12-17","o":"DET","at":"vs","v":0},{"d":"2026-12-19","o":"STL","at":"vs","v":1},{"d":"2026-12-21","o":"TOR","at":"@","v":0},{"d":"2026-12-26","o":"CBJ","at":"vs","v":1},{"d":"2026-12-28","o":"EDM","at":"vs","v":0},{"d":"2026-12-30","o":"NYI","at":"@","v":1}],"rates":{"season":0.216,"season_n":37,"l10":0.2,"l40":0.225,"last_season":0.143,"last_season_n":14,"near":0.4,"ceiling_pct":0.625},"trend":"flat","vs_opp":{"games":2,"hits":0,"avg":0.5},"usage":{"toi_l10":19.93,"pp_pts_pg":0.42,"shots_pg":2.33,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-30"}},"matchup":{"allowed":{"goals_pg":0.56,"goals_rank":8,"shots_pg":8.9,"shots_rank":2,"of":32,"group":"defensemen"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Jet Greaves","sv":0.8981,"l10_sv":0.897,"l10_gsax":0.6,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":19,"ga":19}},"parts":{"opp_factor":1.062,"goalie_factor":0.977},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Cole Hutson has two or more points in 22% of 37 games this season and 20% of his last 10 (14% last season). He reached 1+ point (one short of the line or better) in 63% of his last 40, on 19.9 minutes a night over the last 10 and 2.3 shots a game, with a spot on power-play unit 1. CBJ allows 0.56 goals a game to defensemen (#8 of 32, 1 = most). Projected goalie Jet Greaves is at a 0.897 save rate over his last 10.","check":"pending"},{"id":"8477492-s5","aid":"8477492","player":"Nathan MacKinnon","pos":"C","team":"COL","opp":"UTA","home":false,"market":"5+ Shots on Goal","mk":"s5","hurdle":5,"p":0.2423,"fair":313,"book":245,"book_letter":"Book A","edge":-0.164,"grade":"A","start":"2026-12-31T23:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-10-31","o":"CGY","at":"vs","v":6},{"d":"2026-11-02","o":"CHI","at":"@","v":2},{"d":"2026-11-03","o":"CBJ","at":"@","v":1},{"d":"2026-11-05","o":"NSH","at":"vs","v":1},{"d":"2026-11-07","o":"DET","at":"vs","v":4},{"d":"2026-11-10","o":"TOR","at":"@","v":3},{"d":"2026-11-12","o":"OTT","at":"@","v":2},{"d":"2026-12-20","o":"SEA","at":"vs","v":6},{"d":"2026-12-27","o":"ANA","at":"@","v":4},{"d":"2026-12-29","o":"STL","at":"vs","v":4}],"rates":{"season":0.261,"season_n":23,"l10":0.2,"l40":0.325,"last_season":0.438,"last_season_n":80,"near":0.225,"ceiling_pct":0.55},"trend":"flat","vs_opp":{"games":3,"hits":1,"avg":4.33},"usage":{"toi_l10":19.73,"pp_pts_pg":0.38,"shots_pg":3.75,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.71,"goals_rank":11,"shots_pg":18.1,"shots_rank":26,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Karel Vejmelka","sv":0.8915,"l10_sv":0.897,"l10_gsax":1.2,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":9,"ga":14}},"parts":{"opp_factor":0.942,"goalie_factor":1.023},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Nathan MacKinnon has five or more shots on goal in 26% of 23 games this season and 20% of his last 10 (44% last season). He reached 4+ shots on goal (one short of the line or better) in 55% of his last 40, on 19.7 minutes a night over the last 10 and 3.8 shots a game, with a spot on power-play unit 1. UTA allows 18.1 shots a game to forwards (#26 of 32, 1 = most).","check":"pending"},{"id":"8483457-p2","aid":"8483457","player":"Lane Hutson","pos":"D","team":"MTL","opp":"TB","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2405,"fair":316,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T19:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-08","o":"VGK","at":"vs","v":1},{"d":"2026-12-10","o":"ANA","at":"vs","v":2},{"d":"2026-12-12","o":"CBJ","at":"@","v":3},{"d":"2026-12-14","o":"EDM","at":"vs","v":0},{"d":"2026-12-18","o":"BUF","at":"@","v":1},{"d":"2026-12-19","o":"MIN","at":"@","v":1},{"d":"2026-12-22","o":"CBJ","at":"@","v":2},{"d":"2026-12-26","o":"TOR","at":"vs","v":2},{"d":"2026-12-27","o":"DAL","at":"vs","v":1},{"d":"2026-12-29","o":"CBJ","at":"vs","v":1}],"rates":{"season":0.268,"season_n":41,"l10":0.4,"l40":0.275,"last_season":0.244,"last_season_n":82,"near":0.375,"ceiling_pct":0.65},"trend":"up","vs_opp":{"games":5,"hits":0,"avg":0.4},"usage":{"toi_l10":25.71,"pp_pts_pg":0.28,"shots_pg":2.17,"pp_unit":{"unit":1,"conf":"Medium","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":0.55,"goals_rank":10,"shots_pg":7.8,"shots_rank":12,"of":32,"group":"defensemen"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Andrei Vasilevskiy","sv":0.905,"l10_sv":0.899,"l10_gsax":0.4,"last_start":"2026-12-28","status":"projected starter"},"opp_form":{"games":5,"gf":8,"ga":19}},"parts":{"opp_factor":0.969,"goalie_factor":0.928},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Lane Hutson has two or more points in 27% of 41 games this season and 40% of his last 10 (24% last season). He reached 1+ point (one short of the line or better) in 65% of his last 40, on 25.7 minutes a night over the last 10 and 2.2 shots a game, with a spot on power-play unit 1. TB allows 0.55 goals a game to defensemen (#10 of 32, 1 = most). Projected goalie Andrei Vasilevskiy is at a 0.899 save rate over his last 10.","check":"pending"},{"id":"8479343-p2","aid":"8479343","player":"Clayton Keller","pos":"R","team":"UTA","opp":"COL","home":true,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2358,"fair":324,"book":200,"book_letter":"Book A","edge":-0.293,"grade":"B","start":"2026-12-31T23:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-05","o":"LA","at":"@","v":0},{"d":"2026-12-10","o":"STL","at":"vs","v":1},{"d":"2026-12-12","o":"CHI","at":"@","v":2},{"d":"2026-12-14","o":"COL","at":"@","v":1},{"d":"2026-12-15","o":"NYI","at":"vs","v":1},{"d":"2026-12-17","o":"CAR","at":"vs","v":1},{"d":"2026-12-19","o":"EDM","at":"@","v":0},{"d":"2026-12-21","o":"VAN","at":"@","v":0},{"d":"2026-12-26","o":"LA","at":"@","v":0},{"d":"2026-12-29","o":"NJ","at":"vs","v":1}],"rates":{"season":0.3,"season_n":40,"l10":0.1,"l40":0.3,"last_season":0.341,"last_season_n":82,"near":0.375,"ceiling_pct":0.675},"trend":"down","vs_opp":{"games":6,"hits":1,"avg":1.0},"usage":{"toi_l10":18.08,"pp_pts_pg":0.55,"shots_pg":2.3,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.29,"goals_rank":27,"shots_pg":19.2,"shots_rank":18,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Scott Wedgewood","sv":0.9038,"l10_sv":0.893,"l10_gsax":-0.8,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":21,"ga":18}},"parts":{"opp_factor":0.924,"goalie_factor":0.944},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Clayton Keller has two or more points in 30% of 40 games this season and 10% of his last 10 (34% last season). He reached 1+ point (one short of the line or better) in 68% of his last 40, on 18.1 minutes a night over the last 10 and 2.3 shots a game, with a spot on power-play unit 1. COL allows 2.29 goals a game to forwards (#27 of 32, 1 = most). Projected goalie Scott Wedgewood is at a 0.893 save rate over his last 10.","check":"pending"},{"id":"8479323-p2","aid":"8479323","player":"Adam Fox","pos":"D","team":"NYR","opp":"DAL","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.232,"fair":331,"book":390,"book_letter":"Book A","edge":0.137,"grade":"A","start":"2027-01-01T02:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-08","o":"CAR","at":"@","v":0},{"d":"2026-12-11","o":"DET","at":"@","v":2},{"d":"2026-12-13","o":"CBJ","at":"vs","v":0},{"d":"2026-12-15","o":"NJ","at":"@","v":1},{"d":"2026-12-16","o":"PHI","at":"@","v":2},{"d":"2026-12-18","o":"NSH","at":"vs","v":0},{"d":"2026-12-20","o":"NYI","at":"@","v":1},{"d":"2026-12-22","o":"NJ","at":"vs","v":0},{"d":"2026-12-27","o":"STL","at":"@","v":1},{"d":"2026-12-29","o":"DET","at":"vs","v":0}],"rates":{"season":0.256,"season_n":39,"l10":0.2,"l40":0.25,"last_season":0.309,"last_season_n":55,"near":0.4,"ceiling_pct":0.65},"trend":"flat","vs_opp":{"games":1,"hits":0,"avg":0.0},"usage":{"toi_l10":23.41,"pp_pts_pg":0.42,"shots_pg":1.4,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":0.34,"goals_rank":28,"shots_pg":6.8,"shots_rank":29,"of":32,"group":"defensemen"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Jake Oettinger","sv":0.9011,"l10_sv":0.894,"l10_gsax":-0.3,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":16,"ga":17}},"parts":{"opp_factor":0.888,"goalie_factor":0.956},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Adam Fox has two or more points in 26% of 39 games this season and 20% of his last 10 (31% last season). He reached 1+ point (one short of the line or better) in 65% of his last 40, on 23.4 minutes a night over the last 10 and 1.4 shots a game, with a spot on power-play unit 1. DAL allows 0.34 goals a game to defensemen (#28 of 32, 1 = most). Projected goalie Jake Oettinger is at a 0.894 save rate over his last 10.","check":"ok"},{"id":"8477404-p2","aid":"8477404","player":"Jake Guentzel","pos":"C","team":"TB","opp":"MTL","home":true,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2232,"fair":348,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T19:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-10","o":"BOS","at":"vs","v":0},{"d":"2026-12-12","o":"PIT","at":"vs","v":0},{"d":"2026-12-13","o":"STL","at":"@","v":2},{"d":"2026-12-15","o":"PIT","at":"@","v":0},{"d":"2026-12-17","o":"CGY","at":"vs","v":1},{"d":"2026-12-19","o":"TOR","at":"@","v":1},{"d":"2026-12-20","o":"DET","at":"@","v":0},{"d":"2026-12-22","o":"STL","at":"vs","v":1},{"d":"2026-12-26","o":"FLA","at":"@","v":1},{"d":"2026-12-28","o":"CAR","at":"@","v":0}],"rates":{"season":0.256,"season_n":39,"l10":0.1,"l40":0.25,"last_season":0.333,"last_season_n":81,"near":0.425,"ceiling_pct":0.675},"trend":"down","vs_opp":{"games":5,"hits":0,"avg":0.6},"usage":{"toi_l10":20.03,"pp_pts_pg":0.33,"shots_pg":2.52,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.63,"goals_rank":15,"shots_pg":19.9,"shots_rank":13,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Jacob Fowler","sv":0.9012,"l10_sv":0.889,"l10_gsax":-1.8,"last_start":"2026-12-27","status":"projected starter"},"opp_form":{"games":5,"gf":16,"ga":15}},"parts":{"opp_factor":0.969,"goalie_factor":0.962},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Jake Guentzel has two or more points in 26% of 39 games this season and 10% of his last 10 (33% last season). He reached 1+ point (one short of the line or better) in 68% of his last 40, on 20.0 minutes a night over the last 10 and 2.5 shots a game, with a spot on power-play unit 1. MTL allows 2.63 goals a game to forwards (#15 of 32, 1 = most). Projected goalie Jacob Fowler is at a 0.889 save rate over his last 10.","check":"pending"},{"id":"8477951-p2","aid":"8477951","player":"Nick Schmaltz","pos":"C","team":"UTA","opp":"COL","home":true,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2229,"fair":349,"book":310,"book_letter":"Book A","edge":-0.086,"grade":"B","start":"2026-12-31T23:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-11","o":"VGK","at":"@","v":0},{"d":"2026-12-10","o":"STL","at":"vs","v":1},{"d":"2026-12-12","o":"CHI","at":"@","v":2},{"d":"2026-12-14","o":"COL","at":"@","v":0},{"d":"2026-12-15","o":"NYI","at":"vs","v":1},{"d":"2026-12-17","o":"CAR","at":"vs","v":0},{"d":"2026-12-19","o":"EDM","at":"@","v":0},{"d":"2026-12-21","o":"VAN","at":"@","v":0},{"d":"2026-12-26","o":"LA","at":"@","v":0},{"d":"2026-12-29","o":"NJ","at":"vs","v":1}],"rates":{"season":0.25,"season_n":28,"l10":0.1,"l40":0.3,"last_season":0.244,"last_season_n":82,"near":0.3,"ceiling_pct":0.6},"trend":"down","vs_opp":{"games":5,"hits":0,"avg":0.4},"usage":{"toi_l10":16.73,"pp_pts_pg":0.53,"shots_pg":2.65,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.29,"goals_rank":27,"shots_pg":19.2,"shots_rank":18,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Scott Wedgewood","sv":0.9038,"l10_sv":0.893,"l10_gsax":-0.8,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":21,"ga":18}},"parts":{"opp_factor":0.924,"goalie_factor":0.944},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Nick Schmaltz has two or more points in 25% of 28 games this season and 10% of his last 10 (24% last season). He reached 1+ point (one short of the line or better) in 60% of his last 40, on 16.7 minutes a night over the last 10 and 2.7 shots a game, with a spot on power-play unit 1. COL allows 2.29 goals a game to forwards (#27 of 32, 1 = most). Projected goalie Scott Wedgewood is at a 0.893 save rate over his last 10.","check":"ok"},{"id":"8482093-p2","aid":"8482093","player":"Seth Jarvis","pos":"R","team":"CAR","opp":"DET","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2219,"fair":351,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T19:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-08","o":"NYR","at":"vs","v":2},{"d":"2026-12-11","o":"NYI","at":"vs","v":2},{"d":"2026-12-13","o":"BOS","at":"vs","v":0},{"d":"2026-12-15","o":"CBJ","at":"@","v":1},{"d":"2026-12-17","o":"UTA","at":"@","v":0},{"d":"2026-12-18","o":"COL","at":"@","v":1},{"d":"2026-12-21","o":"VGK","at":"@","v":1},{"d":"2026-12-26","o":"PIT","at":"vs","v":2},{"d":"2026-12-28","o":"TB","at":"vs","v":2},{"d":"2026-12-29","o":"PIT","at":"@","v":2}],"rates":{"season":0.321,"season_n":28,"l10":0.5,"l40":0.3,"last_season":0.211,"last_season_n":71,"near":0.35,"ceiling_pct":0.65},"trend":"up","vs_opp":{"games":2,"hits":0,"avg":1.0},"usage":{"toi_l10":16.2,"pp_pts_pg":0.28,"shots_pg":2.73,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.42,"goals_rank":23,"shots_pg":17.6,"shots_rank":29,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"John Gibson","sv":0.8919,"l10_sv":0.859,"l10_gsax":-6.1,"last_start":"2026-12-18","status":"projected starter"},"opp_form":{"games":5,"gf":21,"ga":13}},"parts":{"opp_factor":0.962,"goalie_factor":1.019},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Seth Jarvis has two or more points in 32% of 28 games this season and 50% of his last 10 (21% last season). He reached 1+ point (one short of the line or better) in 65% of his last 40, on 16.2 minutes a night over the last 10 and 2.7 shots a game, with a spot on power-play unit 1. DET allows 2.42 goals a game to forwards (#23 of 32, 1 = most). Projected goalie John Gibson is at a 0.859 save rate over his last 10.","check":"pending"},{"id":"8483516-p2","aid":"8483516","player":"Jimmy Snuggerud","pos":"R","team":"STL","opp":"VGK","home":false,"market":"2+ Points","mk":"p2","hurdle":2,"p":0.2219,"fair":351,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T20:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-10","o":"UTA","at":"@","v":0},{"d":"2026-12-12","o":"DAL","at":"@","v":3},{"d":"2026-12-13","o":"TB","at":"vs","v":1},{"d":"2026-12-15","o":"WPG","at":"vs","v":0},{"d":"2026-12-17","o":"BOS","at":"@","v":0},{"d":"2026-12-19","o":"WSH","at":"@","v":0},{"d":"2026-12-21","o":"FLA","at":"@","v":3},{"d":"2026-12-22","o":"TB","at":"@","v":0},{"d":"2026-12-27","o":"NYR","at":"vs","v":0},{"d":"2026-12-29","o":"COL","at":"@","v":1}],"rates":{"season":0.289,"season_n":38,"l10":0.2,"l40":0.3,"last_season":0.186,"last_season_n":70,"near":0.25,"ceiling_pct":0.55},"trend":"down","vs_opp":{"games":4,"hits":1,"avg":1.0},"usage":{"toi_l10":17.66,"pp_pts_pg":0.3,"shots_pg":2.48,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.49,"goals_rank":20,"shots_pg":18.5,"shots_rank":22,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Adin Hill","sv":0.8903,"l10_sv":0.901,"l10_gsax":2.0,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":14,"ga":13}},"parts":{"opp_factor":0.934,"goalie_factor":1.026},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Jimmy Snuggerud has two or more points in 29% of 38 games this season and 20% of his last 10 (19% last season). He reached 1+ point (one short of the line or better) in 55% of his last 40, on 17.7 minutes a night over the last 10 and 2.5 shots a game, with a spot on power-play unit 1. VGK allows 2.49 goals a game to forwards (#20 of 32, 1 = most). Projected goalie Adin Hill is at a 0.901 save rate over his last 10.","check":"pending"},{"id":"8482740-s5","aid":"8482740","player":"Wyatt Johnston","pos":"C","team":"DAL","opp":"NYR","home":true,"market":"5+ Shots on Goal","mk":"s5","hurdle":5,"p":0.1896,"fair":427,"book":285,"book_letter":"Book A","edge":-0.27,"grade":"B","start":"2027-01-01T02:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-05","o":"VAN","at":"@","v":5},{"d":"2026-12-09","o":"TOR","at":"vs","v":2},{"d":"2026-12-12","o":"STL","at":"vs","v":7},{"d":"2026-12-15","o":"WSH","at":"vs","v":2},{"d":"2026-12-17","o":"EDM","at":"@","v":3},{"d":"2026-12-19","o":"WPG","at":"@","v":3},{"d":"2026-12-20","o":"WPG","at":"@","v":2},{"d":"2026-12-22","o":"CGY","at":"vs","v":2},{"d":"2026-12-27","o":"MTL","at":"@","v":7},{"d":"2026-12-29","o":"OTT","at":"@","v":8}],"rates":{"season":0.194,"season_n":36,"l10":0.4,"l40":0.175,"last_season":0.098,"last_season_n":82,"near":0.125,"ceiling_pct":0.3},"trend":"up","vs_opp":{"games":2,"hits":0,"avg":2.0},"usage":{"toi_l10":19.67,"pp_pts_pg":0.38,"shots_pg":3.1,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.27,"goals_rank":28,"shots_pg":18.4,"shots_rank":23,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Dylan Garand","sv":0.8971,"l10_sv":0.89,"l10_gsax":-0.9,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":16,"ga":17}},"parts":{"opp_factor":1.007,"goalie_factor":0.988},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Wyatt Johnston has five or more shots on goal in 19% of 36 games this season and 40% of his last 10 (10% last season). He reached 4+ shots on goal (one short of the line or better) in 30% of his last 40, on 19.7 minutes a night over the last 10 and 3.1 shots a game, with a spot on power-play unit 1. NYR allows 18.4 shots a game to forwards (#23 of 32, 1 = most).","check":"pending"},{"id":"8478403-s5","aid":"8478403","player":"Jack Eichel","pos":"C","team":"VGK","opp":"STL","home":true,"market":"5+ Shots on Goal","mk":"s5","hurdle":5,"p":0.1888,"fair":430,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T20:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-08","o":"MTL","at":"@","v":5},{"d":"2026-12-10","o":"OTT","at":"@","v":2},{"d":"2026-12-12","o":"TOR","at":"@","v":3},{"d":"2026-12-16","o":"SJ","at":"vs","v":3},{"d":"2026-12-18","o":"NYI","at":"vs","v":5},{"d":"2026-12-21","o":"CAR","at":"vs","v":2},{"d":"2026-12-22","o":"ANA","at":"@","v":2},{"d":"2026-12-26","o":"SJ","at":"@","v":4},{"d":"2026-12-28","o":"MIN","at":"@","v":1},{"d":"2026-12-29","o":"CHI","at":"@","v":0}],"rates":{"season":0.171,"season_n":41,"l10":0.2,"l40":0.175,"last_season":0.243,"last_season_n":74,"near":0.25,"ceiling_pct":0.425},"trend":"flat","vs_opp":{"games":4,"hits":0,"avg":3.0},"usage":{"toi_l10":22.06,"pp_pts_pg":0.53,"shots_pg":2.83,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.71,"goals_rank":12,"shots_pg":19.8,"shots_rank":15,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Joel Hofer","sv":0.9073,"l10_sv":0.912,"l10_gsax":3.5,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":18,"ga":17}},"parts":{"opp_factor":1.086,"goalie_factor":0.911},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Jack Eichel has five or more shots on goal in 17% of 41 games this season and 20% of his last 10 (24% last season). He reached 4+ shots on goal (one short of the line or better) in 43% of his last 40, on 22.1 minutes a night over the last 10 and 2.8 shots a game, with a spot on power-play unit 1. STL allows 19.8 shots a game to forwards (#15 of 32, 1 = most).","check":"pending"},{"id":"8478460-s5","aid":"8478460","player":"Zach Werenski","pos":"D","team":"CBJ","opp":"WSH","home":true,"market":"5+ Shots on Goal","mk":"s5","hurdle":5,"p":0.1783,"fair":461,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T19:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-12","o":"MTL","at":"vs","v":1},{"d":"2026-12-13","o":"NYR","at":"@","v":4},{"d":"2026-12-15","o":"CAR","at":"vs","v":2},{"d":"2026-12-17","o":"SEA","at":"vs","v":6},{"d":"2026-12-19","o":"LA","at":"vs","v":4},{"d":"2026-12-21","o":"PHI","at":"@","v":4},{"d":"2026-12-22","o":"MTL","at":"vs","v":4},{"d":"2026-12-26","o":"WSH","at":"@","v":3},{"d":"2026-12-27","o":"EDM","at":"vs","v":4},{"d":"2026-12-29","o":"MTL","at":"@","v":1}],"rates":{"season":0.205,"season_n":39,"l10":0.1,"l40":0.2,"last_season":0.293,"last_season_n":75,"near":0.225,"ceiling_pct":0.425},"trend":"down","vs_opp":{"games":5,"hits":0,"avg":3.2},"usage":{"toi_l10":25.85,"pp_pts_pg":0.17,"shots_pg":3.25,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":0.35,"goals_rank":27,"shots_pg":6.6,"shots_rank":30,"of":32,"group":"defensemen"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Logan Thompson","sv":0.9012,"l10_sv":0.906,"l10_gsax":2.0,"last_start":"2026-12-30","status":"projected starter"},"opp_form":{"games":5,"gf":19,"ga":13}},"parts":{"opp_factor":0.936,"goalie_factor":0.954},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Zach Werenski has five or more shots on goal in 21% of 39 games this season and 10% of his last 10 (29% last season). He reached 4+ shots on goal (one short of the line or better) in 43% of his last 40, on 25.9 minutes a night over the last 10 and 3.3 shots a game, with a spot on power-play unit 1. WSH allows 6.6 shots a game to defensemen (#30 of 32, 1 = most).","check":"pending"},{"id":"8479337-s5","aid":"8479337","player":"Alex DeBrincat","pos":"R","team":"DET","opp":"CAR","home":true,"market":"5+ Shots on Goal","mk":"s5","hurdle":5,"p":0.1762,"fair":467,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T19:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-11","o":"NYR","at":"vs","v":8},{"d":"2026-12-12","o":"FLA","at":"vs","v":7},{"d":"2026-12-15","o":"LA","at":"vs","v":3},{"d":"2026-12-17","o":"WSH","at":"@","v":5},{"d":"2026-12-18","o":"PHI","at":"@","v":0},{"d":"2026-12-20","o":"TB","at":"vs","v":3},{"d":"2026-12-22","o":"TOR","at":"vs","v":2},{"d":"2026-12-26","o":"NSH","at":"@","v":6},{"d":"2026-12-28","o":"BUF","at":"@","v":2},{"d":"2026-12-29","o":"NYR","at":"@","v":5}],"rates":{"season":0.3,"season_n":40,"l10":0.5,"l40":0.3,"last_season":0.232,"last_season_n":82,"near":0.15,"ceiling_pct":0.45},"trend":"up","vs_opp":{"games":3,"hits":0,"avg":2.0},"usage":{"toi_l10":17.58,"pp_pts_pg":0.2,"shots_pg":3.55,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":1.85,"goals_rank":32,"shots_pg":16.6,"shots_rank":32,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Pyotr Kochetkov","sv":0.9001,"l10_sv":0.899,"l10_gsax":0.8,"last_start":"2026-12-28","status":"projected starter"},"opp_form":{"games":5,"gf":26,"ga":15}},"parts":{"opp_factor":0.844,"goalie_factor":0.975},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Alex DeBrincat has five or more shots on goal in 30% of 40 games this season and 50% of his last 10 (23% last season). He reached 4+ shots on goal (one short of the line or better) in 45% of his last 40, on 17.6 minutes a night over the last 10 and 3.6 shots a game, with a spot on power-play unit 1. CAR allows 16.6 shots a game to forwards (#32 of 32, 1 = most).","check":"pending"},{"id":"8480069-s5","aid":"8480069","player":"Cale Makar","pos":"D","team":"COL","opp":"UTA","home":false,"market":"5+ Shots on Goal","mk":"s5","hurdle":5,"p":0.1726,"fair":479,"book":425,"book_letter":"Book A","edge":-0.094,"grade":"B","start":"2026-12-31T23:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-05","o":"NYR","at":"@","v":4},{"d":"2026-12-07","o":"NYI","at":"@","v":7},{"d":"2026-12-08","o":"STL","at":"@","v":4},{"d":"2026-12-12","o":"WSH","at":"vs","v":2},{"d":"2026-12-14","o":"UTA","at":"vs","v":5},{"d":"2026-12-16","o":"NYI","at":"vs","v":5},{"d":"2026-12-18","o":"CAR","at":"vs","v":5},{"d":"2026-12-20","o":"SEA","at":"vs","v":2},{"d":"2026-12-27","o":"ANA","at":"@","v":3},{"d":"2026-12-29","o":"STL","at":"vs","v":1}],"rates":{"season":0.176,"season_n":34,"l10":0.4,"l40":0.15,"last_season":0.107,"last_season_n":75,"near":0.2,"ceiling_pct":0.35},"trend":"up","vs_opp":{"games":5,"hits":1,"avg":2.6},"usage":{"toi_l10":26.51,"pp_pts_pg":0.42,"shots_pg":2.95,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":0.54,"goals_rank":13,"shots_pg":7.0,"shots_rank":25,"of":32,"group":"defensemen"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Karel Vejmelka","sv":0.8915,"l10_sv":0.897,"l10_gsax":1.2,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":9,"ga":14}},"parts":{"opp_factor":0.942,"goalie_factor":1.023},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Cale Makar has five or more shots on goal in 18% of 34 games this season and 40% of his last 10 (11% last season). He reached 4+ shots on goal (one short of the line or better) in 35% of his last 40, on 26.5 minutes a night over the last 10 and 3.0 shots a game, with a spot on power-play unit 1. UTA allows 7.0 shots a game to defensemen (#25 of 32, 1 = most).","check":"pending"},{"id":"8478398-g2","aid":"8478398","player":"Kyle Connor","pos":"L","team":"WPG","opp":"CGY","home":false,"market":"2+ Goals","mk":"g2","hurdle":2,"p":0.0859,"fair":1064,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2027-01-01T01:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-06","o":"ANA","at":"@","v":0},{"d":"2026-12-08","o":"PHI","at":"vs","v":1},{"d":"2026-12-10","o":"CHI","at":"vs","v":2},{"d":"2026-12-12","o":"MIN","at":"@","v":0},{"d":"2026-12-15","o":"STL","at":"@","v":0},{"d":"2026-12-19","o":"DAL","at":"vs","v":1},{"d":"2026-12-20","o":"DAL","at":"vs","v":0},{"d":"2026-12-22","o":"NSH","at":"@","v":1},{"d":"2026-12-26","o":"MIN","at":"@","v":0},{"d":"2026-12-28","o":"SJ","at":"vs","v":0}],"rates":{"season":0.146,"season_n":41,"l10":0.1,"l40":0.15,"last_season":0.061,"last_season_n":82,"near":0.35,"ceiling_pct":0.5},"trend":"flat","vs_opp":{"games":3,"hits":0,"avg":0.33},"usage":{"toi_l10":22.39,"pp_pts_pg":0.28,"shots_pg":3.85,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-28"}},"matchup":{"allowed":{"goals_pg":3.0,"goals_rank":6,"shots_pg":21.7,"shots_rank":1,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Dustin Wolf","sv":0.893,"l10_sv":0.895,"l10_gsax":0.6,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":13,"ga":15}},"parts":{"opp_factor":1.11,"goalie_factor":1.013},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Kyle Connor has two or more goals in 15% of 41 games this season and 10% of his last 10 (6% last season). He reached 1+ goal (one short of the line or better) in 50% of his last 40, on 22.4 minutes a night over the last 10 and 3.9 shots a game, with a spot on power-play unit 1. CGY allows 3.0 goals a game to forwards (#6 of 32, 1 = most). Projected goalie Dustin Wolf is at a 0.895 save rate over his last 10.","check":"pending"},{"id":"8477492-g2","aid":"8477492","player":"Nathan MacKinnon","pos":"C","team":"COL","opp":"UTA","home":false,"market":"2+ Goals","mk":"g2","hurdle":2,"p":0.0858,"fair":1065,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T23:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-10-31","o":"CGY","at":"vs","v":1},{"d":"2026-11-02","o":"CHI","at":"@","v":0},{"d":"2026-11-03","o":"CBJ","at":"@","v":0},{"d":"2026-11-05","o":"NSH","at":"vs","v":0},{"d":"2026-11-07","o":"DET","at":"vs","v":1},{"d":"2026-11-10","o":"TOR","at":"@","v":0},{"d":"2026-11-12","o":"OTT","at":"@","v":0},{"d":"2026-12-20","o":"SEA","at":"vs","v":2},{"d":"2026-12-27","o":"ANA","at":"@","v":2},{"d":"2026-12-29","o":"STL","at":"vs","v":1}],"rates":{"season":0.174,"season_n":23,"l10":0.2,"l40":0.125,"last_season":0.175,"last_season_n":80,"near":0.35,"ceiling_pct":0.475},"trend":"flat","vs_opp":{"games":3,"hits":0,"avg":0.33},"usage":{"toi_l10":19.73,"pp_pts_pg":0.38,"shots_pg":3.75,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.71,"goals_rank":11,"shots_pg":18.1,"shots_rank":26,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Karel Vejmelka","sv":0.8915,"l10_sv":0.897,"l10_gsax":1.2,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":9,"ga":14}},"parts":{"opp_factor":1.045,"goalie_factor":1.023},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Nathan MacKinnon has two or more goals in 17% of 23 games this season and 20% of his last 10 (18% last season). He reached 1+ goal (one short of the line or better) in 48% of his last 40, on 19.7 minutes a night over the last 10 and 3.8 shots a game, with a spot on power-play unit 1. UTA allows 2.71 goals a game to forwards (#11 of 32, 1 = most). Projected goalie Karel Vejmelka is at a 0.897 save rate over his last 10.","check":"pending"},{"id":"8478427-g2","aid":"8478427","player":"Sebastian Aho","pos":"C","team":"CAR","opp":"DET","home":false,"market":"2+ Goals","mk":"g2","hurdle":2,"p":0.0837,"fair":1095,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T19:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-08","o":"NYR","at":"vs","v":1},{"d":"2026-12-11","o":"NYI","at":"vs","v":1},{"d":"2026-12-13","o":"BOS","at":"vs","v":0},{"d":"2026-12-15","o":"CBJ","at":"@","v":1},{"d":"2026-12-17","o":"UTA","at":"@","v":0},{"d":"2026-12-18","o":"COL","at":"@","v":1},{"d":"2026-12-21","o":"VGK","at":"@","v":0},{"d":"2026-12-26","o":"PIT","at":"vs","v":0},{"d":"2026-12-28","o":"TB","at":"vs","v":1},{"d":"2026-12-29","o":"PIT","at":"@","v":0}],"rates":{"season":0.051,"season_n":39,"l10":0.0,"l40":0.05,"last_season":0.038,"last_season_n":79,"near":0.425,"ceiling_pct":0.475},"trend":"flat","vs_opp":{"games":3,"hits":0,"avg":0.33},"usage":{"toi_l10":18.68,"pp_pts_pg":0.45,"shots_pg":2.9,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.42,"goals_rank":23,"shots_pg":17.6,"shots_rank":29,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"John Gibson","sv":0.8919,"l10_sv":0.859,"l10_gsax":-6.1,"last_start":"2026-12-18","status":"projected starter"},"opp_form":{"games":5,"gf":21,"ga":13}},"parts":{"opp_factor":0.962,"goalie_factor":1.019},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Sebastian Aho has two or more goals in 5% of 39 games this season and 0% of his last 10 (4% last season). He reached 1+ goal (one short of the line or better) in 48% of his last 40, on 18.7 minutes a night over the last 10 and 2.9 shots a game, with a spot on power-play unit 1. DET allows 2.42 goals a game to forwards (#23 of 32, 1 = most). Projected goalie John Gibson is at a 0.859 save rate over his last 10.","check":"pending"},{"id":"8477951-g2","aid":"8477951","player":"Nick Schmaltz","pos":"C","team":"UTA","opp":"COL","home":true,"market":"2+ Goals","mk":"g2","hurdle":2,"p":0.0773,"fair":1193,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T23:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-11-11","o":"VGK","at":"@","v":0},{"d":"2026-12-10","o":"STL","at":"vs","v":1},{"d":"2026-12-12","o":"CHI","at":"@","v":0},{"d":"2026-12-14","o":"COL","at":"@","v":0},{"d":"2026-12-15","o":"NYI","at":"vs","v":1},{"d":"2026-12-17","o":"CAR","at":"vs","v":0},{"d":"2026-12-19","o":"EDM","at":"@","v":0},{"d":"2026-12-21","o":"VAN","at":"@","v":0},{"d":"2026-12-26","o":"LA","at":"@","v":0},{"d":"2026-12-29","o":"NJ","at":"vs","v":1}],"rates":{"season":0.036,"season_n":28,"l10":0.0,"l40":0.1,"last_season":0.098,"last_season_n":82,"near":0.325,"ceiling_pct":0.425},"trend":"flat","vs_opp":{"games":5,"hits":0,"avg":0.2},"usage":{"toi_l10":16.73,"pp_pts_pg":0.53,"shots_pg":2.65,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.29,"goals_rank":27,"shots_pg":19.2,"shots_rank":18,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Scott Wedgewood","sv":0.9038,"l10_sv":0.893,"l10_gsax":-0.8,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":21,"ga":18}},"parts":{"opp_factor":0.924,"goalie_factor":0.944},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Nick Schmaltz has two or more goals in 4% of 28 games this season and 0% of his last 10 (10% last season). He reached 1+ goal (one short of the line or better) in 43% of his last 40, on 16.7 minutes a night over the last 10 and 2.7 shots a game, with a spot on power-play unit 1. COL allows 2.29 goals a game to forwards (#27 of 32, 1 = most). Projected goalie Scott Wedgewood is at a 0.893 save rate over his last 10.","check":"pending"},{"id":"8482740-g2","aid":"8482740","player":"Wyatt Johnston","pos":"C","team":"DAL","opp":"NYR","home":true,"market":"2+ Goals","mk":"g2","hurdle":2,"p":0.0739,"fair":1254,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2027-01-01T02:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-05","o":"VAN","at":"@","v":0},{"d":"2026-12-09","o":"TOR","at":"vs","v":0},{"d":"2026-12-12","o":"STL","at":"vs","v":2},{"d":"2026-12-15","o":"WSH","at":"vs","v":0},{"d":"2026-12-17","o":"EDM","at":"@","v":0},{"d":"2026-12-19","o":"WPG","at":"@","v":2},{"d":"2026-12-20","o":"WPG","at":"@","v":1},{"d":"2026-12-22","o":"CGY","at":"vs","v":1},{"d":"2026-12-27","o":"MTL","at":"@","v":2},{"d":"2026-12-29","o":"OTT","at":"@","v":2}],"rates":{"season":0.139,"season_n":36,"l10":0.4,"l40":0.125,"last_season":0.085,"last_season_n":82,"near":0.3,"ceiling_pct":0.425},"trend":"up","vs_opp":{"games":2,"hits":0,"avg":0.0},"usage":{"toi_l10":19.67,"pp_pts_pg":0.38,"shots_pg":3.1,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.27,"goals_rank":28,"shots_pg":18.4,"shots_rank":23,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Dylan Garand","sv":0.8971,"l10_sv":0.89,"l10_gsax":-0.9,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":16,"ga":17}},"parts":{"opp_factor":0.983,"goalie_factor":0.988},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Wyatt Johnston has two or more goals in 14% of 36 games this season and 40% of his last 10 (9% last season). He reached 1+ goal (one short of the line or better) in 43% of his last 40, on 19.7 minutes a night over the last 10 and 3.1 shots a game, with a spot on power-play unit 1. NYR allows 2.27 goals a game to forwards (#28 of 32, 1 = most). Projected goalie Dylan Garand is at a 0.890 save rate over his last 10.","check":"pending"},{"id":"8483516-g2","aid":"8483516","player":"Jimmy Snuggerud","pos":"R","team":"STL","opp":"VGK","home":false,"market":"2+ Goals","mk":"g2","hurdle":2,"p":0.0719,"fair":1290,"book":null,"book_letter":null,"edge":null,"grade":"B","start":"2026-12-31T20:00:00Z","status":"Active (no injury listed)","last10":[{"d":"2026-12-10","o":"UTA","at":"@","v":0},{"d":"2026-12-12","o":"DAL","at":"@","v":1},{"d":"2026-12-13","o":"TB","at":"vs","v":1},{"d":"2026-12-15","o":"WPG","at":"vs","v":0},{"d":"2026-12-17","o":"BOS","at":"@","v":0},{"d":"2026-12-19","o":"WSH","at":"@","v":0},{"d":"2026-12-21","o":"FLA","at":"@","v":1},{"d":"2026-12-22","o":"TB","at":"@","v":0},{"d":"2026-12-27","o":"NYR","at":"vs","v":0},{"d":"2026-12-29","o":"COL","at":"@","v":0}],"rates":{"season":0.105,"season_n":38,"l10":0.0,"l40":0.125,"last_season":0.043,"last_season_n":70,"near":0.325,"ceiling_pct":0.45},"trend":"down","vs_opp":{"games":4,"hits":0,"avg":0.25},"usage":{"toi_l10":17.66,"pp_pts_pg":0.3,"shots_pg":2.48,"pp_unit":{"unit":1,"conf":"High","asof":"2026-12-29"}},"matchup":{"allowed":{"goals_pg":2.49,"goals_rank":20,"shots_pg":18.5,"shots_rank":22,"of":32,"group":"forwards"},"opp_times_shorthanded_pg":null,"opp_sh_rank":null,"pace_5v5_attempts":null,"goalie":{"name":"Adin Hill","sv":0.8903,"l10_sv":0.901,"l10_gsax":2.0,"last_start":"2026-12-29","status":"projected starter"},"opp_form":{"games":5,"gf":14,"ga":13}},"parts":{"opp_factor":0.934,"goalie_factor":1.026},"asof":{"game_log":"2026-12-31T22:01:57+00:00","goalie":"2026-12-31T21:56:47+00:00","lines":"2026-12-31T20:43:00+00:00","injuries":"2026-12-31T21:56:45+00:00","book":"2026-12-31T21:54:00+00:00","team_stats":"2026-12-31T22:01:44+00:00"},"why":"Jimmy Snuggerud has two or more goals in 11% of 38 games this season and 0% of his last 10 (4% last season). He reached 1+ goal (one short of the line or better) in 45% of his last 40, on 17.7 minutes a night over the last 10 and 2.5 shots a game, with a spot on power-play unit 1. VGK allows 2.49 goals a game to forwards (#20 of 32, 1 = most). Projected goalie Adin Hill is at a 0.901 save rate over his last 10.","check":"pending"}],"record":{"2+ Goals":{"B":[10,166],"C":[5,139],"A":[10,98]},"2+ Points":{"A":[145,480],"B":[173,674],"C":[2,7]},"5+ Shots on Goal":{"A":[72,279],"B":[51,292],"C":[4,16]}},"bands":{"2+ Goals":"A 10%+, B 7%+","2+ Points":"A 30%+, B 22%+","5+ Shots on Goal":"A 22%+, B 16%+"}}
+{
+"updated": "2027-01-01T06:31:35+00:00",
+"slate": "2027-01-01",
+"players": [
+{
+"id": "8478864-p2",
+"aid": "8478864",
+"player": "Kirill Kaprizov",
+"pos": "L",
+"team": "MIN",
+"opp": "PIT",
+"home": false,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.412,
+"fair": 143,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "A",
+"start": "2027-01-01T23:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-29",
+"o": "CHI",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-01",
+"o": "ANA",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-03",
+"o": "LA",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-05",
+"o": "PHI",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-08",
+"o": "EDM",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-10",
+"o": "CBJ",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-19",
+"o": "MTL",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-22",
+"o": "LA",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-26",
+"o": "WPG",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-28",
+"o": "VGK",
+"at": "vs",
+"v": 2
+}
+],
+"rates": {
+"season": 0.447,
+"season_n": 38,
+"l10": 0.2,
+"l40": 0.45,
+"last_season": 0.308,
+"last_season_n": 78,
+"near": 0.35,
+"ceiling_pct": 0.8
+},
+"trend": "down",
+"vs_opp": {
+"games": 2,
+"hits": 1,
+"avg": 1.5
+},
+"usage": {
+"toi_l10": 20.89,
+"pp_pts_pg": 0.5,
+"shots_pg": 2.55,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-28"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.12,
+"goals_rank": 3,
+"shots_pg": 19.9,
+"shots_rank": 13,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Arturs Silovs",
+"sv": 0.8829,
+"l10_sv": 0.871,
+"l10_gsax": -4.1,
+"last_start": "2026-12-31",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 17,
+"ga": 29
+}
+},
+"parts": {
+"opp_factor": 1.157,
+"goalie_factor": 1.077
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Kirill Kaprizov has two or more points in 45% of 38 games this season and 20% of his last 10 (31% last season). He reached 1+ point (one short of the line or better) in 80% of his last 40, on 20.9 minutes a night over the last 10 and 2.6 shots a game, with a spot on power-play unit 1. PIT allows 3.12 goals a game to forwards (#3 of 32, 1 = most). Projected goalie Arturs Silovs is at a 0.871 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8484801-p2",
+"aid": "8484801",
+"player": "Macklin Celebrini",
+"pos": "C",
+"team": "SJ",
+"opp": "PHI",
+"home": true,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.3516,
+"fair": 184,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "A",
+"start": "2027-01-01T21:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "SEA",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-09",
+"o": "LA",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-11",
+"o": "LA",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-14",
+"o": "VAN",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-16",
+"o": "VGK",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-19",
+"o": "VAN",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-22",
+"o": "SEA",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-26",
+"o": "VGK",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-28",
+"o": "WPG",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-29",
+"o": "CGY",
+"at": "@",
+"v": 1
+}
+],
+"rates": {
+"season": 0.463,
+"season_n": 41,
+"l10": 0.5,
+"l40": 0.45,
+"last_season": 0.378,
+"last_season_n": 82,
+"near": 0.325,
+"ceiling_pct": 0.775
+},
+"trend": "flat",
+"vs_opp": {
+"games": 2,
+"hits": 0,
+"avg": 0.5
+},
+"usage": {
+"toi_l10": 20.54,
+"pp_pts_pg": 0.5,
+"shots_pg": 3.58,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.59,
+"goals_rank": 16,
+"shots_pg": 20.0,
+"shots_rank": 11,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Joseph Woll",
+"sv": 0.8957,
+"l10_sv": 0.904,
+"l10_gsax": 2.6,
+"last_start": "2026-12-27",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 14,
+"ga": 13
+}
+},
+"parts": {
+"opp_factor": 1.001,
+"goalie_factor": 0.993
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Macklin Celebrini has two or more points in 46% of 41 games this season and 50% of his last 10 (38% last season). He reached 1+ point (one short of the line or better) in 78% of his last 40, on 20.5 minutes a night over the last 10 and 3.6 shots a game, with a spot on power-play unit 1. PHI allows 2.59 goals a game to forwards (#16 of 32, 1 = most). Projected goalie Joseph Woll is at a 0.904 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8480800-p2",
+"aid": "8480800",
+"player": "Quinn Hughes",
+"pos": "D",
+"team": "MIN",
+"opp": "PIT",
+"home": false,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.3408,
+"fair": 193,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "A",
+"start": "2027-01-01T23:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-05",
+"o": "PHI",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-08",
+"o": "EDM",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-10",
+"o": "CBJ",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-12",
+"o": "WPG",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-15",
+"o": "TOR",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-18",
+"o": "ANA",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-19",
+"o": "MTL",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-22",
+"o": "LA",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-26",
+"o": "WPG",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-28",
+"o": "VGK",
+"at": "vs",
+"v": 1
+}
+],
+"rates": {
+"season": 0.343,
+"season_n": 35,
+"l10": 0.1,
+"l40": 0.325,
+"last_season": 0.257,
+"last_season_n": 74,
+"near": 0.5,
+"ceiling_pct": 0.825
+},
+"trend": "down",
+"vs_opp": {
+"games": 1,
+"hits": 0,
+"avg": 0.0
+},
+"usage": {
+"toi_l10": 28.7,
+"pp_pts_pg": 0.42,
+"shots_pg": 2.6,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-28"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 0.53,
+"goals_rank": 14,
+"shots_pg": 7.2,
+"shots_rank": 21,
+"of": 32,
+"group": "defensemen"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Arturs Silovs",
+"sv": 0.8829,
+"l10_sv": 0.871,
+"l10_gsax": -4.1,
+"last_start": "2026-12-31",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 17,
+"ga": 29
+}
+},
+"parts": {
+"opp_factor": 1.157,
+"goalie_factor": 1.077
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Quinn Hughes has two or more points in 34% of 35 games this season and 10% of his last 10 (26% last season). He reached 1+ point (one short of the line or better) in 83% of his last 40, on 28.7 minutes a night over the last 10 and 2.6 shots a game, with a spot on power-play unit 1. PIT allows 0.53 goals a game to defensemen (#14 of 32, 1 = most). Projected goalie Arturs Silovs is at a 0.871 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8481559-p2",
+"aid": "8481559",
+"player": "Jack Hughes",
+"pos": "C",
+"team": "NJ",
+"opp": "ANA",
+"home": false,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.3337,
+"fair": 200,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "A",
+"start": "2027-01-01T21:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-09",
+"o": "DET",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-12",
+"o": "BOS",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-15",
+"o": "NYR",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-17",
+"o": "TOR",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-19",
+"o": "BOS",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-20",
+"o": "NSH",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-22",
+"o": "NYR",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-26",
+"o": "BUF",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-27",
+"o": "BOS",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-29",
+"o": "UTA",
+"at": "@",
+"v": 1
+}
+],
+"rates": {
+"season": 0.39,
+"season_n": 41,
+"l10": 0.2,
+"l40": 0.4,
+"last_season": 0.393,
+"last_season_n": 61,
+"near": 0.325,
+"ceiling_pct": 0.725
+},
+"trend": "down",
+"vs_opp": {
+"games": 2,
+"hits": 1,
+"avg": 1.5
+},
+"usage": {
+"toi_l10": 20.36,
+"pp_pts_pg": 0.35,
+"shots_pg": 3.48,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.0,
+"goals_rank": 5,
+"shots_pg": 18.5,
+"shots_rank": 22,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Lukas Dostal",
+"sv": 0.8807,
+"l10_sv": 0.858,
+"l10_gsax": -5.6,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 13,
+"ga": 15
+}
+},
+"parts": {
+"opp_factor": 1.139,
+"goalie_factor": 1.095
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Jack Hughes has two or more points in 39% of 41 games this season and 20% of his last 10 (39% last season). He reached 1+ point (one short of the line or better) in 73% of his last 40, on 20.4 minutes a night over the last 10 and 3.5 shots a game, with a spot on power-play unit 1. ANA allows 3.0 goals a game to forwards (#5 of 32, 1 = most). Projected goalie Lukas Dostal is at a 0.858 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8481557-p2",
+"aid": "8481557",
+"player": "Matt Boldy",
+"pos": "L",
+"team": "MIN",
+"opp": "PIT",
+"home": false,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.3209,
+"fair": 212,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "A",
+"start": "2027-01-01T23:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-05",
+"o": "PHI",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-08",
+"o": "EDM",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-10",
+"o": "CBJ",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-12",
+"o": "WPG",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-15",
+"o": "TOR",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-18",
+"o": "ANA",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-19",
+"o": "MTL",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-22",
+"o": "LA",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-26",
+"o": "WPG",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-28",
+"o": "VGK",
+"at": "vs",
+"v": 2
+}
+],
+"rates": {
+"season": 0.317,
+"season_n": 41,
+"l10": 0.3,
+"l40": 0.325,
+"last_season": 0.316,
+"last_season_n": 76,
+"near": 0.35,
+"ceiling_pct": 0.675
+},
+"trend": "flat",
+"vs_opp": {
+"games": 2,
+"hits": 1,
+"avg": 1.5
+},
+"usage": {
+"toi_l10": 20.99,
+"pp_pts_pg": 0.35,
+"shots_pg": 3.6,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-28"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.12,
+"goals_rank": 3,
+"shots_pg": 19.9,
+"shots_rank": 13,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Arturs Silovs",
+"sv": 0.8829,
+"l10_sv": 0.871,
+"l10_gsax": -4.1,
+"last_start": "2026-12-31",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 17,
+"ga": 29
+}
+},
+"parts": {
+"opp_factor": 1.157,
+"goalie_factor": 1.077
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Matt Boldy has two or more points in 32% of 41 games this season and 30% of his last 10 (32% last season). He reached 1+ point (one short of the line or better) in 68% of his last 40, on 21.0 minutes a night over the last 10 and 3.6 shots a game, with a spot on power-play unit 1. PIT allows 3.12 goals a game to forwards (#3 of 32, 1 = most). Projected goalie Arturs Silovs is at a 0.871 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8483445-s5",
+"aid": "8483445",
+"player": "Cutter Gauthier",
+"pos": "L",
+"team": "ANA",
+"opp": "NJ",
+"home": true,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.3149,
+"fair": 218,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "A",
+"start": "2027-01-01T21:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "OTT",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-10",
+"o": "MTL",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-12",
+"o": "BUF",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-13",
+"o": "TOR",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-16",
+"o": "VAN",
+"at": "vs",
+"v": 8
+},
+{
+"d": "2026-12-18",
+"o": "MIN",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-20",
+"o": "EDM",
+"at": "@",
+"v": 6
+},
+{
+"d": "2026-12-22",
+"o": "VGK",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-12-27",
+"o": "COL",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-12-29",
+"o": "TOR",
+"at": "vs",
+"v": 6
+}
+],
+"rates": {
+"season": 0.375,
+"season_n": 40,
+"l10": 0.3,
+"l40": 0.375,
+"last_season": 0.329,
+"last_season_n": 76,
+"near": 0.225,
+"ceiling_pct": 0.6
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 1.33
+},
+"usage": {
+"toi_l10": 20.04,
+"pp_pts_pg": 0.53,
+"shots_pg": 4.17,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.51,
+"goals_rank": 19,
+"shots_pg": 17.7,
+"shots_rank": 28,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Connor Hellebuyck",
+"sv": 0.899,
+"l10_sv": 0.896,
+"l10_gsax": 0.3,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 8,
+"ga": 20
+}
+},
+"parts": {
+"opp_factor": 0.952,
+"goalie_factor": 0.97
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Cutter Gauthier has five or more shots on goal in 38% of 40 games this season and 30% of his last 10 (33% last season). He reached 4+ shots on goal (one short of the line or better) in 60% of his last 40, on 20.0 minutes a night over the last 10 and 4.2 shots a game, with a spot on power-play unit 1. NJ allows 17.7 shots a game to forwards (#28 of 32, 1 = most).",
+"check": "pending"
+},
+{
+"id": "8483445-p2",
+"aid": "8483445",
+"player": "Cutter Gauthier",
+"pos": "L",
+"team": "ANA",
+"opp": "NJ",
+"home": true,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.3113,
+"fair": 221,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "A",
+"start": "2027-01-01T21:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "OTT",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-10",
+"o": "MTL",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-12",
+"o": "BUF",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-13",
+"o": "TOR",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-16",
+"o": "VAN",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-18",
+"o": "MIN",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-20",
+"o": "EDM",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-22",
+"o": "VGK",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-27",
+"o": "COL",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-29",
+"o": "TOR",
+"at": "vs",
+"v": 0
+}
+],
+"rates": {
+"season": 0.3,
+"season_n": 40,
+"l10": 0.3,
+"l40": 0.3,
+"last_season": 0.263,
+"last_season_n": 76,
+"near": 0.375,
+"ceiling_pct": 0.675
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 1,
+"avg": 0.67
+},
+"usage": {
+"toi_l10": 20.04,
+"pp_pts_pg": 0.53,
+"shots_pg": 4.17,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.51,
+"goals_rank": 19,
+"shots_pg": 17.7,
+"shots_rank": 28,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Connor Hellebuyck",
+"sv": 0.899,
+"l10_sv": 0.896,
+"l10_gsax": 0.3,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 8,
+"ga": 20
+}
+},
+"parts": {
+"opp_factor": 0.946,
+"goalie_factor": 0.97
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Cutter Gauthier has two or more points in 30% of 40 games this season and 30% of his last 10 (26% last season). He reached 1+ point (one short of the line or better) in 68% of his last 40, on 20.0 minutes a night over the last 10 and 4.2 shots a game, with a spot on power-play unit 1. NJ allows 2.51 goals a game to forwards (#19 of 32, 1 = most). Projected goalie Connor Hellebuyck is at a 0.896 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8479314-p2",
+"aid": "8479314",
+"player": "Matthew Tkachuk",
+"pos": "L",
+"team": "FLA",
+"opp": "NSH",
+"home": false,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.3069,
+"fair": 226,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "A",
+"start": "2027-01-01T19:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-03",
+"o": "TOR",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-05",
+"o": "MTL",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-08",
+"o": "BOS",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-10",
+"o": "PIT",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-12",
+"o": "DET",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-19",
+"o": "CGY",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-21",
+"o": "STL",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-26",
+"o": "TB",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-28",
+"o": "NSH",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-30",
+"o": "BUF",
+"at": "vs",
+"v": 1
+}
+],
+"rates": {
+"season": 0.263,
+"season_n": 38,
+"l10": 0.4,
+"l40": 0.275,
+"last_season": 0.355,
+"last_season_n": 31,
+"near": 0.475,
+"ceiling_pct": 0.75
+},
+"trend": "up",
+"vs_opp": {
+"games": 1,
+"hits": 0,
+"avg": 0.0
+},
+"usage": {
+"toi_l10": 17.38,
+"pp_pts_pg": 0.55,
+"shots_pg": 2.4,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-30"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.3,
+"goals_rank": 26,
+"shots_pg": 19.9,
+"shots_rank": 12,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Juuse Saros",
+"sv": 0.9002,
+"l10_sv": 0.899,
+"l10_gsax": 0.8,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 14,
+"ga": 12
+}
+},
+"parts": {
+"opp_factor": 0.918,
+"goalie_factor": 0.959
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Matthew Tkachuk has two or more points in 26% of 38 games this season and 40% of his last 10 (36% last season). He reached 1+ point (one short of the line or better) in 75% of his last 40, on 17.4 minutes a night over the last 10 and 2.4 shots a game, with a spot on power-play unit 1. NSH allows 2.3 goals a game to forwards (#26 of 32, 1 = most). Projected goalie Juuse Saros is at a 0.899 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8484153-p2",
+"aid": "8484153",
+"player": "Leo Carlsson",
+"pos": "C",
+"team": "ANA",
+"opp": "NJ",
+"home": true,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2875,
+"fair": 248,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T21:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "OTT",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-10",
+"o": "MTL",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-12",
+"o": "BUF",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-13",
+"o": "TOR",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-16",
+"o": "VAN",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-18",
+"o": "MIN",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-20",
+"o": "EDM",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-22",
+"o": "VGK",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-27",
+"o": "COL",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-29",
+"o": "TOR",
+"at": "vs",
+"v": 0
+}
+],
+"rates": {
+"season": 0.333,
+"season_n": 36,
+"l10": 0.2,
+"l40": 0.3,
+"last_season": 0.257,
+"last_season_n": 70,
+"near": 0.375,
+"ceiling_pct": 0.675
+},
+"trend": "down",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 0.67
+},
+"usage": {
+"toi_l10": 19.66,
+"pp_pts_pg": 0.55,
+"shots_pg": 2.25,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.51,
+"goals_rank": 19,
+"shots_pg": 17.7,
+"shots_rank": 28,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Connor Hellebuyck",
+"sv": 0.899,
+"l10_sv": 0.896,
+"l10_gsax": 0.3,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 8,
+"ga": 20
+}
+},
+"parts": {
+"opp_factor": 0.946,
+"goalie_factor": 0.97
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Leo Carlsson has two or more points in 33% of 36 games this season and 20% of his last 10 (26% last season). He reached 1+ point (one short of the line or better) in 68% of his last 40, on 19.7 minutes a night over the last 10 and 2.3 shots a game, with a spot on power-play unit 1. NJ allows 2.51 goals a game to forwards (#19 of 32, 1 = most). Projected goalie Connor Hellebuyck is at a 0.896 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8481605-p2",
+"aid": "8481605",
+"player": "Jackson LaCombe",
+"pos": "D",
+"team": "ANA",
+"opp": "NJ",
+"home": true,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2823,
+"fair": 254,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T21:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "OTT",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-10",
+"o": "MTL",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-12",
+"o": "BUF",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-13",
+"o": "TOR",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-16",
+"o": "VAN",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-18",
+"o": "MIN",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-20",
+"o": "EDM",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-22",
+"o": "VGK",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-27",
+"o": "COL",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-29",
+"o": "TOR",
+"at": "vs",
+"v": 1
+}
+],
+"rates": {
+"season": 0.195,
+"season_n": 41,
+"l10": 0.2,
+"l40": 0.2,
+"last_season": 0.098,
+"last_season_n": 82,
+"near": 0.5,
+"ceiling_pct": 0.7
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 0.67
+},
+"usage": {
+"toi_l10": 24.42,
+"pp_pts_pg": 0.57,
+"shots_pg": 0.78,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 0.39,
+"goals_rank": 25,
+"shots_pg": 7.7,
+"shots_rank": 14,
+"of": 32,
+"group": "defensemen"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Connor Hellebuyck",
+"sv": 0.899,
+"l10_sv": 0.896,
+"l10_gsax": 0.3,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 8,
+"ga": 20
+}
+},
+"parts": {
+"opp_factor": 0.946,
+"goalie_factor": 0.97
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Jackson LaCombe has two or more points in 20% of 41 games this season and 20% of his last 10 (10% last season). He reached 1+ point (one short of the line or better) in 70% of his last 40, on 24.4 minutes a night over the last 10 and 0.8 shots a game, with a spot on power-play unit 1. NJ allows 0.39 goals a game to defensemen (#25 of 32, 1 = most). Projected goalie Connor Hellebuyck is at a 0.896 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8477956-p2",
+"aid": "8477956",
+"player": "David Pastrnak",
+"pos": "R",
+"team": "BOS",
+"opp": "CHI",
+"home": false,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2814,
+"fair": 255,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T20:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-27",
+"o": "TOR",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-05",
+"o": "DET",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-08",
+"o": "FLA",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-17",
+"o": "STL",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-19",
+"o": "NJ",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-20",
+"o": "PHI",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-22",
+"o": "NYI",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-26",
+"o": "NYI",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-27",
+"o": "NJ",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-30",
+"o": "EDM",
+"at": "vs",
+"v": 0
+}
+],
+"rates": {
+"season": 0.324,
+"season_n": 34,
+"l10": 0.1,
+"l40": 0.3,
+"last_season": 0.377,
+"last_season_n": 77,
+"near": 0.35,
+"ceiling_pct": 0.65
+},
+"trend": "down",
+"vs_opp": {
+"games": 3,
+"hits": 1,
+"avg": 1.33
+},
+"usage": {
+"toi_l10": 18.86,
+"pp_pts_pg": 0.4,
+"shots_pg": 3.1,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-30"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.11,
+"goals_rank": 4,
+"shots_pg": 21.6,
+"shots_rank": 2,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Spencer Knight",
+"sv": 0.8937,
+"l10_sv": 0.885,
+"l10_gsax": -1.8,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 13,
+"ga": 17
+}
+},
+"parts": {
+"opp_factor": 1.165,
+"goalie_factor": 1.007
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "David Pastrnak has two or more points in 32% of 34 games this season and 10% of his last 10 (38% last season). He reached 1+ point (one short of the line or better) in 65% of his last 40, on 18.9 minutes a night over the last 10 and 3.1 shots a game, with a spot on power-play unit 1. CHI allows 3.11 goals a game to forwards (#4 of 32, 1 = most). Projected goalie Spencer Knight is at a 0.885 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8474600-p2",
+"aid": "8474600",
+"player": "Roman Josi",
+"pos": "D",
+"team": "NSH",
+"opp": "FLA",
+"home": true,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2739,
+"fair": 265,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T19:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "CGY",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-10",
+"o": "VAN",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-12",
+"o": "SEA",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-15",
+"o": "SEA",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-18",
+"o": "NYR",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-20",
+"o": "NJ",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-22",
+"o": "WPG",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-26",
+"o": "DET",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-28",
+"o": "FLA",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-29",
+"o": "TB",
+"at": "@",
+"v": 0
+}
+],
+"rates": {
+"season": 0.275,
+"season_n": 40,
+"l10": 0.3,
+"l40": 0.275,
+"last_season": 0.162,
+"last_season_n": 68,
+"near": 0.35,
+"ceiling_pct": 0.625
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 1.0
+},
+"usage": {
+"toi_l10": 25.18,
+"pp_pts_pg": 0.45,
+"shots_pg": 3.08,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 0.45,
+"goals_rank": 21,
+"shots_pg": 7.5,
+"shots_rank": 17,
+"of": 32,
+"group": "defensemen"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Jacob Markstrom",
+"sv": 0.8939,
+"l10_sv": 0.903,
+"l10_gsax": 2.8,
+"last_start": "2026-12-30",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 19,
+"ga": 14
+}
+},
+"parts": {
+"opp_factor": 0.918,
+"goalie_factor": 1.005
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Roman Josi has two or more points in 28% of 40 games this season and 30% of his last 10 (16% last season). He reached 1+ point (one short of the line or better) in 63% of his last 40, on 25.2 minutes a night over the last 10 and 3.1 shots a game, with a spot on power-play unit 1. FLA allows 0.45 goals a game to defensemen (#21 of 32, 1 = most). Projected goalie Jacob Markstrom is at a 0.903 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8476887-p2",
+"aid": "8476887",
+"player": "Filip Forsberg",
+"pos": "L",
+"team": "NSH",
+"opp": "FLA",
+"home": true,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2578,
+"fair": 288,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T19:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "CGY",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-10",
+"o": "VAN",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-12",
+"o": "SEA",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-15",
+"o": "SEA",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-18",
+"o": "NYR",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-20",
+"o": "NJ",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-22",
+"o": "WPG",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-26",
+"o": "DET",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-28",
+"o": "FLA",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-29",
+"o": "TB",
+"at": "@",
+"v": 2
+}
+],
+"rates": {
+"season": 0.3,
+"season_n": 40,
+"l10": 0.2,
+"l40": 0.3,
+"last_season": 0.207,
+"last_season_n": 82,
+"near": 0.425,
+"ceiling_pct": 0.725
+},
+"trend": "down",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 0.33
+},
+"usage": {
+"toi_l10": 21.49,
+"pp_pts_pg": 0.4,
+"shots_pg": 2.98,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.35,
+"goals_rank": 25,
+"shots_pg": 18.1,
+"shots_rank": 25,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Jacob Markstrom",
+"sv": 0.8939,
+"l10_sv": 0.903,
+"l10_gsax": 2.8,
+"last_start": "2026-12-30",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 19,
+"ga": 14
+}
+},
+"parts": {
+"opp_factor": 0.918,
+"goalie_factor": 1.005
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Filip Forsberg has two or more points in 30% of 40 games this season and 20% of his last 10 (21% last season). He reached 1+ point (one short of the line or better) in 73% of his last 40, on 21.5 minutes a night over the last 10 and 3.0 shots a game, with a spot on power-play unit 1. FLA allows 2.35 goals a game to forwards (#25 of 32, 1 = most). Projected goalie Jacob Markstrom is at a 0.903 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8484801-s5",
+"aid": "8484801",
+"player": "Macklin Celebrini",
+"pos": "C",
+"team": "SJ",
+"opp": "PHI",
+"home": true,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.257,
+"fair": 289,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "A",
+"start": "2027-01-01T21:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "SEA",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-12-09",
+"o": "LA",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-11",
+"o": "LA",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-14",
+"o": "VAN",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-16",
+"o": "VGK",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-19",
+"o": "VAN",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-22",
+"o": "SEA",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-26",
+"o": "VGK",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-12-28",
+"o": "WPG",
+"at": "@",
+"v": 5
+},
+{
+"d": "2026-12-29",
+"o": "CGY",
+"at": "@",
+"v": 2
+}
+],
+"rates": {
+"season": 0.39,
+"season_n": 41,
+"l10": 0.2,
+"l40": 0.375,
+"last_season": 0.329,
+"last_season_n": 82,
+"near": 0.1,
+"ceiling_pct": 0.475
+},
+"trend": "down",
+"vs_opp": {
+"games": 2,
+"hits": 1,
+"avg": 4.0
+},
+"usage": {
+"toi_l10": 20.54,
+"pp_pts_pg": 0.5,
+"shots_pg": 3.58,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.59,
+"goals_rank": 16,
+"shots_pg": 20.0,
+"shots_rank": 11,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Joseph Woll",
+"sv": 0.8957,
+"l10_sv": 0.904,
+"l10_gsax": 2.6,
+"last_start": "2026-12-27",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 14,
+"ga": 13
+}
+},
+"parts": {
+"opp_factor": 1.009,
+"goalie_factor": 0.993
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Macklin Celebrini has five or more shots on goal in 39% of 41 games this season and 20% of his last 10 (33% last season). He reached 4+ shots on goal (one short of the line or better) in 48% of his last 40, on 20.5 minutes a night over the last 10 and 3.6 shots a game, with a spot on power-play unit 1. PHI allows 20.0 shots a game to forwards (#11 of 32, 1 = most).",
+"check": "pending"
+},
+{
+"id": "8480002-p2",
+"aid": "8480002",
+"player": "Nico Hischier",
+"pos": "C",
+"team": "NJ",
+"opp": "ANA",
+"home": false,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2519,
+"fair": 297,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T21:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-09",
+"o": "DET",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-12",
+"o": "BOS",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-15",
+"o": "NYR",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-17",
+"o": "TOR",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-19",
+"o": "BOS",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-20",
+"o": "NSH",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-22",
+"o": "NYR",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-26",
+"o": "BUF",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-27",
+"o": "BOS",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-29",
+"o": "UTA",
+"at": "@",
+"v": 1
+}
+],
+"rates": {
+"season": 0.171,
+"season_n": 41,
+"l10": 0.1,
+"l40": 0.175,
+"last_season": 0.22,
+"last_season_n": 82,
+"near": 0.425,
+"ceiling_pct": 0.6
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 0.33
+},
+"usage": {
+"toi_l10": 19.39,
+"pp_pts_pg": 0.35,
+"shots_pg": 2.23,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.0,
+"goals_rank": 5,
+"shots_pg": 18.5,
+"shots_rank": 22,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Lukas Dostal",
+"sv": 0.8807,
+"l10_sv": 0.858,
+"l10_gsax": -5.6,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 13,
+"ga": 15
+}
+},
+"parts": {
+"opp_factor": 1.139,
+"goalie_factor": 1.095
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Nico Hischier has two or more points in 17% of 41 games this season and 10% of his last 10 (22% last season). He reached 1+ point (one short of the line or better) in 60% of his last 40, on 19.4 minutes a night over the last 10 and 2.2 shots a game, with a spot on power-play unit 1. ANA allows 3.0 goals a game to forwards (#5 of 32, 1 = most). Projected goalie Lukas Dostal is at a 0.858 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8484762-p2",
+"aid": "8484762",
+"player": "Beckett Sennecke",
+"pos": "R",
+"team": "ANA",
+"opp": "NJ",
+"home": true,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2507,
+"fair": 299,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T21:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "OTT",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-10",
+"o": "MTL",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-12",
+"o": "BUF",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-13",
+"o": "TOR",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-16",
+"o": "VAN",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-18",
+"o": "MIN",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-20",
+"o": "EDM",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-22",
+"o": "VGK",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-27",
+"o": "COL",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-29",
+"o": "TOR",
+"at": "vs",
+"v": 1
+}
+],
+"rates": {
+"season": 0.297,
+"season_n": 37,
+"l10": 0.2,
+"l40": 0.275,
+"last_season": 0.171,
+"last_season_n": 82,
+"near": 0.35,
+"ceiling_pct": 0.625
+},
+"trend": "down",
+"vs_opp": {
+"games": 3,
+"hits": 1,
+"avg": 0.67
+},
+"usage": {
+"toi_l10": 19.67,
+"pp_pts_pg": 0.42,
+"shots_pg": 2.7,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.51,
+"goals_rank": 19,
+"shots_pg": 17.7,
+"shots_rank": 28,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Connor Hellebuyck",
+"sv": 0.899,
+"l10_sv": 0.896,
+"l10_gsax": 0.3,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 8,
+"ga": 20
+}
+},
+"parts": {
+"opp_factor": 0.946,
+"goalie_factor": 0.97
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Beckett Sennecke has two or more points in 30% of 37 games this season and 20% of his last 10 (17% last season). He reached 1+ point (one short of the line or better) in 63% of his last 40, on 19.7 minutes a night over the last 10 and 2.7 shots a game, with a spot on power-play unit 1. NJ allows 2.51 goals a game to forwards (#19 of 32, 1 = most). Projected goalie Connor Hellebuyck is at a 0.896 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8477495-p2",
+"aid": "8477495",
+"player": "Seth Jones",
+"pos": "D",
+"team": "FLA",
+"opp": "NSH",
+"home": false,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2497,
+"fair": 301,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T19:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "BOS",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-10",
+"o": "PIT",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-12",
+"o": "DET",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-14",
+"o": "PHI",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-15",
+"o": "BOS",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-19",
+"o": "CGY",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-21",
+"o": "STL",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-26",
+"o": "TB",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-28",
+"o": "NSH",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-30",
+"o": "BUF",
+"at": "vs",
+"v": 0
+}
+],
+"rates": {
+"season": 0.175,
+"season_n": 40,
+"l10": 0.1,
+"l40": 0.175,
+"last_season": 0.135,
+"last_season_n": 52,
+"near": 0.5,
+"ceiling_pct": 0.675
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 0.67
+},
+"usage": {
+"toi_l10": 24.56,
+"pp_pts_pg": 0.47,
+"shots_pg": 2.25,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-30"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 0.5,
+"goals_rank": 18,
+"shots_pg": 8.2,
+"shots_rank": 6,
+"of": 32,
+"group": "defensemen"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Juuse Saros",
+"sv": 0.9002,
+"l10_sv": 0.899,
+"l10_gsax": 0.8,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 14,
+"ga": 12
+}
+},
+"parts": {
+"opp_factor": 0.918,
+"goalie_factor": 0.959
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Seth Jones has two or more points in 18% of 40 games this season and 10% of his last 10 (14% last season). He reached 1+ point (one short of the line or better) in 68% of his last 40, on 24.6 minutes a night over the last 10 and 2.3 shots a game, with a spot on power-play unit 1. NSH allows 0.5 goals a game to defensemen (#18 of 32, 1 = most). Projected goalie Juuse Saros is at a 0.899 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8481557-s5",
+"aid": "8481557",
+"player": "Matt Boldy",
+"pos": "L",
+"team": "MIN",
+"opp": "PIT",
+"home": false,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.2484,
+"fair": 302,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "A",
+"start": "2027-01-01T23:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-05",
+"o": "PHI",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-08",
+"o": "EDM",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-10",
+"o": "CBJ",
+"at": "@",
+"v": 6
+},
+{
+"d": "2026-12-12",
+"o": "WPG",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-15",
+"o": "TOR",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-12-18",
+"o": "ANA",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-19",
+"o": "MTL",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-12-22",
+"o": "LA",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-26",
+"o": "WPG",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-12-28",
+"o": "VGK",
+"at": "vs",
+"v": 4
+}
+],
+"rates": {
+"season": 0.317,
+"season_n": 41,
+"l10": 0.3,
+"l40": 0.3,
+"last_season": 0.237,
+"last_season_n": 76,
+"near": 0.15,
+"ceiling_pct": 0.45
+},
+"trend": "flat",
+"vs_opp": {
+"games": 2,
+"hits": 0,
+"avg": 2.5
+},
+"usage": {
+"toi_l10": 20.99,
+"pp_pts_pg": 0.35,
+"shots_pg": 3.6,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-28"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.12,
+"goals_rank": 3,
+"shots_pg": 19.9,
+"shots_rank": 13,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Arturs Silovs",
+"sv": 0.8829,
+"l10_sv": 0.871,
+"l10_gsax": -4.1,
+"last_start": "2026-12-31",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 17,
+"ga": 29
+}
+},
+"parts": {
+"opp_factor": 1.006,
+"goalie_factor": 1.077
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Matt Boldy has five or more shots on goal in 32% of 41 games this season and 30% of his last 10 (24% last season). He reached 4+ shots on goal (one short of the line or better) in 45% of his last 40, on 21.0 minutes a night over the last 10 and 3.6 shots a game, with a spot on power-play unit 1. PIT allows 19.9 shots a game to forwards (#13 of 32, 1 = most).",
+"check": "pending"
+},
+{
+"id": "8474564-p2",
+"aid": "8474564",
+"player": "Steven Stamkos",
+"pos": "C",
+"team": "NSH",
+"opp": "FLA",
+"home": true,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2344,
+"fair": 327,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T19:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "CGY",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-10",
+"o": "VAN",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-12",
+"o": "SEA",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-15",
+"o": "SEA",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-18",
+"o": "NYR",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-20",
+"o": "NJ",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-22",
+"o": "WPG",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-26",
+"o": "DET",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-28",
+"o": "FLA",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-29",
+"o": "TB",
+"at": "@",
+"v": 1
+}
+],
+"rates": {
+"season": 0.225,
+"season_n": 40,
+"l10": 0.2,
+"l40": 0.225,
+"last_season": 0.195,
+"last_season_n": 82,
+"near": 0.525,
+"ceiling_pct": 0.75
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 0.67
+},
+"usage": {
+"toi_l10": 18.12,
+"pp_pts_pg": 0.42,
+"shots_pg": 2.42,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.35,
+"goals_rank": 25,
+"shots_pg": 18.1,
+"shots_rank": 25,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Jacob Markstrom",
+"sv": 0.8939,
+"l10_sv": 0.903,
+"l10_gsax": 2.8,
+"last_start": "2026-12-30",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 19,
+"ga": 14
+}
+},
+"parts": {
+"opp_factor": 0.918,
+"goalie_factor": 1.005
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Steven Stamkos has two or more points in 23% of 40 games this season and 20% of his last 10 (20% last season). He reached 1+ point (one short of the line or better) in 75% of his last 40, on 18.1 minutes a night over the last 10 and 2.4 shots a game, with a spot on power-play unit 1. FLA allows 2.35 goals a game to forwards (#25 of 32, 1 = most). Projected goalie Jacob Markstrom is at a 0.903 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8480801-p2",
+"aid": "8480801",
+"player": "Brady Tkachuk",
+"pos": "L",
+"team": "FLA",
+"opp": "NSH",
+"home": false,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2293,
+"fair": 336,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T19:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "BOS",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-10",
+"o": "PIT",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-12",
+"o": "DET",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-14",
+"o": "PHI",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-15",
+"o": "BOS",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-19",
+"o": "CGY",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-21",
+"o": "STL",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-26",
+"o": "TB",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-28",
+"o": "NSH",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-30",
+"o": "BUF",
+"at": "vs",
+"v": 1
+}
+],
+"rates": {
+"season": 0.25,
+"season_n": 40,
+"l10": 0.2,
+"l40": 0.25,
+"last_season": 0.2,
+"last_season_n": 60,
+"near": 0.325,
+"ceiling_pct": 0.575
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 0.33
+},
+"usage": {
+"toi_l10": 16.82,
+"pp_pts_pg": 0.47,
+"shots_pg": 3.33,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-30"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.3,
+"goals_rank": 26,
+"shots_pg": 19.9,
+"shots_rank": 12,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Juuse Saros",
+"sv": 0.9002,
+"l10_sv": 0.899,
+"l10_gsax": 0.8,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 14,
+"ga": 12
+}
+},
+"parts": {
+"opp_factor": 0.918,
+"goalie_factor": 0.959
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Brady Tkachuk has two or more points in 25% of 40 games this season and 20% of his last 10 (20% last season). He reached 1+ point (one short of the line or better) in 58% of his last 40, on 16.8 minutes a night over the last 10 and 3.3 shots a game, with a spot on power-play unit 1. NSH allows 2.3 goals a game to forwards (#26 of 32, 1 = most). Projected goalie Juuse Saros is at a 0.899 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8475158-p2",
+"aid": "8475158",
+"player": "Ryan O'Reilly",
+"pos": "C",
+"team": "NSH",
+"opp": "FLA",
+"home": true,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2276,
+"fair": 339,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T19:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "CGY",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-10",
+"o": "VAN",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-12",
+"o": "SEA",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-15",
+"o": "SEA",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-18",
+"o": "NYR",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-20",
+"o": "NJ",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-22",
+"o": "WPG",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-26",
+"o": "DET",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-28",
+"o": "FLA",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-29",
+"o": "TB",
+"at": "@",
+"v": 1
+}
+],
+"rates": {
+"season": 0.225,
+"season_n": 40,
+"l10": 0.2,
+"l40": 0.225,
+"last_season": 0.222,
+"last_season_n": 81,
+"near": 0.4,
+"ceiling_pct": 0.625
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 1,
+"avg": 0.67
+},
+"usage": {
+"toi_l10": 20.12,
+"pp_pts_pg": 0.38,
+"shots_pg": 1.82,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.35,
+"goals_rank": 25,
+"shots_pg": 18.1,
+"shots_rank": 25,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Jacob Markstrom",
+"sv": 0.8939,
+"l10_sv": 0.903,
+"l10_gsax": 2.8,
+"last_start": "2026-12-30",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 19,
+"ga": 14
+}
+},
+"parts": {
+"opp_factor": 0.918,
+"goalie_factor": 1.005
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Ryan O'Reilly has two or more points in 23% of 40 games this season and 20% of his last 10 (22% last season). He reached 1+ point (one short of the line or better) in 63% of his last 40, on 20.1 minutes a night over the last 10 and 1.8 shots a game, with a spot on power-play unit 1. FLA allows 2.35 goals a game to forwards (#25 of 32, 1 = most). Projected goalie Jacob Markstrom is at a 0.903 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8480801-s5",
+"aid": "8480801",
+"player": "Brady Tkachuk",
+"pos": "L",
+"team": "FLA",
+"opp": "NSH",
+"home": false,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.2238,
+"fair": 347,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "A",
+"start": "2027-01-01T19:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "BOS",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-12-10",
+"o": "PIT",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-12",
+"o": "DET",
+"at": "@",
+"v": 4
+},
+{
+"d": "2026-12-14",
+"o": "PHI",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-15",
+"o": "BOS",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-19",
+"o": "CGY",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-21",
+"o": "STL",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-26",
+"o": "TB",
+"at": "vs",
+"v": 7
+},
+{
+"d": "2026-12-28",
+"o": "NSH",
+"at": "vs",
+"v": 6
+},
+{
+"d": "2026-12-30",
+"o": "BUF",
+"at": "vs",
+"v": 1
+}
+],
+"rates": {
+"season": 0.2,
+"season_n": 40,
+"l10": 0.2,
+"l40": 0.2,
+"last_season": 0.3,
+"last_season_n": 60,
+"near": 0.2,
+"ceiling_pct": 0.4
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 1,
+"avg": 3.0
+},
+"usage": {
+"toi_l10": 16.82,
+"pp_pts_pg": 0.47,
+"shots_pg": 3.33,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-30"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.3,
+"goals_rank": 26,
+"shots_pg": 19.9,
+"shots_rank": 12,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Juuse Saros",
+"sv": 0.9002,
+"l10_sv": 0.899,
+"l10_gsax": 0.8,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 14,
+"ga": 12
+}
+},
+"parts": {
+"opp_factor": 1.041,
+"goalie_factor": 0.959
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Brady Tkachuk has five or more shots on goal in 20% of 40 games this season and 20% of his last 10 (30% last season). He reached 4+ shots on goal (one short of the line or better) in 40% of his last 40, on 16.8 minutes a night over the last 10 and 3.3 shots a game, with a spot on power-play unit 1. NSH allows 19.9 shots a game to forwards (#12 of 32, 1 = most).",
+"check": "pending"
+},
+{
+"id": "8477933-p2",
+"aid": "8477933",
+"player": "Sam Reinhart",
+"pos": "C",
+"team": "FLA",
+"opp": "NSH",
+"home": false,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2235,
+"fair": 347,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T19:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "BOS",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-10",
+"o": "PIT",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-12",
+"o": "DET",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-14",
+"o": "PHI",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-15",
+"o": "BOS",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-19",
+"o": "CGY",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-21",
+"o": "STL",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-26",
+"o": "TB",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-28",
+"o": "NSH",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-30",
+"o": "BUF",
+"at": "vs",
+"v": 1
+}
+],
+"rates": {
+"season": 0.225,
+"season_n": 40,
+"l10": 0.2,
+"l40": 0.225,
+"last_season": 0.25,
+"last_season_n": 64,
+"near": 0.4,
+"ceiling_pct": 0.625
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 1,
+"avg": 1.33
+},
+"usage": {
+"toi_l10": 21.03,
+"pp_pts_pg": 0.38,
+"shots_pg": 2.95,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-30"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.3,
+"goals_rank": 26,
+"shots_pg": 19.9,
+"shots_rank": 12,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Juuse Saros",
+"sv": 0.9002,
+"l10_sv": 0.899,
+"l10_gsax": 0.8,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 14,
+"ga": 12
+}
+},
+"parts": {
+"opp_factor": 0.918,
+"goalie_factor": 0.959
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Sam Reinhart has two or more points in 23% of 40 games this season and 20% of his last 10 (25% last season). He reached 1+ point (one short of the line or better) in 63% of his last 40, on 21.0 minutes a night over the last 10 and 3.0 shots a game, with a spot on power-play unit 1. NSH allows 2.3 goals a game to forwards (#26 of 32, 1 = most). Projected goalie Juuse Saros is at a 0.899 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8475798-p2",
+"aid": "8475798",
+"player": "Mikael Granlund",
+"pos": "C",
+"team": "ANA",
+"opp": "NJ",
+"home": true,
+"market": "2+ Points",
+"mk": "p2",
+"hurdle": 2,
+"p": 0.2231,
+"fair": 348,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T21:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "OTT",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-10",
+"o": "MTL",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-12",
+"o": "BUF",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-13",
+"o": "TOR",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-16",
+"o": "VAN",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-18",
+"o": "MIN",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-20",
+"o": "EDM",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-22",
+"o": "VGK",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-27",
+"o": "COL",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-29",
+"o": "TOR",
+"at": "vs",
+"v": 0
+}
+],
+"rates": {
+"season": 0.3,
+"season_n": 40,
+"l10": 0.0,
+"l40": 0.3,
+"last_season": 0.172,
+"last_season_n": 58,
+"near": 0.275,
+"ceiling_pct": 0.575
+},
+"trend": "down",
+"vs_opp": {
+"games": 2,
+"hits": 0,
+"avg": 0.0
+},
+"usage": {
+"toi_l10": 19.48,
+"pp_pts_pg": 0.4,
+"shots_pg": 1.77,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.51,
+"goals_rank": 19,
+"shots_pg": 17.7,
+"shots_rank": 28,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Connor Hellebuyck",
+"sv": 0.899,
+"l10_sv": 0.896,
+"l10_gsax": 0.3,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 8,
+"ga": 20
+}
+},
+"parts": {
+"opp_factor": 0.946,
+"goalie_factor": 0.97
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Mikael Granlund has two or more points in 30% of 40 games this season and 0% of his last 10 (17% last season). He reached 1+ point (one short of the line or better) in 58% of his last 40, on 19.5 minutes a night over the last 10 and 1.8 shots a game, with a spot on power-play unit 1. NJ allows 2.51 goals a game to forwards (#19 of 32, 1 = most). Projected goalie Connor Hellebuyck is at a 0.896 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8481559-s5",
+"aid": "8481559",
+"player": "Jack Hughes",
+"pos": "C",
+"team": "NJ",
+"opp": "ANA",
+"home": false,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.2137,
+"fair": 368,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T21:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-09",
+"o": "DET",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-12",
+"o": "BOS",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-15",
+"o": "NYR",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-17",
+"o": "TOR",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-19",
+"o": "BOS",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-20",
+"o": "NSH",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-22",
+"o": "NYR",
+"at": "@",
+"v": 6
+},
+{
+"d": "2026-12-26",
+"o": "BUF",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-27",
+"o": "BOS",
+"at": "vs",
+"v": 6
+},
+{
+"d": "2026-12-29",
+"o": "UTA",
+"at": "@",
+"v": 1
+}
+],
+"rates": {
+"season": 0.341,
+"season_n": 41,
+"l10": 0.2,
+"l40": 0.325,
+"last_season": 0.377,
+"last_season_n": 61,
+"near": 0.075,
+"ceiling_pct": 0.4
+},
+"trend": "down",
+"vs_opp": {
+"games": 2,
+"hits": 0,
+"avg": 2.0
+},
+"usage": {
+"toi_l10": 20.36,
+"pp_pts_pg": 0.35,
+"shots_pg": 3.48,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.0,
+"goals_rank": 5,
+"shots_pg": 18.5,
+"shots_rank": 22,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Lukas Dostal",
+"sv": 0.8807,
+"l10_sv": 0.858,
+"l10_gsax": -5.6,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 13,
+"ga": 15
+}
+},
+"parts": {
+"opp_factor": 0.955,
+"goalie_factor": 1.095
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Jack Hughes has five or more shots on goal in 34% of 41 games this season and 20% of his last 10 (38% last season). He reached 4+ shots on goal (one short of the line or better) in 40% of his last 40, on 20.4 minutes a night over the last 10 and 3.5 shots a game, with a spot on power-play unit 1. ANA allows 18.5 shots a game to forwards (#22 of 32, 1 = most).",
+"check": "pending"
+},
+{
+"id": "8477956-s5",
+"aid": "8477956",
+"player": "David Pastrnak",
+"pos": "R",
+"team": "BOS",
+"opp": "CHI",
+"home": false,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.1982,
+"fair": 404,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T20:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-27",
+"o": "TOR",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-05",
+"o": "DET",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-08",
+"o": "FLA",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-17",
+"o": "STL",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-19",
+"o": "NJ",
+"at": "@",
+"v": 4
+},
+{
+"d": "2026-12-20",
+"o": "PHI",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-22",
+"o": "NYI",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-26",
+"o": "NYI",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-27",
+"o": "NJ",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-30",
+"o": "EDM",
+"at": "vs",
+"v": 5
+}
+],
+"rates": {
+"season": 0.176,
+"season_n": 34,
+"l10": 0.1,
+"l40": 0.15,
+"last_season": 0.273,
+"last_season_n": 77,
+"near": 0.3,
+"ceiling_pct": 0.45
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 2.67
+},
+"usage": {
+"toi_l10": 18.86,
+"pp_pts_pg": 0.4,
+"shots_pg": 3.1,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-30"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.11,
+"goals_rank": 4,
+"shots_pg": 21.6,
+"shots_rank": 2,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Spencer Knight",
+"sv": 0.8937,
+"l10_sv": 0.885,
+"l10_gsax": -1.8,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 13,
+"ga": 17
+}
+},
+"parts": {
+"opp_factor": 1.065,
+"goalie_factor": 1.007
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "David Pastrnak has five or more shots on goal in 18% of 34 games this season and 10% of his last 10 (27% last season). He reached 4+ shots on goal (one short of the line or better) in 45% of his last 40, on 18.9 minutes a night over the last 10 and 3.1 shots a game, with a spot on power-play unit 1. CHI allows 21.6 shots a game to forwards (#2 of 32, 1 = most).",
+"check": "pending"
+},
+{
+"id": "8474600-s5",
+"aid": "8474600",
+"player": "Roman Josi",
+"pos": "D",
+"team": "NSH",
+"opp": "FLA",
+"home": true,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.1895,
+"fair": 428,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T19:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "CGY",
+"at": "@",
+"v": 4
+},
+{
+"d": "2026-12-10",
+"o": "VAN",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-12",
+"o": "SEA",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-15",
+"o": "SEA",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-12-18",
+"o": "NYR",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-20",
+"o": "NJ",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-22",
+"o": "WPG",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-12-26",
+"o": "DET",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-12-28",
+"o": "FLA",
+"at": "@",
+"v": 6
+},
+{
+"d": "2026-12-29",
+"o": "TB",
+"at": "@",
+"v": 3
+}
+],
+"rates": {
+"season": 0.2,
+"season_n": 40,
+"l10": 0.3,
+"l40": 0.2,
+"last_season": 0.059,
+"last_season_n": 68,
+"near": 0.1,
+"ceiling_pct": 0.3
+},
+"trend": "up",
+"vs_opp": {
+"games": 3,
+"hits": 2,
+"avg": 5.0
+},
+"usage": {
+"toi_l10": 25.18,
+"pp_pts_pg": 0.45,
+"shots_pg": 3.08,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 0.45,
+"goals_rank": 21,
+"shots_pg": 7.5,
+"shots_rank": 17,
+"of": 32,
+"group": "defensemen"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Jacob Markstrom",
+"sv": 0.8939,
+"l10_sv": 0.903,
+"l10_gsax": 2.8,
+"last_start": "2026-12-30",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 19,
+"ga": 14
+}
+},
+"parts": {
+"opp_factor": 0.962,
+"goalie_factor": 1.005
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Roman Josi has five or more shots on goal in 20% of 40 games this season and 30% of his last 10 (6% last season). He reached 4+ shots on goal (one short of the line or better) in 30% of his last 40, on 25.2 minutes a night over the last 10 and 3.1 shots a game, with a spot on power-play unit 1. FLA allows 7.5 shots a game to defensemen (#17 of 32, 1 = most).",
+"check": "pending"
+},
+{
+"id": "8477933-s5",
+"aid": "8477933",
+"player": "Sam Reinhart",
+"pos": "C",
+"team": "FLA",
+"opp": "NSH",
+"home": false,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.1793,
+"fair": 458,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T19:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "BOS",
+"at": "vs",
+"v": 5
+},
+{
+"d": "2026-12-10",
+"o": "PIT",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-12",
+"o": "DET",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-14",
+"o": "PHI",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-15",
+"o": "BOS",
+"at": "@",
+"v": 4
+},
+{
+"d": "2026-12-19",
+"o": "CGY",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-21",
+"o": "STL",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-26",
+"o": "TB",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-12-28",
+"o": "NSH",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-30",
+"o": "BUF",
+"at": "vs",
+"v": 7
+}
+],
+"rates": {
+"season": 0.175,
+"season_n": 40,
+"l10": 0.2,
+"l40": 0.175,
+"last_season": 0.141,
+"last_season_n": 64,
+"near": 0.125,
+"ceiling_pct": 0.3
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 3.33
+},
+"usage": {
+"toi_l10": 21.03,
+"pp_pts_pg": 0.38,
+"shots_pg": 2.95,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-30"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.3,
+"goals_rank": 26,
+"shots_pg": 19.9,
+"shots_rank": 12,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Juuse Saros",
+"sv": 0.9002,
+"l10_sv": 0.899,
+"l10_gsax": 0.8,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 14,
+"ga": 12
+}
+},
+"parts": {
+"opp_factor": 1.041,
+"goalie_factor": 0.959
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Sam Reinhart has five or more shots on goal in 18% of 40 games this season and 20% of his last 10 (14% last season). He reached 4+ shots on goal (one short of the line or better) in 30% of his last 40, on 21.0 minutes a night over the last 10 and 3.0 shots a game, with a spot on power-play unit 1. NSH allows 19.9 shots a game to forwards (#12 of 32, 1 = most).",
+"check": "pending"
+},
+{
+"id": "8478493-s5",
+"aid": "8478493",
+"player": "Joel Eriksson Ek",
+"pos": "C",
+"team": "MIN",
+"opp": "PIT",
+"home": false,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.168,
+"fair": 495,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T23:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-05",
+"o": "PHI",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-08",
+"o": "EDM",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-10",
+"o": "CBJ",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-12",
+"o": "WPG",
+"at": "vs",
+"v": 6
+},
+{
+"d": "2026-12-15",
+"o": "TOR",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-18",
+"o": "ANA",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-19",
+"o": "MTL",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-22",
+"o": "LA",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-12-26",
+"o": "WPG",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-28",
+"o": "VGK",
+"at": "vs",
+"v": 1
+}
+],
+"rates": {
+"season": 0.171,
+"season_n": 41,
+"l10": 0.1,
+"l40": 0.175,
+"last_season": 0.2,
+"last_season_n": 70,
+"near": 0.125,
+"ceiling_pct": 0.3
+},
+"trend": "flat",
+"vs_opp": {
+"games": 2,
+"hits": 0,
+"avg": 2.0
+},
+"usage": {
+"toi_l10": 19.8,
+"pp_pts_pg": 0.25,
+"shots_pg": 3.05,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-28"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.12,
+"goals_rank": 3,
+"shots_pg": 19.9,
+"shots_rank": 13,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Arturs Silovs",
+"sv": 0.8829,
+"l10_sv": 0.871,
+"l10_gsax": -4.1,
+"last_start": "2026-12-31",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 17,
+"ga": 29
+}
+},
+"parts": {
+"opp_factor": 1.006,
+"goalie_factor": 1.077
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Joel Eriksson Ek has five or more shots on goal in 17% of 41 games this season and 10% of his last 10 (20% last season). He reached 4+ shots on goal (one short of the line or better) in 30% of his last 40, on 19.8 minutes a night over the last 10 and 3.1 shots a game, with a spot on power-play unit 1. PIT allows 19.9 shots a game to forwards (#13 of 32, 1 = most).",
+"check": "pending"
+},
+{
+"id": "8476887-s5",
+"aid": "8476887",
+"player": "Filip Forsberg",
+"pos": "L",
+"team": "NSH",
+"opp": "FLA",
+"home": true,
+"market": "5+ Shots on Goal",
+"mk": "s5",
+"hurdle": 5,
+"p": 0.1668,
+"fair": 499,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T19:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "CGY",
+"at": "@",
+"v": 6
+},
+{
+"d": "2026-12-10",
+"o": "VAN",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-12",
+"o": "SEA",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-15",
+"o": "SEA",
+"at": "vs",
+"v": 7
+},
+{
+"d": "2026-12-18",
+"o": "NYR",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-20",
+"o": "NJ",
+"at": "@",
+"v": 2
+},
+{
+"d": "2026-12-22",
+"o": "WPG",
+"at": "vs",
+"v": 4
+},
+{
+"d": "2026-12-26",
+"o": "DET",
+"at": "vs",
+"v": 3
+},
+{
+"d": "2026-12-28",
+"o": "FLA",
+"at": "@",
+"v": 3
+},
+{
+"d": "2026-12-29",
+"o": "TB",
+"at": "@",
+"v": 5
+}
+],
+"rates": {
+"season": 0.175,
+"season_n": 40,
+"l10": 0.3,
+"l40": 0.175,
+"last_season": 0.159,
+"last_season_n": 82,
+"near": 0.05,
+"ceiling_pct": 0.225
+},
+"trend": "up",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 3.0
+},
+"usage": {
+"toi_l10": 21.49,
+"pp_pts_pg": 0.4,
+"shots_pg": 2.98,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.35,
+"goals_rank": 25,
+"shots_pg": 18.1,
+"shots_rank": 25,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Jacob Markstrom",
+"sv": 0.8939,
+"l10_sv": 0.903,
+"l10_gsax": 2.8,
+"last_start": "2026-12-30",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 19,
+"ga": 14
+}
+},
+"parts": {
+"opp_factor": 0.962,
+"goalie_factor": 1.005
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Filip Forsberg has five or more shots on goal in 18% of 40 games this season and 30% of his last 10 (16% last season). He reached 4+ shots on goal (one short of the line or better) in 23% of his last 40, on 21.5 minutes a night over the last 10 and 3.0 shots a game, with a spot on power-play unit 1. FLA allows 18.1 shots a game to forwards (#25 of 32, 1 = most).",
+"check": "pending"
+},
+{
+"id": "8483445-g2",
+"aid": "8483445",
+"player": "Cutter Gauthier",
+"pos": "L",
+"team": "ANA",
+"opp": "NJ",
+"home": true,
+"market": "2+ Goals",
+"mk": "g2",
+"hurdle": 2,
+"p": 0.121,
+"fair": 726,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "A",
+"start": "2027-01-01T21:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "OTT",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-10",
+"o": "MTL",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-12",
+"o": "BUF",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-13",
+"o": "TOR",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-16",
+"o": "VAN",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-18",
+"o": "MIN",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-20",
+"o": "EDM",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-22",
+"o": "VGK",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-27",
+"o": "COL",
+"at": "vs",
+"v": 1
+},
+{
+"d": "2026-12-29",
+"o": "TOR",
+"at": "vs",
+"v": 0
+}
+],
+"rates": {
+"season": 0.175,
+"season_n": 40,
+"l10": 0.1,
+"l40": 0.175,
+"last_season": 0.092,
+"last_season_n": 76,
+"near": 0.35,
+"ceiling_pct": 0.525
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 0.33
+},
+"usage": {
+"toi_l10": 20.04,
+"pp_pts_pg": 0.53,
+"shots_pg": 4.17,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.51,
+"goals_rank": 19,
+"shots_pg": 17.7,
+"shots_rank": 28,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Connor Hellebuyck",
+"sv": 0.899,
+"l10_sv": 0.896,
+"l10_gsax": 0.3,
+"last_start": "2026-12-29",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 8,
+"ga": 20
+}
+},
+"parts": {
+"opp_factor": 0.946,
+"goalie_factor": 0.97
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Cutter Gauthier has two or more goals in 18% of 40 games this season and 10% of his last 10 (9% last season). He reached 1+ goal (one short of the line or better) in 53% of his last 40, on 20.0 minutes a night over the last 10 and 4.2 shots a game, with a spot on power-play unit 1. NJ allows 2.51 goals a game to forwards (#19 of 32, 1 = most). Projected goalie Connor Hellebuyck is at a 0.896 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8478864-g2",
+"aid": "8478864",
+"player": "Kirill Kaprizov",
+"pos": "L",
+"team": "MIN",
+"opp": "PIT",
+"home": false,
+"market": "2+ Goals",
+"mk": "g2",
+"hurdle": 2,
+"p": 0.1106,
+"fair": 804,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "A",
+"start": "2027-01-01T23:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-11-29",
+"o": "CHI",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-01",
+"o": "ANA",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-03",
+"o": "LA",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-05",
+"o": "PHI",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-08",
+"o": "EDM",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-10",
+"o": "CBJ",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-19",
+"o": "MTL",
+"at": "vs",
+"v": 2
+},
+{
+"d": "2026-12-22",
+"o": "LA",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-26",
+"o": "WPG",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-28",
+"o": "VGK",
+"at": "vs",
+"v": 0
+}
+],
+"rates": {
+"season": 0.105,
+"season_n": 38,
+"l10": 0.1,
+"l40": 0.125,
+"last_season": 0.09,
+"last_season_n": 78,
+"near": 0.35,
+"ceiling_pct": 0.475
+},
+"trend": "flat",
+"vs_opp": {
+"games": 2,
+"hits": 0,
+"avg": 1.0
+},
+"usage": {
+"toi_l10": 20.89,
+"pp_pts_pg": 0.5,
+"shots_pg": 2.55,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-28"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 3.12,
+"goals_rank": 3,
+"shots_pg": 19.9,
+"shots_rank": 13,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Arturs Silovs",
+"sv": 0.8829,
+"l10_sv": 0.871,
+"l10_gsax": -4.1,
+"last_start": "2026-12-31",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 17,
+"ga": 29
+}
+},
+"parts": {
+"opp_factor": 1.157,
+"goalie_factor": 1.077
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Kirill Kaprizov has two or more goals in 11% of 38 games this season and 10% of his last 10 (9% last season). He reached 1+ goal (one short of the line or better) in 48% of his last 40, on 20.9 minutes a night over the last 10 and 2.6 shots a game, with a spot on power-play unit 1. PIT allows 3.12 goals a game to forwards (#3 of 32, 1 = most). Projected goalie Arturs Silovs is at a 0.871 save rate over his last 10.",
+"check": "pending"
+},
+{
+"id": "8474564-g2",
+"aid": "8474564",
+"player": "Steven Stamkos",
+"pos": "C",
+"team": "NSH",
+"opp": "FLA",
+"home": true,
+"market": "2+ Goals",
+"mk": "g2",
+"hurdle": 2,
+"p": 0.0713,
+"fair": 1302,
+"book": null,
+"book_letter": null,
+"edge": null,
+"grade": "B",
+"start": "2027-01-01T19:00:00Z",
+"status": "Active (no injury listed)",
+"last10": [
+{
+"d": "2026-12-08",
+"o": "CGY",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-10",
+"o": "VAN",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-12",
+"o": "SEA",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-15",
+"o": "SEA",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-18",
+"o": "NYR",
+"at": "@",
+"v": 1
+},
+{
+"d": "2026-12-20",
+"o": "NJ",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-22",
+"o": "WPG",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-26",
+"o": "DET",
+"at": "vs",
+"v": 0
+},
+{
+"d": "2026-12-28",
+"o": "FLA",
+"at": "@",
+"v": 0
+},
+{
+"d": "2026-12-29",
+"o": "TB",
+"at": "@",
+"v": 1
+}
+],
+"rates": {
+"season": 0.075,
+"season_n": 40,
+"l10": 0.0,
+"l40": 0.075,
+"last_season": 0.073,
+"last_season_n": 82,
+"near": 0.35,
+"ceiling_pct": 0.425
+},
+"trend": "flat",
+"vs_opp": {
+"games": 3,
+"hits": 0,
+"avg": 0.33
+},
+"usage": {
+"toi_l10": 18.12,
+"pp_pts_pg": 0.42,
+"shots_pg": 2.42,
+"pp_unit": {
+"unit": 1,
+"conf": "High",
+"asof": "2026-12-29"
+}
+},
+"matchup": {
+"allowed": {
+"goals_pg": 2.35,
+"goals_rank": 25,
+"shots_pg": 18.1,
+"shots_rank": 25,
+"of": 32,
+"group": "forwards"
+},
+"opp_times_shorthanded_pg": null,
+"opp_sh_rank": null,
+"pace_5v5_attempts": null,
+"goalie": {
+"name": "Jacob Markstrom",
+"sv": 0.8939,
+"l10_sv": 0.903,
+"l10_gsax": 2.8,
+"last_start": "2026-12-30",
+"status": "projected starter"
+},
+"opp_form": {
+"games": 5,
+"gf": 19,
+"ga": 14
+}
+},
+"parts": {
+"opp_factor": 0.918,
+"goalie_factor": 1.005
+},
+"asof": {
+"game_log": "2027-01-01T06:31:31+00:00",
+"goalie": "2027-01-01T04:51:49+00:00",
+"lines": "2027-01-01T02:07:00+00:00",
+"injuries": "2027-01-01T04:51:49+00:00",
+"book": "2027-01-01T01:01:00+00:00",
+"team_stats": "2027-01-01T06:31:21+00:00"
+},
+"why": "Steven Stamkos has two or more goals in 8% of 40 games this season and 0% of his last 10 (7% last season). He reached 1+ goal (one short of the line or better) in 43% of his last 40, on 18.1 minutes a night over the last 10 and 2.4 shots a game, with a spot on power-play unit 1. FLA allows 2.35 goals a game to forwards (#25 of 32, 1 = most). Projected goalie Jacob Markstrom is at a 0.903 save rate over his last 10.",
+"check": "pending"
+}
+],
+"record": {
+"2+ Goals": {
+"B": [
+11,
+172
+],
+"C": [
+5,
+141
+],
+"A": [
+10,
+98
+]
+},
+"2+ Points": {
+"A": [
+146,
+487
+],
+"B": [
+175,
+690
+],
+"C": [
+2,
+7
+]
+},
+"5+ Shots on Goal": {
+"A": [
+73,
+281
+],
+"B": [
+52,
+297
+],
+"C": [
+4,
+16
+]
+}
+},
+"bands": {
+"2+ Goals": "A 10%+, B 7%+",
+"2+ Points": "A 30%+, B 22%+",
+"5+ Shots on Goal": "A 22%+, B 16%+"
+}
+}
