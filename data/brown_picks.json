@@ -13284,6 +13284,437 @@
    "legs_hit": 0,
    "legs_push": 0,
    "sunk_by": []
+  },
+  {
+   "id": "cb-w17-nyelotto-1231",
+   "date": "2026-12-31",
+   "week": 17,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nba",
+   "desc": "New Year's Eve NBA Lotto (15 legs)",
+   "odds": 3688,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2138655895014064377",
+   "source_label": "X post",
+   "posted_at": "2026-12-31T15:17:54Z",
+   "ticket": "NYENBA",
+   "boosted_odds": 4797,
+   "odds_note": "Price shown on his posted ticket at release (pre-boost); promo boost to +4797 not used for units",
+   "legs": [
+    {
+     "desc": "Onyeka Okongwu 20+ Pts+Reb (MIL @ ATL)",
+     "sport": "nba",
+     "espn_event_id": "401910227",
+     "team": "ATL",
+     "type": "prop",
+     "player": "Onyeka Okongwu",
+     "stat_cat": "",
+     "stat_key": "PTS+REB",
+     "side": "over",
+     "line": 19.5,
+     "odds": -283,
+     "actual": 22.0,
+     "result": "win",
+     "final": {
+      "ATL": 128.0,
+      "MIL": 111.0
+     }
+    },
+    {
+     "desc": "Tyler Herro 15+ Points (MIL @ ATL)",
+     "sport": "nba",
+     "espn_event_id": "401910227",
+     "team": "MIL",
+     "type": "prop",
+     "player": "Tyler Herro",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 14.5,
+     "odds": -531,
+     "actual": 13.0,
+     "result": "loss",
+     "final": {
+      "ATL": 128.0,
+      "MIL": 111.0
+     }
+    },
+    {
+     "desc": "Donovan Mitchell 20+ Points (LAC @ CLE)",
+     "sport": "nba",
+     "espn_event_id": "401910228",
+     "team": "CLE",
+     "type": "prop",
+     "player": "Donovan Mitchell",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 19.5,
+     "odds": -522,
+     "actual": 42.0,
+     "result": "win",
+     "final": {
+      "CLE": 135.0,
+      "LAC": 123.0
+     }
+    },
+    {
+     "desc": "Aaron Gordon 10+ Points (LAC @ CLE)",
+     "sport": "nba",
+     "espn_event_id": "401910228",
+     "team": "LAC",
+     "type": "prop",
+     "player": "Aaron Gordon",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 9.5,
+     "odds": -401,
+     "actual": 7.0,
+     "result": "loss",
+     "final": {
+      "CLE": 135.0,
+      "LAC": 123.0
+     }
+    },
+    {
+     "desc": "Pascal Siakam 25+ Pts+Reb+Ast (ORL @ IND)",
+     "sport": "nba",
+     "espn_event_id": "401910229",
+     "team": "IND",
+     "type": "prop",
+     "player": "Pascal Siakam",
+     "stat_cat": "",
+     "stat_key": "PTS+REB+AST",
+     "side": "over",
+     "line": 24.5,
+     "odds": -324,
+     "actual": 16.0,
+     "result": "loss",
+     "final": {
+      "IND": 110.0,
+      "ORL": 135.0
+     }
+    },
+    {
+     "desc": "Wendell Carter Jr. 6+ Rebounds (ORL @ IND)",
+     "sport": "nba",
+     "espn_event_id": "401910229",
+     "team": "ORL",
+     "type": "prop",
+     "player": "Wendell Carter Jr.",
+     "stat_cat": "",
+     "stat_key": "REB",
+     "side": "over",
+     "line": 5.5,
+     "odds": -434,
+     "actual": 5.0,
+     "result": "loss",
+     "final": {
+      "IND": 110.0,
+      "ORL": 135.0
+     }
+    },
+    {
+     "desc": "Jaden McDaniels 20+ Pts+Reb (DEN @ MIN)",
+     "sport": "nba",
+     "espn_event_id": "401910230",
+     "team": "MIN",
+     "type": "prop",
+     "player": "Jaden McDaniels",
+     "stat_cat": "",
+     "stat_key": "PTS+REB",
+     "side": "over",
+     "line": 19.5,
+     "odds": -394,
+     "actual": 20.0,
+     "result": "win",
+     "final": {
+      "MIN": 114.0,
+      "DEN": 123.0
+     }
+    },
+    {
+     "desc": "Nikola Jokic 30+ Pts+Reb (DEN @ MIN)",
+     "sport": "nba",
+     "espn_event_id": "401910230",
+     "team": "DEN",
+     "type": "prop",
+     "player": "Nikola Jokic",
+     "stat_cat": "",
+     "stat_key": "PTS+REB",
+     "side": "over",
+     "line": 29.5,
+     "odds": -481,
+     "actual": 29.0,
+     "result": "loss",
+     "final": {
+      "MIN": 114.0,
+      "DEN": 123.0
+     }
+    },
+    {
+     "desc": "Day'Ron Sharpe 10+ Reb+Ast (BKN @ SAC)",
+     "sport": "nba",
+     "espn_event_id": "401910231",
+     "team": "BKN",
+     "type": "prop",
+     "player": "Day'Ron Sharpe",
+     "stat_cat": "",
+     "stat_key": "REB+AST",
+     "side": "over",
+     "line": 9.5,
+     "odds": -433,
+     "actual": 14.0,
+     "result": "win",
+     "final": {
+      "SAC": 105.0,
+      "BKN": 129.0
+     }
+    },
+    {
+     "desc": "Darius Acuff Jr. 20+ Points (BKN @ SAC)",
+     "sport": "nba",
+     "espn_event_id": "401910231",
+     "team": "SAC",
+     "type": "prop",
+     "player": "Darius Acuff Jr.",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 19.5,
+     "odds": -281,
+     "actual": 25.0,
+     "result": "win",
+     "final": {
+      "SAC": 105.0,
+      "BKN": 129.0
+     }
+    },
+    {
+     "desc": "Luka Doncic 30+ Points (LAL @ NO)",
+     "sport": "nba",
+     "espn_event_id": "401910232",
+     "team": "LAL",
+     "type": "prop",
+     "player": "Luka Doncic",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -246
+    },
+    {
+     "desc": "Shai Gilgeous-Alexander 25+ Points (MIA @ OKC)",
+     "sport": "nba",
+     "espn_event_id": "401910233",
+     "team": "OKC",
+     "type": "prop",
+     "player": "Shai Gilgeous-Alexander",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 24.5,
+     "odds": -481
+    },
+    {
+     "desc": "Giannis Antetokounmpo 25+ Pts+Ast (MIA @ OKC)",
+     "sport": "nba",
+     "espn_event_id": "401910233",
+     "team": "MIA",
+     "type": "prop",
+     "player": "Giannis Antetokounmpo",
+     "stat_cat": "",
+     "stat_key": "PTS+AST",
+     "side": "over",
+     "line": 24.5,
+     "odds": -451
+    },
+    {
+     "desc": "Devin Booker 30+ Pts+Reb+Ast (NY @ PHX)",
+     "sport": "nba",
+     "espn_event_id": "401910234",
+     "team": "PHX",
+     "type": "prop",
+     "player": "Devin Booker",
+     "stat_cat": "",
+     "stat_key": "PTS+REB+AST",
+     "side": "over",
+     "line": 29.5,
+     "odds": -433
+    },
+    {
+     "desc": "Karl-Anthony Towns 10+ Rebounds (NY @ PHX)",
+     "sport": "nba",
+     "espn_event_id": "401910234",
+     "team": "NY",
+     "type": "prop",
+     "player": "Karl-Anthony Towns",
+     "stat_cat": "",
+     "stat_key": "REB",
+     "side": "over",
+     "line": 9.5,
+     "odds": -591
+    }
+   ],
+   "legs_total": 15,
+   "legs_graded": 10,
+   "legs_hit": 5,
+   "legs_push": 0,
+   "sunk_by": [
+    "Tyler Herro 15+ Points (MIL @ ATL)",
+    "Aaron Gordon 10+ Points (LAC @ CLE)",
+    "Pascal Siakam 25+ Pts+Reb+Ast (ORL @ IND)",
+    "Wendell Carter Jr. 6+ Rebounds (ORL @ IND)",
+    "Nikola Jokic 30+ Pts+Reb (DEN @ MIN)"
+   ],
+   "result": "loss"
+  },
+  {
+   "id": "cb-w17-202020-1231",
+   "date": "2026-12-31",
+   "week": 17,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nba",
+   "desc": "NBA 20/20/20 Parlay (3 legs)",
+   "odds": 148,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2138689127574917540",
+   "source_label": "X post",
+   "posted_at": "2026-12-31T17:29:57Z",
+   "ticket": "NYE202020",
+   "odds_note": "Price shown on his posted ticket at release",
+   "legs": [
+    {
+     "desc": "Jarrett Allen 20+ Pts+Reb+Ast (LAC @ CLE)",
+     "sport": "nba",
+     "espn_event_id": "401910228",
+     "team": "CLE",
+     "type": "prop",
+     "player": "Jarrett Allen",
+     "stat_cat": "",
+     "stat_key": "PTS+REB+AST",
+     "side": "over",
+     "line": 19.5,
+     "odds": -269,
+     "actual": 24.0,
+     "result": "win",
+     "final": {
+      "CLE": 135.0,
+      "LAC": 123.0
+     }
+    },
+    {
+     "desc": "Julius Randle 20+ Points (BKN @ SAC)",
+     "sport": "nba",
+     "espn_event_id": "401910231",
+     "team": "BKN",
+     "type": "prop",
+     "player": "Julius Randle",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 19.5,
+     "odds": -263,
+     "actual": 19.0,
+     "result": "loss",
+     "final": {
+      "SAC": 105.0,
+      "BKN": 129.0
+     }
+    },
+    {
+     "desc": "Jeremiah Fears 20+ Pts+Reb+Ast (LAL @ NO)",
+     "sport": "nba",
+     "espn_event_id": "401910232",
+     "team": "NO",
+     "type": "prop",
+     "player": "Jeremiah Fears",
+     "stat_cat": "",
+     "stat_key": "PTS+REB+AST",
+     "side": "over",
+     "line": 19.5,
+     "odds": -321
+    }
+   ],
+   "legs_total": 3,
+   "legs_graded": 2,
+   "legs_hit": 1,
+   "legs_push": 0,
+   "sunk_by": [
+    "Julius Randle 20+ Points (BKN @ SAC)"
+   ],
+   "result": "loss"
+  },
+  {
+   "id": "cb-w17-tnfsgp-1231",
+   "date": "2026-12-31",
+   "week": 17,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "Ravens @ Bengals TNF SGP (3 legs)",
+   "odds": 157,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2138733332246454774",
+   "source_label": "X post",
+   "posted_at": "2026-12-31T20:25:36Z",
+   "ticket": "TNFWk17",
+   "odds_note": "Price shown on his posted ticket at release",
+   "legs": [
+    {
+     "desc": "Ja'Marr Chase 6+ Receptions (BAL @ CIN)",
+     "sport": "nfl",
+     "espn_event_id": "401873156",
+     "team": "CIN",
+     "type": "prop",
+     "player": "Ja'Marr Chase",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 5.5,
+     "odds": -301
+    },
+    {
+     "desc": "Justice Hill 2+ Receptions (BAL @ CIN)",
+     "sport": "nfl",
+     "espn_event_id": "401873156",
+     "team": "BAL",
+     "type": "prop",
+     "player": "Justice Hill",
+     "stat_cat": "receiving",
+     "stat_key": "REC",
+     "side": "over",
+     "line": 1.5,
+     "odds": -554
+    },
+    {
+     "desc": "Jacoby Brissett 225+ Passing Yards (BAL @ CIN)",
+     "sport": "nfl",
+     "espn_event_id": "401873156",
+     "team": "BAL",
+     "type": "prop",
+     "player": "Jacoby Brissett",
+     "stat_cat": "passing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 224.5,
+     "odds": -444
+    }
+   ],
+   "legs_total": 3,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
   }
  ],
  "record": {
@@ -13327,10 +13758,10 @@
   "parlay": {
    "overall": {
     "w": 16,
-    "l": 75,
+    "l": 77,
     "p": 0,
-    "units": -34.16,
-    "units_n": 91
+    "units": -36.16,
+    "units_n": 93
    },
    "nfl": {
     "w": 12,
@@ -13348,10 +13779,10 @@
    },
    "nba": {
     "w": 4,
-    "l": 25,
+    "l": 27,
     "p": 0,
-    "units": -14.21,
-    "units_n": 29
+    "units": -16.21,
+    "units_n": 31
    },
    "ncaaf": {
     "w": 0,
@@ -13398,10 +13829,10 @@
   },
   "full_season": {
    "w": 43,
-   "l": 87,
+   "l": 89,
    "p": 1,
-   "units": -31.08,
-   "units_n": 131
+   "units": -33.08,
+   "units_n": 133
   },
   "categories": {
    "best": {
@@ -13413,20 +13844,20 @@
    },
    "parlays": {
     "w": 16,
-    "l": 75,
+    "l": 77,
     "p": 0,
-    "units": -34.16,
-    "units_n": 91
+    "units": -36.16,
+    "units_n": 93
    }
   },
   "parlay_legs": {
-   "w": 286,
-   "l": 125,
+   "w": 292,
+   "l": 131,
    "p": 1,
-   "units": 2.62,
-   "units_n": 412
+   "units": -1.63,
+   "units_n": 424
   },
-  "pending": 4,
+  "pending": 5,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
