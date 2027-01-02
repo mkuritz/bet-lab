@@ -256,6 +256,13 @@
    "desc": "49ers @ Chiefs SGP (3 legs)",
    "reason": "one leg is an either-player anytime touchdown (Travis Kelce or George Kittle) that can't be graded from a single player's box-score line",
    "source_url": "https://x.com/CodyBrownBets/status/2137247135372349576"
+  },
+  {
+   "date": "2027-01-03",
+   "ticket": "100L10WK17",
+   "desc": "NFL Week 17 100% Hit-Rate Lotto (24 legs)",
+   "reason": "the post is a hit-rate menu of props (24 props that cashed in 10 straight games), not a highlighted pick",
+   "source_url": "https://x.com/CodyBrownBets/status/2139146569945698705"
   }
  ],
  "picks": [
@@ -13762,6 +13769,175 @@
    "legs_push": 0,
    "sunk_by": [],
    "result": "win"
+  },
+  {
+   "id": "cb-w17-nydnba-0101",
+   "date": "2027-01-01",
+   "week": 17,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nba",
+   "desc": "New Year's Day NBA Parlay (4 legs)",
+   "odds": 139,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2139019898328436918",
+   "source_label": "X post",
+   "posted_at": "2027-01-01T15:24:19Z",
+   "ticket": "NYDNBA",
+   "odds_note": "Price shown on his posted ticket at release",
+   "legs": [
+    {
+     "desc": "Victor Wembanyama 25+ Points (SA @ WSH)",
+     "sport": "nba",
+     "espn_event_id": "401910235",
+     "team": "SA",
+     "type": "prop",
+     "player": "Victor Wembanyama",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 24.5,
+     "odds": -333,
+     "actual": 24.0,
+     "result": "loss",
+     "final": {
+      "WSH": 101.0,
+      "SA": 120.0
+     }
+    },
+    {
+     "desc": "Trae Young 20+ Pts+Ast (SA @ WSH)",
+     "sport": "nba",
+     "espn_event_id": "401910235",
+     "team": "WSH",
+     "type": "prop",
+     "player": "Trae Young",
+     "stat_cat": "",
+     "stat_key": "PTS+AST",
+     "side": "over",
+     "line": 19.5,
+     "odds": -502,
+     "actual": 22.0,
+     "result": "win",
+     "final": {
+      "WSH": 101.0,
+      "SA": 120.0
+     }
+    },
+    {
+     "desc": "Ausar Thompson 15+ Pts+Reb (ORL @ DET)",
+     "sport": "nba",
+     "espn_event_id": "401910236",
+     "team": "DET",
+     "type": "prop",
+     "player": "Ausar Thompson",
+     "stat_cat": "",
+     "stat_key": "PTS+REB",
+     "side": "over",
+     "line": 14.5,
+     "odds": -333
+    },
+    {
+     "desc": "Kevin Durant 15+ Points (DAL @ HOU)",
+     "sport": "nba",
+     "espn_event_id": "401910239",
+     "team": "HOU",
+     "type": "prop",
+     "player": "Kevin Durant",
+     "stat_cat": "",
+     "stat_key": "PTS",
+     "side": "over",
+     "line": 14.5,
+     "odds": -592
+    }
+   ],
+   "result": "loss",
+   "legs_total": 4,
+   "legs_graded": 2,
+   "legs_hit": 1,
+   "legs_push": 0,
+   "sunk_by": [
+    "Victor Wembanyama 25+ Points (SA @ WSH)"
+   ]
+  },
+  {
+   "id": "cb-w17-wasjaxsgp-0102",
+   "date": "2027-01-02",
+   "week": 17,
+   "category": "parlays",
+   "kind": "parlay",
+   "type": "parlay",
+   "sport": "nfl",
+   "desc": "Commanders @ Jaguars SGP (4 legs)",
+   "odds": 370,
+   "odds_source": "stated",
+   "book": "Book B",
+   "source_url": "https://x.com/CodyBrownBets/status/2139103385534243020",
+   "source_label": "X post",
+   "posted_at": "2027-01-01T20:56:04Z",
+   "ticket": "WASJAXSGP",
+   "odds_note": "Price shown on his posted ticket at release",
+   "legs": [
+    {
+     "desc": "Antonio Williams 40+ Receiving Yards (WSH @ JAX)",
+     "sport": "nfl",
+     "espn_event_id": "401873160",
+     "team": "WSH",
+     "type": "prop",
+     "player": "Antonio Williams",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 39.5,
+     "odds": -227
+    },
+    {
+     "desc": "Jacory Croskey-Merritt 30+ Rushing Yards (WSH @ JAX)",
+     "sport": "nfl",
+     "espn_event_id": "401873160",
+     "team": "WSH",
+     "type": "prop",
+     "player": "Jacory Croskey-Merritt",
+     "stat_cat": "rushing",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -332
+    },
+    {
+     "desc": "Jakobi Meyers 30+ Receiving Yards (WSH @ JAX)",
+     "sport": "nfl",
+     "espn_event_id": "401873160",
+     "team": "JAX",
+     "type": "prop",
+     "player": "Jakobi Meyers",
+     "stat_cat": "receiving",
+     "stat_key": "YDS",
+     "side": "over",
+     "line": 29.5,
+     "odds": -303
+    },
+    {
+     "desc": "Bhayshul Tuten Anytime TD (WSH @ JAX)",
+     "sport": "nfl",
+     "espn_event_id": "401873160",
+     "team": "JAX",
+     "type": "prop",
+     "player": "Bhayshul Tuten",
+     "stat_cat": "td",
+     "stat_key": "TD",
+     "side": "over",
+     "line": 0.5,
+     "odds": -120
+    }
+   ],
+   "legs_total": 4,
+   "legs_graded": 0,
+   "legs_hit": 0,
+   "legs_push": 0,
+   "sunk_by": []
   }
  ],
  "record": {
@@ -13805,10 +13981,10 @@
   "parlay": {
    "overall": {
     "w": 17,
-    "l": 78,
+    "l": 79,
     "p": 0,
-    "units": -35.59,
-    "units_n": 95
+    "units": -36.59,
+    "units_n": 96
    },
    "nfl": {
     "w": 13,
@@ -13826,10 +14002,10 @@
    },
    "nba": {
     "w": 4,
-    "l": 27,
+    "l": 28,
     "p": 0,
-    "units": -16.21,
-    "units_n": 31
+    "units": -17.21,
+    "units_n": 32
    },
    "ncaaf": {
     "w": 0,
@@ -13876,10 +14052,10 @@
   },
   "full_season": {
    "w": 44,
-   "l": 90,
+   "l": 91,
    "p": 1,
-   "units": -32.51,
-   "units_n": 135
+   "units": -33.51,
+   "units_n": 136
   },
   "categories": {
    "best": {
@@ -13891,20 +14067,20 @@
    },
    "parlays": {
     "w": 17,
-    "l": 78,
+    "l": 79,
     "p": 0,
-    "units": -35.59,
-    "units_n": 95
+    "units": -36.59,
+    "units_n": 96
    }
   },
   "parlay_legs": {
-   "w": 297,
-   "l": 133,
+   "w": 298,
+   "l": 134,
    "p": 1,
-   "units": -1.92,
-   "units_n": 431
+   "units": -2.72,
+   "units_n": 433
   },
-  "pending": 3,
+  "pending": 4,
   "units_note": "1 unit per highlight. Uses the exact price stated on the show/video when given, and the actual opening market price otherwise."
  }
 }
